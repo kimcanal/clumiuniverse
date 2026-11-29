@@ -2,17 +2,17 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-11-28T02:59:14.393Z",
+  "fetchedAt": "2026-11-29T01:43:10.823Z",
   "summary": {
-    "total": 88,
-    "added": 4,
-    "changed": 7,
-    "unchanged": 77,
-    "removed": 3
+    "total": 89,
+    "added": 1,
+    "changed": 0,
+    "unchanged": 88,
+    "removed": 0
   },
   "imageSummary": {
-    "skipped-existing-url": 84,
-    "downloaded": 4
+    "skipped-existing-url": 88,
+    "downloaded": 1
   },
   "checks": {
     "missingImages": [],
@@ -1812,7 +1812,7 @@
       "fingerprint": "f5518cab1ddc756642af391506679b179bd3ddf67c5fd4c618110196fb13e786",
       "imageLocalPath": "data/tossplace-menu/238090/images/19389216-크리스마스-뱅쇼-논알코올-eaa1542adb.jpg",
       "imageHash": "eaa1542adbc73819889dff9da32ee3f0306cb02d456aabf66baa6f29974acf28",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 19397395,
@@ -1882,7 +1882,7 @@
       "fingerprint": "1cf7ec28a80b0f2a1659c636dd04b17a4938f82d502bd19ca6cd9aa877d97c10",
       "imageLocalPath": "data/tossplace-menu/238090/images/19397395-뱅쇼-메이플시나몬-set-430360a17f.jpg",
       "imageHash": "430360a17fcc3fc78f52e7d54c75f13e3248e494395bce1ccc9add30ed757e61",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 19397415,
@@ -1952,7 +1952,7 @@
       "fingerprint": "4932683aa6f10c4b64148f69430cf384e4a2274d5891465b2306df76f4e9a134",
       "imageLocalPath": "data/tossplace-menu/238090/images/19397415-뱅쇼-베리베리와플-set-66046d708e.jpg",
       "imageHash": "66046d708ef53cc4f27c4a2666d7c426821979429c7830a1f2c06686dab17f70",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 19397430,
@@ -2022,7 +2022,7 @@
       "fingerprint": "fbbbb9207d887cf478b47c740a6a00630c51aa9600ecee805150e20d252d062c",
       "imageLocalPath": "data/tossplace-menu/238090/images/19397430-뱅쇼-딸기왕창와플-set-038d0f58f4.jpg",
       "imageHash": "038d0f58f4aecf45b4c6cc6b9a735f6706ff0c4a6d50a6e82f52ac6d0084e854",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 6978203,
@@ -4870,6 +4870,47 @@
       "imageLocalPath": "data/tossplace-menu/238090/images/10842350-얼그레이-무화과-0f5f5e5bf2.jpg",
       "imageHash": "0f5f5e5bf2263c6d32c3cf25d28b16a234dd70a0ccd3b2088184f007f50fbc48",
       "imageStatus": "skipped-existing-url"
+    },
+    {
+      "id": 10192464,
+      "categoryId": 985967,
+      "categoryTitle": "케이크",
+      "categoryTitleEn": "Cake",
+      "position": 4,
+      "title": "초콜릿로쉐케익",
+      "titleEn": "Chocolate Roche Cake",
+      "description": "부드러운 스페인산 고급 초콜릿 위에 고소하게 구운 헤이즐넛을 올려\n한 입 베어 물면 진한 초콜릿 풍미가 가득 퍼지는 케이크",
+      "descriptionEn": "Chocolate-coated cake with roasted hazelnuts and rich chocolate flavor.",
+      "state": "ON_SALE",
+      "priceValue": 10900,
+      "priceTitle": "기본",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/643d509d-6f8f-4186-a5ba-28c4839cc761",
+      "labels": [
+        "인기"
+      ],
+      "optionSets": [
+        {
+          "id": 377185,
+          "title": "하트 초",
+          "titleEn": "Heart Candle ",
+          "required": false,
+          "minChoices": 0,
+          "maxChoices": 1,
+          "choices": [
+            {
+              "id": 1168613,
+              "title": "하트 초",
+              "titleEn": "Heart Candle ",
+              "priceValue": 1500,
+              "state": "ON_SALE"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "cd65ec7707ff0a4eed5f0e599d14e98080b709f368b6c48bab968e2da7e2dfd7",
+      "imageLocalPath": "data/tossplace-menu/238090/images/10192464-초콜릿로쉐케익-52fe1dcc82.jpg",
+      "imageHash": "52fe1dcc82b800fd1494dbfa9cf12ca59474a0af9d602087499a9d4e9a1ce6fe",
+      "imageStatus": "downloaded"
     },
     {
       "id": 17753479,
