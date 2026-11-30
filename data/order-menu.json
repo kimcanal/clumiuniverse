@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:43:10.823Z",
+  "generatedAt": "2026-11-30T02:16:47.280Z",
   "merchantId": 238090,
   "items": [
     {
@@ -2399,7 +2399,7 @@
       "descriptionEn": "A citrus coffee with fresh orange100% and smooth cream\nSweet, slightly bitter, and refreshing latte",
       "priceValue": 7500,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "신규"
       ],

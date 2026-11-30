@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:43:10.823Z",
+  "generatedAt": "2026-11-30T02:16:47.280Z",
   "merchantId": 238090,
   "items": [
     {
@@ -280,7 +280,7 @@
       "categoryTitleEn": "Coffee",
       "title": "[시그니처] 오렌지 비앙코",
       "description": "오렌지의 상큼함과 부드러운 크림이 어우러진 커피\n달콤쌉싸름한 매력의 시트러스 라떼",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "신규"
       ],
