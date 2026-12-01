@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:16:47.280Z",
+  "generatedAt": "2026-12-01T09:38:14.978Z",
   "merchantId": 238090,
   "items": [
     {
@@ -858,7 +858,7 @@
       "categoryTitleEn": "Parfait",
       "title": "삿포로 딸기 파르페",
       "description": "계절 과일의 상큼함을 담아 가볍고 산뜻하게 즐기는 과일 파르페입니다.\n향긋하고 달콤한 설향딸기가 올라가 한입 한입 더 특별한 맛을 선물해요. 🍓❄️",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-과일파르페-0d2467dd08.webp"
     },
