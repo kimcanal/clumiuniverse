@@ -1938,14 +1938,14 @@
       "updatedAt": "2026-11-28T02:59:14.393Z"
     },
     "10641666": {
-      "fingerprint": "70ea37f8ab1f539f9c44d214cf59e241692b7780ba5f6fa1a3be1e7a8bb34da4",
+      "fingerprint": "88a7a17cc2df27d7ccf31efd3e2d55bbe6430095e69f340b384e1e60f091b314",
       "title": "딸기포레누아",
       "description": "상큼한 딸기, 부드러운 우유 크림, 달콤한 화이트 초콜릿이 만나 포근하게 완성된 딸기 케이크 🍓",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-13/8a453da7-a2f8-4d0d-bf0d-73ce0bbcbf3e",
       "imageLocalPath": "data/tossplace-menu/238090/images/10641666-딸기포레누아-a0bf52ee2f.jpg",
       "imageHash": "a0bf52ee2f95df60f753e56e5e51ae7a1102b4c42bf9b44125b02dcca8568213",
       "firstSeenAt": "2026-10-17T22:44:10.583Z",
-      "updatedAt": "2026-11-27T03:19:37.839Z"
+      "updatedAt": "2026-12-03T20:46:34.852Z"
     },
     "10652155": {
       "fingerprint": "3abea1d8a871faa9d0d850bbe0c07d1a9ee2772c78c4e50e9b2cc20e43bfe142",
@@ -2290,19 +2290,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-05T01:07:07.615Z",
-      "summary": {
-        "total": 88,
-        "added": 0,
-        "changed": 1,
-        "unchanged": 87,
-        "removed": 0
-      },
-      "imageSummary": {
-        "skipped-existing-url": 88
-      }
-    },
-    {
       "at": "2026-11-07T00:27:43.728Z",
       "summary": {
         "total": 90,
@@ -2566,7 +2553,20 @@
       "imageSummary": {
         "skipped-existing-url": 89
       }
+    },
+    {
+      "at": "2026-12-03T20:46:34.852Z",
+      "summary": {
+        "total": 89,
+        "added": 0,
+        "changed": 1,
+        "unchanged": 88,
+        "removed": 0
+      },
+      "imageSummary": {
+        "skipped-existing-url": 89
+      }
     }
   ],
-  "lastRunAt": "2026-12-01T09:38:14.978Z"
+  "lastRunAt": "2026-12-03T20:46:34.852Z"
 }
