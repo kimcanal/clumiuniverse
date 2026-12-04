@@ -2,12 +2,12 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-03T20:46:34.852Z",
+  "fetchedAt": "2026-12-04T10:27:28.886Z",
   "summary": {
     "total": 89,
     "added": 0,
-    "changed": 1,
-    "unchanged": 88,
+    "changed": 5,
+    "unchanged": 84,
     "removed": 0
   },
   "imageSummary": {
@@ -434,8 +434,8 @@
           "id": 414323,
           "title": "브런치 커피",
           "titleEn": "coffee",
-          "required": false,
-          "minChoices": 0,
+          "required": true,
+          "minChoices": 1,
           "maxChoices": 1,
           "choices": [
             {
@@ -621,7 +621,7 @@
           ]
         }
       ],
-      "fingerprint": "f660ccf4e11e3abf2ec213c9b529de39d85cef6049ff5ef8ddf763af89f9c177",
+      "fingerprint": "27a7d941d3ecefb11acc191e465a04e51e7697a7b492ceb107eccb9886153fc9",
       "imageLocalPath": "data/tossplace-menu/238090/images/11075478-여왕의접시3-Coffee-Set-2db77c6fb1.jpg",
       "imageHash": "2db77c6fb1dcdc106bda33b0f0be84a83040ced39dc1e49b1952dc48f24c583a",
       "imageStatus": "skipped-existing-url"
@@ -648,8 +648,8 @@
           "id": 414323,
           "title": "브런치 커피",
           "titleEn": "coffee",
-          "required": false,
-          "minChoices": 0,
+          "required": true,
+          "minChoices": 1,
           "maxChoices": 1,
           "choices": [
             {
@@ -835,7 +835,7 @@
           ]
         }
       ],
-      "fingerprint": "6564bc011e512c098b541b26c42a0737f8365b466a5e1c49a30111f227e06d92",
+      "fingerprint": "b431d09119ab8b87bc65088e0d7497e0f4bbb07dd6210ff5cd1ff6fe91b8df1d",
       "imageLocalPath": "data/tossplace-menu/238090/images/11075904-여왕의접시4-아보카도-Coffee-Set-76b7edcaa3.jpg",
       "imageHash": "76b7edcaa34530e5781599b022854d03a94b2a5d3d9fa65917e2ef864acdc41a",
       "imageStatus": "skipped-existing-url"
@@ -862,8 +862,8 @@
           "id": 414323,
           "title": "브런치 커피",
           "titleEn": "coffee",
-          "required": false,
-          "minChoices": 0,
+          "required": true,
+          "minChoices": 1,
           "maxChoices": 1,
           "choices": [
             {
@@ -1049,7 +1049,7 @@
           ]
         }
       ],
-      "fingerprint": "d03d9b2dd13f130eb19752407f16f6e28a96e8a25b5da6fd0d8a8d30b8cf71b3",
+      "fingerprint": "2d83b9e573f17e020f6514728cf5317a1bc44e3a2bee2af12818c45879a4342c",
       "imageLocalPath": "data/tossplace-menu/238090/images/11191767-여왕의-만찬-Coffee-Set-c242a770ab.jpg",
       "imageHash": "c242a770ab325470a0761933873c7810ca820e01b595a3888003b66e097064fc",
       "imageStatus": "skipped-existing-url"
@@ -1298,7 +1298,7 @@
       "titleEn": "[Pistachio] Choco Banana Waffle",
       "description": "앵커 버터로 반죽한 겉바속쫀 리에주 와플에 바나나,생크림,초코볼,피스타치오를 올린 시그니처 와플. 한 입에 반해버릴지도 몰라요.",
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate ball, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-09/59d70125-6af4-4c19-a4c7-31c8f4d0eb00",
@@ -1331,7 +1331,7 @@
           ]
         }
       ],
-      "fingerprint": "5dfed452954e8728e0db888e15019f75b117d3486ec30183ab46c845aa7de494",
+      "fingerprint": "7f285253b268eb022f2b11a693f7bdb8129a171905c6ba5d3f4c4d5f1d41c103",
       "imageLocalPath": "data/tossplace-menu/238090/images/10683603-피스타치오-초코-반하나-와플-87f8a2942f.jpg",
       "imageHash": "87f8a2942f2b5a6231dcf3474d72da5a0a7ddb0f9fcc603bdca0a39d9a4f5a0d",
       "imageStatus": "skipped-existing-url"
@@ -4802,7 +4802,7 @@
       "titleEn": "Kyoto Matcha Chocolat",
       "description": "꾸덕한 갸또 시트와 말차 가나슈에\n부드러운 우유 크림이 어우러진 케이크",
       "descriptionEn": "White chocolate matcha cake with creamy matcha ganache — a melt-in-your-mouth delight.",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 10900,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/5058ffa0-185b-446a-a2b0-8f8701d1ca87",
@@ -4826,7 +4826,7 @@
           ]
         }
       ],
-      "fingerprint": "3ed79a10a964e239817f27a83c39ea3a1466a6dea63b4b3631f67fe9f1917300",
+      "fingerprint": "90e2d2b6e94a31310c34749fa3ed6dca345f1596534faa1129e76503fa6ae945",
       "imageLocalPath": "data/tossplace-menu/238090/images/10197088-교토말차쇼콜라-9d28d3d031.jpg",
       "imageHash": "9d28d3d031d728cd946817c735c6dd9ba1693b50a7c16e5636b47a33b131f455",
       "imageStatus": "skipped-existing-url"
