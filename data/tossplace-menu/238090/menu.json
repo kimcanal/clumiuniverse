@@ -2,12 +2,12 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-04T10:27:28.886Z",
+  "fetchedAt": "2026-12-05T02:42:53.512Z",
   "summary": {
     "total": 89,
     "added": 0,
-    "changed": 5,
-    "unchanged": 84,
+    "changed": 2,
+    "unchanged": 87,
     "removed": 0
   },
   "imageSummary": {
@@ -5133,9 +5133,7 @@
       "priceValue": 6500,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-08-23/30af44d6-9bc5-42fb-862c-c62985c9ad13",
-      "labels": [
-        "인기"
-      ],
+      "labels": [],
       "optionSets": [
         {
           "id": 294937,
@@ -5162,7 +5160,7 @@
           ]
         }
       ],
-      "fingerprint": "36076e01ef42865e5bf3b18d7117111a83b454ee3ef86395c231af80f83517dd",
+      "fingerprint": "f7a65a704e6fd279752052ad867ef102a4c9fa45ef3c404a09465247ab66a811",
       "imageLocalPath": "data/tossplace-menu/238090/images/6979166-봄물결-d6b5a9a22e.jpg",
       "imageHash": "d6b5a9a22e1230a7b24c77635f7abe4932f3d0efbadfcca5c42231e844514c56",
       "imageStatus": "skipped-existing-url"
@@ -5345,7 +5343,9 @@
       "priceValue": 6500,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-08-23/7388c254-4a19-4d96-a390-b1971a011d85",
-      "labels": [],
+      "labels": [
+        "인기"
+      ],
       "optionSets": [
         {
           "id": 294937,
@@ -5372,7 +5372,7 @@
           ]
         }
       ],
-      "fingerprint": "92d2fbc45b6a297bb9146473294d6004bd6bd64469b095250989c6fc2077f0c4",
+      "fingerprint": "ef724d23178ff0f748be3370404aeb6b7e59c2781f52eae6b1093a3f6dd3a3a6",
       "imageLocalPath": "data/tossplace-menu/238090/images/6979179-멜롱망스-c2a0848d6e.jpg",
       "imageHash": "c2a0848d6e8fc942320c3221af4d66b535ffbc2fa42287fbd96b07e709fafe6c",
       "imageStatus": "skipped-existing-url"

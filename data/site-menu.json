@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:27:28.886Z",
+  "generatedAt": "2026-12-05T02:42:53.512Z",
   "merchantId": 238090,
   "items": [
     {
@@ -711,9 +711,7 @@
       "title": "봄물결",
       "description": "봄바람에 흩날리는 꽃내음을 가득 머금은 싱그러운 제주의 봄을 그린 어린 잎 녹차 블렌딩 한 잔",
       "state": "ON_SALE",
-      "labels": [
-        "인기"
-      ],
+      "labels": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/6979166-봄물결-d6b5a9a22e.webp"
     },
     {
@@ -755,7 +753,9 @@
       "title": "멜롱망스",
       "description": "여름의 시원함과 달콤함을 머금은 머스크 멜론과 꽃내음 가득한 우롱차의 하모니 한 잔",
       "state": "ON_SALE",
-      "labels": [],
+      "labels": [
+        "인기"
+      ],
       "imageLocalPath": "data/tossplace-menu/238090/images/6979179-멜롱망스-c2a0848d6e.webp"
     },
     {

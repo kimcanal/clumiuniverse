@@ -1478,24 +1478,24 @@
       "updatedAt": "2026-11-24T05:01:51.181Z"
     },
     "6979166": {
-      "fingerprint": "36076e01ef42865e5bf3b18d7117111a83b454ee3ef86395c231af80f83517dd",
+      "fingerprint": "f7a65a704e6fd279752052ad867ef102a4c9fa45ef3c404a09465247ab66a811",
       "title": "봄물결",
       "description": "봄바람에 흩날리는 꽃내음을 가득 머금은 싱그러운 제주의 봄을 그린 어린 잎 녹차 블렌딩 한 잔",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-08-23/30af44d6-9bc5-42fb-862c-c62985c9ad13",
       "imageLocalPath": "data/tossplace-menu/238090/images/6979166-봄물결-d6b5a9a22e.jpg",
       "imageHash": "d6b5a9a22e1230a7b24c77635f7abe4932f3d0efbadfcca5c42231e844514c56",
       "firstSeenAt": "2026-07-21T04:15:20.254Z",
-      "updatedAt": "2026-10-28T00:06:55.842Z"
+      "updatedAt": "2026-12-05T02:42:53.512Z"
     },
     "6979179": {
-      "fingerprint": "92d2fbc45b6a297bb9146473294d6004bd6bd64469b095250989c6fc2077f0c4",
+      "fingerprint": "ef724d23178ff0f748be3370404aeb6b7e59c2781f52eae6b1093a3f6dd3a3a6",
       "title": "멜롱망스",
       "description": "여름의 시원함과 달콤함을 머금은 머스크 멜론과 꽃내음 가득한 우롱차의 하모니 한 잔",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-08-23/7388c254-4a19-4d96-a390-b1971a011d85",
       "imageLocalPath": "data/tossplace-menu/238090/images/6979179-멜롱망스-c2a0848d6e.jpg",
       "imageHash": "c2a0848d6e8fc942320c3221af4d66b535ffbc2fa42287fbd96b07e709fafe6c",
       "firstSeenAt": "2026-07-21T04:15:20.254Z",
-      "updatedAt": "2026-10-28T00:06:55.842Z"
+      "updatedAt": "2026-12-05T02:42:53.512Z"
     },
     "6979222": {
       "fingerprint": "fed037b8db9363b76f4a16a5c2276e2f976c9840fa59f865e54e060b53f17cf8",
@@ -2290,19 +2290,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-08T00:02:22.534Z",
-      "summary": {
-        "total": 89,
-        "added": 0,
-        "changed": 2,
-        "unchanged": 87,
-        "removed": 1
-      },
-      "imageSummary": {
-        "skipped-existing-url": 89
-      }
-    },
-    {
       "at": "2026-11-13T01:32:58.895Z",
       "summary": {
         "total": 88,
@@ -2565,7 +2552,20 @@
       "imageSummary": {
         "skipped-existing-url": 89
       }
+    },
+    {
+      "at": "2026-12-05T02:42:53.512Z",
+      "summary": {
+        "total": 89,
+        "added": 0,
+        "changed": 2,
+        "unchanged": 87,
+        "removed": 0
+      },
+      "imageSummary": {
+        "skipped-existing-url": 89
+      }
     }
   ],
-  "lastRunAt": "2026-12-04T10:27:28.886Z"
+  "lastRunAt": "2026-12-05T02:42:53.512Z"
 }
