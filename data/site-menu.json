@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:42:53.512Z",
+  "generatedAt": "2026-12-06T01:57:10.527Z",
   "merchantId": 238090,
   "items": [
     {
@@ -600,7 +600,7 @@
       "categoryTitleEn": "Cake",
       "title": "얼그레이 무화과",
       "description": "달콤한 무화과가 듬뿍 들어간 고소한 시트 위에,\n향긋한 얼그레이 크림을 올린 부드러운 케이크 ☕🍰",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/10842350-얼그레이-무화과-0f5f5e5bf2.webp"
     },

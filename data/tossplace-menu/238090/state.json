@@ -1968,14 +1968,14 @@
       "updatedAt": "2026-12-04T10:27:28.886Z"
     },
     "10842350": {
-      "fingerprint": "095ff66c23447b2e3ad030ce6e79458792966367d70900ffccf869ab09b311f6",
+      "fingerprint": "df0d6b70fdb063d8aff2fd864d6a523b852106c107a8fd259b735cb18cf74e6a",
       "title": "얼그레이 무화과",
       "description": "달콤한 무화과가 듬뿍 들어간 고소한 시트 위에,\n향긋한 얼그레이 크림을 올린 부드러운 케이크 ☕🍰",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/965186ba-98fb-4c6b-bdd7-15c905728f22",
       "imageLocalPath": "data/tossplace-menu/238090/images/10842350-얼그레이-무화과-0f5f5e5bf2.jpg",
       "imageHash": "0f5f5e5bf2263c6d32c3cf25d28b16a234dd70a0ccd3b2088184f007f50fbc48",
       "firstSeenAt": "2026-10-17T22:44:10.583Z",
-      "updatedAt": "2026-11-22T00:44:53.392Z"
+      "updatedAt": "2026-12-06T01:57:10.527Z"
     },
     "10983319": {
       "fingerprint": "92ba576437be02e82c2d7ac80cdc25f4aeba14617543e10b3f3a623ea68e7917",
@@ -2290,19 +2290,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-13T01:32:58.895Z",
-      "summary": {
-        "total": 88,
-        "added": 0,
-        "changed": 3,
-        "unchanged": 85,
-        "removed": 1
-      },
-      "imageSummary": {
-        "skipped-existing-url": 88
-      }
-    },
-    {
       "at": "2026-11-14T01:06:06.461Z",
       "summary": {
         "total": 87,
@@ -2565,7 +2552,20 @@
       "imageSummary": {
         "skipped-existing-url": 89
       }
+    },
+    {
+      "at": "2026-12-06T01:57:10.527Z",
+      "summary": {
+        "total": 89,
+        "added": 0,
+        "changed": 1,
+        "unchanged": 88,
+        "removed": 0
+      },
+      "imageSummary": {
+        "skipped-existing-url": 89
+      }
     }
   ],
-  "lastRunAt": "2026-12-05T02:42:53.512Z"
+  "lastRunAt": "2026-12-06T01:57:10.527Z"
 }
