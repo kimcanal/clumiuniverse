@@ -2,16 +2,17 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-06T01:57:10.527Z",
+  "fetchedAt": "2026-12-07T02:08:26.356Z",
   "summary": {
-    "total": 89,
-    "added": 0,
-    "changed": 1,
-    "unchanged": 88,
-    "removed": 0
+    "total": 88,
+    "added": 2,
+    "changed": 2,
+    "unchanged": 84,
+    "removed": 3
   },
   "imageSummary": {
-    "skipped-existing-url": 89
+    "skipped-existing-url": 86,
+    "downloaded": 2
   },
   "checks": {
     "missingImages": [],
@@ -151,6 +152,26 @@
             "title": "합정라떼",
             "description": "합정의 여유와 달콤한 버터스카치 풍미를 담은 시그니처 라떼",
             "imageLocalPath": "data/tossplace-menu/238090/images/9142726-시그니처-합정라떼-2481923ac8.jpg"
+          }
+        ]
+      },
+      {
+        "imageHash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
+        "imageLocalPath": "data/tossplace-menu/238090/images/19671216-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
+        "items": [
+          {
+            "id": 19671216,
+            "categoryTitle": "윈터시즌메뉴",
+            "title": "[윈터시즌]딸기눈사람케이크",
+            "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
+            "imageLocalPath": "data/tossplace-menu/238090/images/19671216-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg"
+          },
+          {
+            "id": 19670767,
+            "categoryTitle": "케이크",
+            "title": "[윈터시즌] 딸기눈사람케이크",
+            "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
+            "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg"
           }
         ]
       },
@@ -1298,7 +1319,7 @@
       "titleEn": "[Pistachio] Choco Banana Waffle",
       "description": "앵커 버터로 반죽한 겉바속쫀 리에주 와플에 바나나,생크림,초코볼,피스타치오를 올린 시그니처 와플. 한 입에 반해버릴지도 몰라요.",
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate ball, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-09/59d70125-6af4-4c19-a4c7-31c8f4d0eb00",
@@ -1331,7 +1352,7 @@
           ]
         }
       ],
-      "fingerprint": "7f285253b268eb022f2b11a693f7bdb8129a171905c6ba5d3f4c4d5f1d41c103",
+      "fingerprint": "5dfed452954e8728e0db888e15019f75b117d3486ec30183ab46c845aa7de494",
       "imageLocalPath": "data/tossplace-menu/238090/images/10683603-피스타치오-초코-반하나-와플-87f8a2942f.jpg",
       "imageHash": "87f8a2942f2b5a6231dcf3474d72da5a0a7ddb0f9fcc603bdca0a39d9a4f5a0d",
       "imageStatus": "skipped-existing-url"
@@ -2022,6 +2043,47 @@
       "imageLocalPath": "data/tossplace-menu/238090/images/19397430-뱅쇼-딸기왕창와플-set-038d0f58f4.jpg",
       "imageHash": "038d0f58f4aecf45b4c6cc6b9a735f6706ff0c4a6d50a6e82f52ac6d0084e854",
       "imageStatus": "skipped-existing-url"
+    },
+    {
+      "id": 19671216,
+      "categoryId": 1822774,
+      "categoryTitle": "윈터시즌메뉴",
+      "categoryTitleEn": "Winter season menu",
+      "position": 5,
+      "title": "[윈터시즌]딸기눈사람케이크",
+      "titleEn": "[Seasonal]Strawberry Snowman Cake",
+      "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
+      "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
+      "state": "ON_SALE",
+      "priceValue": 12000,
+      "priceTitle": "기본",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/2ad57657-3970-4019-8c29-967bdd627ced",
+      "labels": [
+        "신규"
+      ],
+      "optionSets": [
+        {
+          "id": 377185,
+          "title": "하트 초",
+          "titleEn": "Heart Candle ",
+          "required": false,
+          "minChoices": 0,
+          "maxChoices": 1,
+          "choices": [
+            {
+              "id": 1168613,
+              "title": "하트 초",
+              "titleEn": "Heart Candle ",
+              "priceValue": 1500,
+              "state": "ON_SALE"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "7345d59f926af093d522fa97ca4e3530b1ebddd0e2df3aa6b696934a460a48c5",
+      "imageLocalPath": "data/tossplace-menu/238090/images/19671216-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
+      "imageHash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
+      "imageStatus": "downloaded"
     },
     {
       "id": 6978203,
@@ -2864,7 +2926,7 @@
       "titleEn": "[Sinature] Orange Bianco",
       "description": "오렌지의 상큼함과 부드러운 크림이 어우러진 커피\n달콤쌉싸름한 매력의 시트러스 라떼",
       "descriptionEn": "A citrus coffee with fresh orange100% and smooth cream\nSweet, slightly bitter, and refreshing latte",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 7500,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-06-06/f4281e0f-51c0-42d6-9bec-82c7ecef3d45",
@@ -2921,7 +2983,7 @@
           ]
         }
       ],
-      "fingerprint": "2d1d5cb54567ded8e348e6f65e412f6f28973d005eb7b23e93db9aac9170de62",
+      "fingerprint": "b4ff931870c5560b56e8e73a8cec26cf967dc3a1fa8900b7c56e946651d9019c",
       "imageLocalPath": "data/tossplace-menu/238090/images/14267209-오렌지-비앙코-dda910de0e.jpg",
       "imageHash": "dda910de0ece7d52a0b6ddcfbbd3ef6e0dc9d34497a543c355f61fa2781093e1",
       "imageStatus": "skipped-existing-url"
@@ -4752,125 +4814,6 @@
       "imageStatus": "skipped-existing-url"
     },
     {
-      "id": 10641666,
-      "categoryId": 985967,
-      "categoryTitle": "케이크",
-      "categoryTitleEn": "Cake",
-      "position": 1,
-      "title": "딸기포레누아",
-      "titleEn": "Strawberry Forêt noire",
-      "description": "상큼한 딸기, 부드러운 우유 크림, 달콤한 화이트 초콜릿이 만나 포근하게 완성된 딸기 케이크 🍓",
-      "descriptionEn": "A strawberry cake with a harmonious blend of fresh strawberries, smooth milk cream, and white chocolate.",
-      "state": "SOLD_OUT",
-      "priceValue": 12000,
-      "priceTitle": "기본",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-13/8a453da7-a2f8-4d0d-bf0d-73ce0bbcbf3e",
-      "labels": [
-        "인기"
-      ],
-      "optionSets": [
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "state": "ON_SALE"
-            }
-          ]
-        }
-      ],
-      "fingerprint": "88a7a17cc2df27d7ccf31efd3e2d55bbe6430095e69f340b384e1e60f091b314",
-      "imageLocalPath": "data/tossplace-menu/238090/images/10641666-딸기포레누아-a0bf52ee2f.jpg",
-      "imageHash": "a0bf52ee2f95df60f753e56e5e51ae7a1102b4c42bf9b44125b02dcca8568213",
-      "imageStatus": "skipped-existing-url"
-    },
-    {
-      "id": 10197088,
-      "categoryId": 985967,
-      "categoryTitle": "케이크",
-      "categoryTitleEn": "Cake",
-      "position": 2,
-      "title": "교토말차쇼콜라",
-      "titleEn": "Kyoto Matcha Chocolat",
-      "description": "꾸덕한 갸또 시트와 말차 가나슈에\n부드러운 우유 크림이 어우러진 케이크",
-      "descriptionEn": "White chocolate matcha cake with creamy matcha ganache — a melt-in-your-mouth delight.",
-      "state": "SOLD_OUT",
-      "priceValue": 10900,
-      "priceTitle": "기본",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/5058ffa0-185b-446a-a2b0-8f8701d1ca87",
-      "labels": [],
-      "optionSets": [
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "state": "ON_SALE"
-            }
-          ]
-        }
-      ],
-      "fingerprint": "90e2d2b6e94a31310c34749fa3ed6dca345f1596534faa1129e76503fa6ae945",
-      "imageLocalPath": "data/tossplace-menu/238090/images/10197088-교토말차쇼콜라-9d28d3d031.jpg",
-      "imageHash": "9d28d3d031d728cd946817c735c6dd9ba1693b50a7c16e5636b47a33b131f455",
-      "imageStatus": "skipped-existing-url"
-    },
-    {
-      "id": 10842350,
-      "categoryId": 985967,
-      "categoryTitle": "케이크",
-      "categoryTitleEn": "Cake",
-      "position": 3,
-      "title": "얼그레이 무화과",
-      "titleEn": "Earl Grey Fig",
-      "description": "달콤한 무화과가 듬뿍 들어간 고소한 시트 위에,\n향긋한 얼그레이 크림을 올린 부드러운 케이크 ☕🍰",
-      "descriptionEn": "A soft cake layered with nutty sponge filled with sweet figs, topped with fragrant Earl Grey cream ☕🍰",
-      "state": "SOLD_OUT",
-      "priceValue": 10900,
-      "priceTitle": "기본",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/965186ba-98fb-4c6b-bdd7-15c905728f22",
-      "labels": [],
-      "optionSets": [
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "state": "ON_SALE"
-            }
-          ]
-        }
-      ],
-      "fingerprint": "df0d6b70fdb063d8aff2fd864d6a523b852106c107a8fd259b735cb18cf74e6a",
-      "imageLocalPath": "data/tossplace-menu/238090/images/10842350-얼그레이-무화과-0f5f5e5bf2.jpg",
-      "imageHash": "0f5f5e5bf2263c6d32c3cf25d28b16a234dd70a0ccd3b2088184f007f50fbc48",
-      "imageStatus": "skipped-existing-url"
-    },
-    {
       "id": 10192464,
       "categoryId": 985967,
       "categoryTitle": "케이크",
@@ -4977,6 +4920,47 @@
       "imageLocalPath": "data/tossplace-menu/238090/images/10652155-케이크-초-8ae83ded46.jpg",
       "imageHash": "8ae83ded46ea1c86e242e363810d5c8537cc2bcf6de2268d853616770c3bf6c4",
       "imageStatus": "skipped-existing-url"
+    },
+    {
+      "id": 19670767,
+      "categoryId": 985967,
+      "categoryTitle": "케이크",
+      "categoryTitleEn": "Cake",
+      "position": 17,
+      "title": "[윈터시즌] 딸기눈사람케이크",
+      "titleEn": "[Seasonal]Strawberry Snowman Cake",
+      "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
+      "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
+      "state": "ON_SALE",
+      "priceValue": 12000,
+      "priceTitle": "기본",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/ecd84f73-e590-47fe-8a7a-1bee72745f93",
+      "labels": [
+        "신규"
+      ],
+      "optionSets": [
+        {
+          "id": 377185,
+          "title": "하트 초",
+          "titleEn": "Heart Candle ",
+          "required": false,
+          "minChoices": 0,
+          "maxChoices": 1,
+          "choices": [
+            {
+              "id": 1168613,
+              "title": "하트 초",
+              "titleEn": "Heart Candle ",
+              "priceValue": 1500,
+              "state": "ON_SALE"
+            }
+          ]
+        }
+      ],
+      "fingerprint": "6e51afed70a791cd8da0ccd979e2e9dd887c0377141fa8a6abedf2fb5c955295",
+      "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
+      "imageHash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
+      "imageStatus": "downloaded"
     },
     {
       "id": 13579307,
