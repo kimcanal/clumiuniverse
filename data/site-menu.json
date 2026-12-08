@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:08:26.356Z",
+  "generatedAt": "2026-12-08T06:55:36.568Z",
   "merchantId": 238090,
   "items": [
     {
@@ -590,7 +590,7 @@
       "categoryTitleEn": "Cake",
       "title": "초콜릿로쉐케익",
       "description": "부드러운 스페인산 고급 초콜릿 위에 고소하게 구운 헤이즐넛을 올려\n한 입 베어 물면 진한 초콜릿 풍미가 가득 퍼지는 케이크",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "인기"
       ],
@@ -852,7 +852,7 @@
       "description": "계절 과일의 상큼함을 담아 가볍고 산뜻하게 즐기는 과일 파르페입니다.\n향긋하고 달콤한 설향딸기가 올라가 한입 한입 더 특별한 맛을 선물해요. 🍓❄️",
       "state": "ON_SALE",
       "labels": [],
-      "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-과일파르페-0d2467dd08.webp"
+      "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.webp"
     },
     {
       "id": 7411076,
@@ -890,7 +890,7 @@
       "categoryTitleEn": "CLUMI Goods",
       "title": "클루미 버터쿠키[1개]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리 고급 쿠키",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "인기"
       ],
@@ -902,7 +902,7 @@
       "categoryTitleEn": "CLUMI Goods",
       "title": "클루미 버터쿠키[2개]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리에 가까운 쿠키",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "신규"
       ],

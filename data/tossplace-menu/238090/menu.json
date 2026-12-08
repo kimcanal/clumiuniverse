@@ -2,17 +2,17 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-07T02:08:26.356Z",
+  "fetchedAt": "2026-12-08T06:55:36.568Z",
   "summary": {
     "total": 88,
-    "added": 2,
-    "changed": 2,
+    "added": 0,
+    "changed": 4,
     "unchanged": 84,
-    "removed": 3
+    "removed": 0
   },
   "imageSummary": {
-    "skipped-existing-url": 86,
-    "downloaded": 2
+    "skipped-existing-url": 87,
+    "downloaded": 1
   },
   "checks": {
     "missingImages": [],
@@ -2083,7 +2083,7 @@
       "fingerprint": "7345d59f926af093d522fa97ca4e3530b1ebddd0e2df3aa6b696934a460a48c5",
       "imageLocalPath": "data/tossplace-menu/238090/images/19671216-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
       "imageHash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 6978203,
@@ -4823,7 +4823,7 @@
       "titleEn": "Chocolate Roche Cake",
       "description": "부드러운 스페인산 고급 초콜릿 위에 고소하게 구운 헤이즐넛을 올려\n한 입 베어 물면 진한 초콜릿 풍미가 가득 퍼지는 케이크",
       "descriptionEn": "Chocolate-coated cake with roasted hazelnuts and rich chocolate flavor.",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 10900,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/643d509d-6f8f-4186-a5ba-28c4839cc761",
@@ -4849,7 +4849,7 @@
           ]
         }
       ],
-      "fingerprint": "cd65ec7707ff0a4eed5f0e599d14e98080b709f368b6c48bab968e2da7e2dfd7",
+      "fingerprint": "cd8e9b4f2157263db12aa960f37d4561990a1f1d6254b1fe381051b34d8d50d6",
       "imageLocalPath": "data/tossplace-menu/238090/images/10192464-초콜릿로쉐케익-52fe1dcc82.jpg",
       "imageHash": "52fe1dcc82b800fd1494dbfa9cf12ca59474a0af9d602087499a9d4e9a1ce6fe",
       "imageStatus": "skipped-existing-url"
@@ -4960,7 +4960,7 @@
       "fingerprint": "6e51afed70a791cd8da0ccd979e2e9dd887c0377141fa8a6abedf2fb5c955295",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
       "imageHash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 13579307,
@@ -5722,13 +5722,13 @@
       "state": "ON_SALE",
       "priceValue": 15000,
       "priceTitle": "기본",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-01-04/f84edaad-9a65-49e9-b883-88b05fdf4f36",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
       "labels": [],
       "optionSets": [],
-      "fingerprint": "49829f6869ca49c2e93bceef0fdbc56b137b0caec92c99a59fd56cf03083ad8f",
-      "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-과일파르페-0d2467dd08.jpg",
-      "imageHash": "0d2467dd089fad16e8d3661c657aa363bdf106866bdfd5894cc47ba754550840",
-      "imageStatus": "skipped-existing-url"
+      "fingerprint": "a739cf96ec45fd5dde9cffa9f95ef7e715ddaa3f98de81966c44beaa5208fa57",
+      "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.jpg",
+      "imageHash": "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea",
+      "imageStatus": "downloaded"
     },
     {
       "id": 7411076,
@@ -5842,7 +5842,7 @@
       "titleEn": "Clumi Butter cookie [1]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리 고급 쿠키",
       "descriptionEn": "Almond Butter Gluten-Free Premium Cookies",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 2500,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-11-21/453e8605-b6ae-421c-ab12-a362cf7e49ad",
@@ -5850,7 +5850,7 @@
         "인기"
       ],
       "optionSets": [],
-      "fingerprint": "e7f6c3191cc5f60e76a4543a22887c504505e9b13c921bd65c1ffea9deddf848",
+      "fingerprint": "36c1eaae2889bd5143e3f11535e94f2d72e1793166463ce8c545ac5c1d436e66",
       "imageLocalPath": "data/tossplace-menu/238090/images/8572545-클루미-버터쿠키-1개-9db76e8662.jpg",
       "imageHash": "9db76e8662206de11921600fb1749ca06685c98bb166d3746805f9edf373a0d4",
       "imageStatus": "skipped-existing-url"
@@ -5865,7 +5865,7 @@
       "titleEn": "Clumi Butter cookie [2]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리에 가까운 쿠키",
       "descriptionEn": "Almond Butter Gluten Less Premium Cookies",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 5000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-03-05/fbe000d6-5fe4-4022-881e-eb1cca36fb8e",
@@ -5873,7 +5873,7 @@
         "신규"
       ],
       "optionSets": [],
-      "fingerprint": "0f7df797592aeaab8b2496f60c4aade4ddbf25189c299338fa0924e598d46c00",
+      "fingerprint": "60227eab3fb653b33154f240638be8a22a3ffdfa5863f38d2f34d1a5a8593065",
       "imageLocalPath": "data/tossplace-menu/238090/images/9117943-클루미-버터쿠키-2개-10f895be27.jpg",
       "imageHash": "10f895be27e0d8a428655fd45b1ebe850f94c9936f6411cac0cd5329bb14a1c7",
       "imageStatus": "skipped-existing-url"

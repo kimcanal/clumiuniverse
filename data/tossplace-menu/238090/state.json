@@ -553,14 +553,6 @@
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-24/9739df27-1f25-44a4-b2bb-b7ec7abcba17",
       "updatedAt": "2026-10-24T22:46:01.398Z"
     },
-    "https://place-static.tossplace.com/public/live/PUBLIC/2026-01-04/f84edaad-9a65-49e9-b883-88b05fdf4f36": {
-      "localPath": "data/tossplace-menu/238090/images/7411040-삿포로-과일파르페-0d2467dd08.jpg",
-      "hash": "0d2467dd089fad16e8d3661c657aa363bdf106866bdfd5894cc47ba754550840",
-      "itemId": 7411040,
-      "title": "삿포로 과일파르페",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-01-04/f84edaad-9a65-49e9-b883-88b05fdf4f36",
-      "updatedAt": "2026-10-31T00:12:39.672Z"
-    },
     "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-30/37ec8436-7997-4b6e-ab51-f170fe45819e": {
       "localPath": "data/tossplace-menu/238090/images/10077936-삿포로-초코-파르페-e255157cdb.jpg",
       "hash": "e255157cdb0e8e04b3ee0eadacf392050cc30cc62d911cc41fb3d620a1bea622",
@@ -720,6 +712,14 @@
       "title": "[윈터시즌] 딸기눈사람케이크",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/ecd84f73-e590-47fe-8a7a-1bee72745f93",
       "updatedAt": "2026-12-07T02:08:26.355Z"
+    },
+    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f": {
+      "localPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.jpg",
+      "hash": "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea",
+      "itemId": 7411040,
+      "title": "삿포로 딸기 파르페",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
+      "updatedAt": "2026-12-08T06:55:36.567Z"
     }
   },
   "imagesByHash": {
@@ -1219,14 +1219,6 @@
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-24/9739df27-1f25-44a4-b2bb-b7ec7abcba17",
       "updatedAt": "2026-10-24T22:46:01.398Z"
     },
-    "0d2467dd089fad16e8d3661c657aa363bdf106866bdfd5894cc47ba754550840": {
-      "localPath": "data/tossplace-menu/238090/images/7411040-삿포로-과일파르페-0d2467dd08.jpg",
-      "hash": "0d2467dd089fad16e8d3661c657aa363bdf106866bdfd5894cc47ba754550840",
-      "itemId": 7411040,
-      "title": "삿포로 과일파르페",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-01-04/f84edaad-9a65-49e9-b883-88b05fdf4f36",
-      "updatedAt": "2026-10-31T00:12:39.672Z"
-    },
     "e255157cdb0e8e04b3ee0eadacf392050cc30cc62d911cc41fb3d620a1bea622": {
       "localPath": "data/tossplace-menu/238090/images/10077936-삿포로-초코-파르페-e255157cdb.jpg",
       "hash": "e255157cdb0e8e04b3ee0eadacf392050cc30cc62d911cc41fb3d620a1bea622",
@@ -1370,6 +1362,14 @@
       "title": "[윈터시즌] 딸기눈사람케이크",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/ecd84f73-e590-47fe-8a7a-1bee72745f93",
       "updatedAt": "2026-12-07T02:08:26.355Z"
+    },
+    "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea": {
+      "localPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.jpg",
+      "hash": "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea",
+      "itemId": 7411040,
+      "title": "삿포로 딸기 파르페",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
+      "updatedAt": "2026-12-08T06:55:36.567Z"
     }
   },
   "itemsById": {
@@ -1654,14 +1654,14 @@
       "updatedAt": "2026-07-21T04:15:20.254Z"
     },
     "7411040": {
-      "fingerprint": "49829f6869ca49c2e93bceef0fdbc56b137b0caec92c99a59fd56cf03083ad8f",
+      "fingerprint": "a739cf96ec45fd5dde9cffa9f95ef7e715ddaa3f98de81966c44beaa5208fa57",
       "title": "삿포로 딸기 파르페",
       "description": "계절 과일의 상큼함을 담아 가볍고 산뜻하게 즐기는 과일 파르페입니다.\n향긋하고 달콤한 설향딸기가 올라가 한입 한입 더 특별한 맛을 선물해요. 🍓❄️",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-01-04/f84edaad-9a65-49e9-b883-88b05fdf4f36",
-      "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-과일파르페-0d2467dd08.jpg",
-      "imageHash": "0d2467dd089fad16e8d3661c657aa363bdf106866bdfd5894cc47ba754550840",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
+      "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.jpg",
+      "imageHash": "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea",
       "firstSeenAt": "2026-10-31T00:12:39.869Z",
-      "updatedAt": "2026-12-01T09:38:14.978Z"
+      "updatedAt": "2026-12-08T06:55:36.568Z"
     },
     "7411076": {
       "fingerprint": "ac5b06838955b5001f5a4ac13f045c5de447389a4bff429565944c1ad863d2c4",
@@ -1744,14 +1744,14 @@
       "updatedAt": "2026-11-15T00:27:34.939Z"
     },
     "8572545": {
-      "fingerprint": "e7f6c3191cc5f60e76a4543a22887c504505e9b13c921bd65c1ffea9deddf848",
+      "fingerprint": "36c1eaae2889bd5143e3f11535e94f2d72e1793166463ce8c545ac5c1d436e66",
       "title": "클루미 버터쿠키[1개]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리 고급 쿠키",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-11-21/453e8605-b6ae-421c-ab12-a362cf7e49ad",
       "imageLocalPath": "data/tossplace-menu/238090/images/8572545-클루미-버터쿠키-1개-9db76e8662.jpg",
       "imageHash": "9db76e8662206de11921600fb1749ca06685c98bb166d3746805f9edf373a0d4",
       "firstSeenAt": "2026-07-21T04:15:20.254Z",
-      "updatedAt": "2026-07-21T04:15:20.254Z"
+      "updatedAt": "2026-12-08T06:55:36.568Z"
     },
     "9018438": {
       "fingerprint": "5190d612cdace396b3d7b82a135aab462717034334e2e0fbb5430bb3172a47e0",
@@ -1774,14 +1774,14 @@
       "updatedAt": "2026-07-21T04:15:20.254Z"
     },
     "9117943": {
-      "fingerprint": "0f7df797592aeaab8b2496f60c4aade4ddbf25189c299338fa0924e598d46c00",
+      "fingerprint": "60227eab3fb653b33154f240638be8a22a3ffdfa5863f38d2f34d1a5a8593065",
       "title": "클루미 버터쿠키[2개]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리에 가까운 쿠키",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-03-05/fbe000d6-5fe4-4022-881e-eb1cca36fb8e",
       "imageLocalPath": "data/tossplace-menu/238090/images/9117943-클루미-버터쿠키-2개-10f895be27.jpg",
       "imageHash": "10f895be27e0d8a428655fd45b1ebe850f94c9936f6411cac0cd5329bb14a1c7",
       "firstSeenAt": "2026-07-21T04:15:20.254Z",
-      "updatedAt": "2026-07-21T04:15:20.254Z"
+      "updatedAt": "2026-12-08T06:55:36.568Z"
     },
     "9142726": {
       "fingerprint": "9ae82abf58cbe9be76bf74b6dae058a6c6ad4204890dfd8be292ec6207e6bd4c",
@@ -1884,14 +1884,14 @@
       "updatedAt": "2026-11-22T00:44:53.392Z"
     },
     "10192464": {
-      "fingerprint": "cd65ec7707ff0a4eed5f0e599d14e98080b709f368b6c48bab968e2da7e2dfd7",
+      "fingerprint": "cd8e9b4f2157263db12aa960f37d4561990a1f1d6254b1fe381051b34d8d50d6",
       "title": "초콜릿로쉐케익",
       "description": "부드러운 스페인산 고급 초콜릿 위에 고소하게 구운 헤이즐넛을 올려\n한 입 베어 물면 진한 초콜릿 풍미가 가득 퍼지는 케이크",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/643d509d-6f8f-4186-a5ba-28c4839cc761",
       "imageLocalPath": "data/tossplace-menu/238090/images/10192464-초콜릿로쉐케익-52fe1dcc82.jpg",
       "imageHash": "52fe1dcc82b800fd1494dbfa9cf12ca59474a0af9d602087499a9d4e9a1ce6fe",
       "firstSeenAt": "2026-11-29T01:43:10.823Z",
-      "updatedAt": "2026-11-29T01:43:10.823Z"
+      "updatedAt": "2026-12-08T06:55:36.568Z"
     },
     "10639334": {
       "fingerprint": "25f47458487b1042b624e6b1bec49ffccc35e65e79ebc828aff95bc224c1ab39",
@@ -2256,20 +2256,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-15T00:27:34.939Z",
-      "summary": {
-        "total": 87,
-        "added": 0,
-        "changed": 20,
-        "unchanged": 67,
-        "removed": 0
-      },
-      "imageSummary": {
-        "skipped-existing-url": 86,
-        "missing": 1
-      }
-    },
-    {
       "at": "2026-11-16T00:27:58.962Z",
       "summary": {
         "total": 86,
@@ -2530,7 +2516,21 @@
         "skipped-existing-url": 86,
         "downloaded": 2
       }
+    },
+    {
+      "at": "2026-12-08T06:55:36.568Z",
+      "summary": {
+        "total": 88,
+        "added": 0,
+        "changed": 4,
+        "unchanged": 84,
+        "removed": 0
+      },
+      "imageSummary": {
+        "skipped-existing-url": 87,
+        "downloaded": 1
+      }
     }
   ],
-  "lastRunAt": "2026-12-07T02:08:26.356Z"
+  "lastRunAt": "2026-12-08T06:55:36.568Z"
 }
