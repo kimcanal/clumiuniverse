@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:55:36.568Z",
+  "generatedAt": "2026-12-10T09:05:32.407Z",
   "merchantId": 238090,
   "items": [
     {
@@ -211,6 +211,30 @@
         "신규"
       ],
       "imageLocalPath": "data/tossplace-menu/238090/images/19671216-윈터시즌-딸기눈사람케이크-d2ebaae146.webp"
+    },
+    {
+      "id": 19791046,
+      "categoryTitle": "윈터시즌메뉴",
+      "categoryTitleEn": "Winter season menu",
+      "title": "딸왕와 & 커피2",
+      "description": "클루미 인기 와플  딸기왕창와플과 아메리카노 2잔으로 구성된 알차고 맛있는 세트",
+      "state": "ON_SALE",
+      "labels": [
+        "신규"
+      ],
+      "imageLocalPath": "data/tossplace-menu/238090/images/19791046-딸왕와-커피2-48c5379592.webp"
+    },
+    {
+      "id": 19791531,
+      "categoryTitle": "윈터시즌메뉴",
+      "categoryTitleEn": "Winter season menu",
+      "title": "베리베리와플 & 커피2",
+      "description": "클루미 인기 와플  베리베리와플과 아메리카노 2잔으로 구성된 알차고 맛있는 세트",
+      "state": "ON_SALE",
+      "labels": [
+        "신규"
+      ],
+      "imageLocalPath": "data/tossplace-menu/238090/images/19791531-베리베리와플-커피2-00b6b444bf.webp"
     },
     {
       "id": 6978203,

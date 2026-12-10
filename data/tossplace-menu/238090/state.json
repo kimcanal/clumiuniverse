@@ -720,6 +720,22 @@
       "title": "삿포로 딸기 파르페",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
       "updatedAt": "2026-12-08T06:55:36.567Z"
+    },
+    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/b0c4fe22-9b9f-4aef-ae65-6e9a0cb4f781": {
+      "localPath": "data/tossplace-menu/238090/images/19791046-딸왕와-커피2-48c5379592.jpg",
+      "hash": "48c5379592e03a2c904e6159caaf5f550964dd0c737afeaddac844a50d70f872",
+      "itemId": 19791046,
+      "title": "딸왕와 & 커피2",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/b0c4fe22-9b9f-4aef-ae65-6e9a0cb4f781",
+      "updatedAt": "2026-12-10T09:05:32.394Z"
+    },
+    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/3af4a249-1d51-4ce6-a09c-af02521da69d": {
+      "localPath": "data/tossplace-menu/238090/images/19791531-베리베리와플-커피2-00b6b444bf.jpg",
+      "hash": "00b6b444bf32c197f417e412dc4315500f09eb89cbaf0853848af7f0df2d4bc4",
+      "itemId": 19791531,
+      "title": "베리베리와플 & 커피2",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/3af4a249-1d51-4ce6-a09c-af02521da69d",
+      "updatedAt": "2026-12-10T09:05:32.406Z"
     }
   },
   "imagesByHash": {
@@ -1370,6 +1386,22 @@
       "title": "삿포로 딸기 파르페",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
       "updatedAt": "2026-12-08T06:55:36.567Z"
+    },
+    "48c5379592e03a2c904e6159caaf5f550964dd0c737afeaddac844a50d70f872": {
+      "localPath": "data/tossplace-menu/238090/images/19791046-딸왕와-커피2-48c5379592.jpg",
+      "hash": "48c5379592e03a2c904e6159caaf5f550964dd0c737afeaddac844a50d70f872",
+      "itemId": 19791046,
+      "title": "딸왕와 & 커피2",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/b0c4fe22-9b9f-4aef-ae65-6e9a0cb4f781",
+      "updatedAt": "2026-12-10T09:05:32.394Z"
+    },
+    "00b6b444bf32c197f417e412dc4315500f09eb89cbaf0853848af7f0df2d4bc4": {
+      "localPath": "data/tossplace-menu/238090/images/19791531-베리베리와플-커피2-00b6b444bf.jpg",
+      "hash": "00b6b444bf32c197f417e412dc4315500f09eb89cbaf0853848af7f0df2d4bc4",
+      "itemId": 19791531,
+      "title": "베리베리와플 & 커피2",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/3af4a249-1d51-4ce6-a09c-af02521da69d",
+      "updatedAt": "2026-12-10T09:05:32.406Z"
     }
   },
   "itemsById": {
@@ -2252,23 +2284,29 @@
       "imageHash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
       "firstSeenAt": "2026-12-07T02:08:26.356Z",
       "updatedAt": "2026-12-07T02:08:26.356Z"
+    },
+    "19791046": {
+      "fingerprint": "a312629905af68e2334fb976dc75818b7892559f738c5bfa861763610b89517c",
+      "title": "딸왕와 & 커피2",
+      "description": "클루미 인기 와플  딸기왕창와플과 아메리카노 2잔으로 구성된 알차고 맛있는 세트",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/b0c4fe22-9b9f-4aef-ae65-6e9a0cb4f781",
+      "imageLocalPath": "data/tossplace-menu/238090/images/19791046-딸왕와-커피2-48c5379592.jpg",
+      "imageHash": "48c5379592e03a2c904e6159caaf5f550964dd0c737afeaddac844a50d70f872",
+      "firstSeenAt": "2026-12-10T09:05:32.407Z",
+      "updatedAt": "2026-12-10T09:05:32.407Z"
+    },
+    "19791531": {
+      "fingerprint": "8f5c0ad32b46130e0a44210b3c7727fb7125ad3b21c70a07806df79d1cd0fa33",
+      "title": "베리베리와플 & 커피2",
+      "description": "클루미 인기 와플  베리베리와플과 아메리카노 2잔으로 구성된 알차고 맛있는 세트",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/3af4a249-1d51-4ce6-a09c-af02521da69d",
+      "imageLocalPath": "data/tossplace-menu/238090/images/19791531-베리베리와플-커피2-00b6b444bf.jpg",
+      "imageHash": "00b6b444bf32c197f417e412dc4315500f09eb89cbaf0853848af7f0df2d4bc4",
+      "firstSeenAt": "2026-12-10T09:05:32.407Z",
+      "updatedAt": "2026-12-10T09:05:32.407Z"
     }
   },
   "runs": [
-    {
-      "at": "2026-11-16T00:27:58.962Z",
-      "summary": {
-        "total": 86,
-        "added": 0,
-        "changed": 5,
-        "unchanged": 81,
-        "removed": 1
-      },
-      "imageSummary": {
-        "skipped-existing-url": 85,
-        "missing": 1
-      }
-    },
     {
       "at": "2026-11-17T03:15:38.693Z",
       "summary": {
@@ -2530,7 +2568,21 @@
         "skipped-existing-url": 87,
         "downloaded": 1
       }
+    },
+    {
+      "at": "2026-12-10T09:05:32.407Z",
+      "summary": {
+        "total": 90,
+        "added": 2,
+        "changed": 0,
+        "unchanged": 88,
+        "removed": 0
+      },
+      "imageSummary": {
+        "skipped-existing-url": 88,
+        "downloaded": 2
+      }
     }
   ],
-  "lastRunAt": "2026-12-08T06:55:36.568Z"
+  "lastRunAt": "2026-12-10T09:05:32.407Z"
 }
