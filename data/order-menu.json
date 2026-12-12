@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:40:18.002Z",
+  "generatedAt": "2026-12-12T10:47:56.383Z",
   "merchantId": 238090,
   "items": [
     {
@@ -1610,7 +1610,7 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "신규"
       ],
@@ -1633,362 +1633,7 @@
           ]
         }
       ],
-      "imageLocalPath": "data/tossplace-menu/238090/images/19671216-윈터시즌-딸기눈사람케이크-d2ebaae146.webp"
-    },
-    {
-      "id": 19791046,
-      "categoryTitle": "윈터시즌메뉴",
-      "categoryTitleEn": "Winter season menu",
-      "title": "딸왕와 & 커피2",
-      "titleEn": "Strawberry Overload Waffle & 2 Coffees",
-      "description": "클루미 인기 와플  딸기왕창와플과 아메리카노 2잔으로 구성된 알차고 맛있는 세트",
-      "descriptionEn": "A hearty and delicious set featuring Clumi's signature Strawberry Overload Waffle and two Americanos.",
-      "priceValue": 27000,
-      "priceTitle": "기본",
-      "available": true,
-      "labels": [
-        "신규"
-      ],
-      "optionSets": [
-        {
-          "id": 296010,
-          "title": "원두 선택",
-          "titleEn": "beans",
-          "required": true,
-          "minChoices": 1,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 901204,
-              "title": "고소한 원두",
-              "titleEn": "savory beans",
-              "priceValue": 0,
-              "available": true
-            },
-            {
-              "id": 901205,
-              "title": "산미있는 원두",
-              "titleEn": "acidity beans",
-              "priceValue": 0,
-              "available": true
-            },
-            {
-              "id": 901206,
-              "title": "디카페인 원두",
-              "titleEn": "decaffeine",
-              "priceValue": 500,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 294937,
-          "title": "온도",
-          "titleEn": "temperature",
-          "required": true,
-          "minChoices": 1,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 897956,
-              "title": "따뜻하게",
-              "titleEn": "HOT",
-              "priceValue": 0,
-              "available": true
-            },
-            {
-              "id": 897957,
-              "title": "차갑게",
-              "titleEn": "ICE ",
-              "priceValue": 0,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 294938,
-          "title": "커피 옵션",
-          "titleEn": "Coffee Option",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 897960,
-              "title": "샷 추가",
-              "titleEn": "Extra Shot",
-              "priceValue": 500,
-              "available": true
-            },
-            {
-              "id": 901463,
-              "title": "연하게",
-              "titleEn": "one shot",
-              "priceValue": 0,
-              "available": true
-            },
-            {
-              "id": 901465,
-              "title": "바닐라시럽추가",
-              "titleEn": "vanilla syrup",
-              "priceValue": 500,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 296015,
-          "title": "오트 변경",
-          "titleEn": "Oat milk",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 901219,
-              "title": "오트 변경",
-              "titleEn": "Oat milk",
-              "priceValue": 800,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 296097,
-          "title": "샷 추가",
-          "titleEn": "샷 추가",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 901470,
-              "title": "샷추가(고소)",
-              "titleEn": "샷추가(고소)",
-              "priceValue": 500,
-              "available": true
-            },
-            {
-              "id": 901471,
-              "title": "샷추가(산미)",
-              "titleEn": "샷추가(산미)",
-              "priceValue": 500,
-              "available": true
-            },
-            {
-              "id": 901472,
-              "title": "디카페인 샷 추가",
-              "titleEn": "디카페인 샷 추가",
-              "priceValue": 1000,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 302280,
-          "title": "라떼 변경",
-          "titleEn": "Cafe Latte",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 923610,
-              "title": "카페라떼(핫)",
-              "titleEn": "Hot Cafe Latte",
-              "priceValue": 1000,
-              "available": true
-            },
-            {
-              "id": 923611,
-              "title": "카페라떼(아이스)",
-              "titleEn": "Ice Cafe Latte",
-              "priceValue": 1000,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "available": true
-            }
-          ]
-        }
-      ],
-      "imageLocalPath": "data/tossplace-menu/238090/images/19791046-딸왕와-커피2-48c5379592.webp"
-    },
-    {
-      "id": 19791531,
-      "categoryTitle": "윈터시즌메뉴",
-      "categoryTitleEn": "Winter season menu",
-      "title": "베리베리와플 & 커피2",
-      "titleEn": "Berry Berry Waffle & 2 Coffees",
-      "description": "클루미 인기 와플  베리베리와플과 아메리카노 2잔으로 구성된 알차고 맛있는 세트",
-      "descriptionEn": "A hearty and delicious set featuring Clumi's signature waffle topped with strawberries and blueberries, served with two Americanos.",
-      "priceValue": 27000,
-      "priceTitle": "기본",
-      "available": true,
-      "labels": [
-        "신규"
-      ],
-      "optionSets": [
-        {
-          "id": 296010,
-          "title": "원두 선택",
-          "titleEn": "beans",
-          "required": true,
-          "minChoices": 1,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 901204,
-              "title": "고소한 원두",
-              "titleEn": "savory beans",
-              "priceValue": 0,
-              "available": true
-            },
-            {
-              "id": 901205,
-              "title": "산미있는 원두",
-              "titleEn": "acidity beans",
-              "priceValue": 0,
-              "available": true
-            },
-            {
-              "id": 901206,
-              "title": "디카페인 원두",
-              "titleEn": "decaffeine",
-              "priceValue": 500,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 294937,
-          "title": "온도",
-          "titleEn": "temperature",
-          "required": true,
-          "minChoices": 1,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 897956,
-              "title": "따뜻하게",
-              "titleEn": "HOT",
-              "priceValue": 0,
-              "available": true
-            },
-            {
-              "id": 897957,
-              "title": "차갑게",
-              "titleEn": "ICE ",
-              "priceValue": 0,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 294938,
-          "title": "커피 옵션",
-          "titleEn": "Coffee Option",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 897960,
-              "title": "샷 추가",
-              "titleEn": "Extra Shot",
-              "priceValue": 500,
-              "available": true
-            },
-            {
-              "id": 901463,
-              "title": "연하게",
-              "titleEn": "one shot",
-              "priceValue": 0,
-              "available": true
-            },
-            {
-              "id": 901465,
-              "title": "바닐라시럽추가",
-              "titleEn": "vanilla syrup",
-              "priceValue": 500,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 296015,
-          "title": "오트 변경",
-          "titleEn": "Oat milk",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 901219,
-              "title": "오트 변경",
-              "titleEn": "Oat milk",
-              "priceValue": 800,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 302280,
-          "title": "라떼 변경",
-          "titleEn": "Cafe Latte",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 923610,
-              "title": "카페라떼(핫)",
-              "titleEn": "Hot Cafe Latte",
-              "priceValue": 1000,
-              "available": true
-            },
-            {
-              "id": 923611,
-              "title": "카페라떼(아이스)",
-              "titleEn": "Ice Cafe Latte",
-              "priceValue": 1000,
-              "available": true
-            }
-          ]
-        },
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "available": true
-            }
-          ]
-        }
-      ],
-      "imageLocalPath": "data/tossplace-menu/238090/images/19791531-베리베리와플-커피2-00b6b444bf.webp"
+      "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.webp"
     },
     {
       "id": 6978203,
@@ -4627,7 +4272,7 @@
       "descriptionEn": "Sweet, nutty chestnut cream\nmelts softly in your mouth with every bite.",
       "priceValue": 10900,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "신규"
       ],
@@ -4676,7 +4321,7 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "신규"
       ],
@@ -4699,7 +4344,7 @@
           ]
         }
       ],
-      "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-d2ebaae146.webp"
+      "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.webp"
     },
     {
       "id": 13579307,
@@ -5345,7 +4990,9 @@
       "priceValue": 15000,
       "priceTitle": "기본",
       "available": true,
-      "labels": [],
+      "labels": [
+        "인기"
+      ],
       "optionSets": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.webp"
     },
@@ -5360,7 +5007,9 @@
       "priceValue": 15000,
       "priceTitle": "기본",
       "available": true,
-      "labels": [],
+      "labels": [
+        "인기"
+      ],
       "optionSets": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/7411076-삿포로초코파르페-97216e9a5a.webp"
     },

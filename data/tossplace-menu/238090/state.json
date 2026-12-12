@@ -697,22 +697,6 @@
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/643d509d-6f8f-4186-a5ba-28c4839cc761",
       "updatedAt": "2026-11-29T01:43:10.822Z"
     },
-    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/2ad57657-3970-4019-8c29-967bdd627ced": {
-      "localPath": "data/tossplace-menu/238090/images/19671216-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
-      "hash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
-      "itemId": 19671216,
-      "title": "[윈터시즌]딸기눈사람케이크",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/2ad57657-3970-4019-8c29-967bdd627ced",
-      "updatedAt": "2026-12-07T02:08:26.355Z"
-    },
-    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/ecd84f73-e590-47fe-8a7a-1bee72745f93": {
-      "localPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
-      "hash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
-      "itemId": 19670767,
-      "title": "[윈터시즌] 딸기눈사람케이크",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/ecd84f73-e590-47fe-8a7a-1bee72745f93",
-      "updatedAt": "2026-12-07T02:08:26.355Z"
-    },
     "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f": {
       "localPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.jpg",
       "hash": "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea",
@@ -720,22 +704,6 @@
       "title": "삿포로 딸기 파르페",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
       "updatedAt": "2026-12-08T06:55:36.567Z"
-    },
-    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/b0c4fe22-9b9f-4aef-ae65-6e9a0cb4f781": {
-      "localPath": "data/tossplace-menu/238090/images/19791046-딸왕와-커피2-48c5379592.jpg",
-      "hash": "48c5379592e03a2c904e6159caaf5f550964dd0c737afeaddac844a50d70f872",
-      "itemId": 19791046,
-      "title": "딸왕와 & 커피2",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/b0c4fe22-9b9f-4aef-ae65-6e9a0cb4f781",
-      "updatedAt": "2026-12-10T09:05:32.394Z"
-    },
-    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/3af4a249-1d51-4ce6-a09c-af02521da69d": {
-      "localPath": "data/tossplace-menu/238090/images/19791531-베리베리와플-커피2-00b6b444bf.jpg",
-      "hash": "00b6b444bf32c197f417e412dc4315500f09eb89cbaf0853848af7f0df2d4bc4",
-      "itemId": 19791531,
-      "title": "베리베리와플 & 커피2",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/3af4a249-1d51-4ce6-a09c-af02521da69d",
-      "updatedAt": "2026-12-10T09:05:32.406Z"
     },
     "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-13/8a453da7-a2f8-4d0d-bf0d-73ce0bbcbf3e": {
       "localPath": "data/tossplace-menu/238090/images/10641666-딸기포레누아-a0bf52ee2f.jpg",
@@ -752,6 +720,22 @@
       "title": "교토말차쇼콜라",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/5058ffa0-185b-446a-a2b0-8f8701d1ca87",
       "updatedAt": "2026-12-11T10:40:18.001Z"
+    },
+    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55": {
+      "localPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
+      "hash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
+      "itemId": 19670767,
+      "title": "[윈터시즌] 딸기눈사람케이크",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55",
+      "updatedAt": "2026-12-12T10:47:56.367Z"
+    },
+    "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9": {
+      "localPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
+      "hash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
+      "itemId": 19671216,
+      "title": "[윈터시즌]딸기눈사람케이크",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9",
+      "updatedAt": "2026-12-12T10:47:56.383Z"
     }
   },
   "imagesByHash": {
@@ -1387,14 +1371,6 @@
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/643d509d-6f8f-4186-a5ba-28c4839cc761",
       "updatedAt": "2026-11-29T01:43:10.822Z"
     },
-    "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5": {
-      "localPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
-      "hash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
-      "itemId": 19670767,
-      "title": "[윈터시즌] 딸기눈사람케이크",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/ecd84f73-e590-47fe-8a7a-1bee72745f93",
-      "updatedAt": "2026-12-07T02:08:26.355Z"
-    },
     "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea": {
       "localPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.jpg",
       "hash": "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea",
@@ -1402,22 +1378,6 @@
       "title": "삿포로 딸기 파르페",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
       "updatedAt": "2026-12-08T06:55:36.567Z"
-    },
-    "48c5379592e03a2c904e6159caaf5f550964dd0c737afeaddac844a50d70f872": {
-      "localPath": "data/tossplace-menu/238090/images/19791046-딸왕와-커피2-48c5379592.jpg",
-      "hash": "48c5379592e03a2c904e6159caaf5f550964dd0c737afeaddac844a50d70f872",
-      "itemId": 19791046,
-      "title": "딸왕와 & 커피2",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/b0c4fe22-9b9f-4aef-ae65-6e9a0cb4f781",
-      "updatedAt": "2026-12-10T09:05:32.394Z"
-    },
-    "00b6b444bf32c197f417e412dc4315500f09eb89cbaf0853848af7f0df2d4bc4": {
-      "localPath": "data/tossplace-menu/238090/images/19791531-베리베리와플-커피2-00b6b444bf.jpg",
-      "hash": "00b6b444bf32c197f417e412dc4315500f09eb89cbaf0853848af7f0df2d4bc4",
-      "itemId": 19791531,
-      "title": "베리베리와플 & 커피2",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/3af4a249-1d51-4ce6-a09c-af02521da69d",
-      "updatedAt": "2026-12-10T09:05:32.406Z"
     },
     "a0bf52ee2f95df60f753e56e5e51ae7a1102b4c42bf9b44125b02dcca8568213": {
       "localPath": "data/tossplace-menu/238090/images/10641666-딸기포레누아-a0bf52ee2f.jpg",
@@ -1434,6 +1394,14 @@
       "title": "교토말차쇼콜라",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/5058ffa0-185b-446a-a2b0-8f8701d1ca87",
       "updatedAt": "2026-12-11T10:40:18.001Z"
+    },
+    "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510": {
+      "localPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
+      "hash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
+      "itemId": 19670767,
+      "title": "[윈터시즌] 딸기눈사람케이크",
+      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55",
+      "updatedAt": "2026-12-12T10:47:56.367Z"
     }
   },
   "itemsById": {
@@ -1718,24 +1686,24 @@
       "updatedAt": "2026-07-21T04:15:20.254Z"
     },
     "7411040": {
-      "fingerprint": "a739cf96ec45fd5dde9cffa9f95ef7e715ddaa3f98de81966c44beaa5208fa57",
+      "fingerprint": "57393a00f3b41a98f4bc8c08729b8500a51d41105fc1c6c81027dd494cf01e29",
       "title": "삿포로 딸기 파르페",
       "description": "계절 과일의 상큼함을 담아 가볍고 산뜻하게 즐기는 과일 파르페입니다.\n향긋하고 달콤한 설향딸기가 올라가 한입 한입 더 특별한 맛을 선물해요. 🍓❄️",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-07/1b0175ca-2e65-429d-84b2-827c4dca642f",
       "imageLocalPath": "data/tossplace-menu/238090/images/7411040-삿포로-딸기-파르페-d1efdc0af6.jpg",
       "imageHash": "d1efdc0af6d87267909a0ec9db929d659b667498a1a9d8782cee84069d7f51ea",
       "firstSeenAt": "2026-10-31T00:12:39.869Z",
-      "updatedAt": "2026-12-08T06:55:36.568Z"
+      "updatedAt": "2026-12-12T10:47:56.383Z"
     },
     "7411076": {
-      "fingerprint": "ac5b06838955b5001f5a4ac13f045c5de447389a4bff429565944c1ad863d2c4",
+      "fingerprint": "ecbbb82f7596563a8daf613c973265e1f9c1a3ed99772bae04447d8fa6cfb333",
       "title": "삿포로초코파르페",
       "description": "깊고 진한 초콜릿을 담은 파르페, 달콤하면서도 깔끔한 풍미.",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-09-12/54524f4a-17f1-47a6-9889-91b712a3898f",
       "imageLocalPath": "data/tossplace-menu/238090/images/7411076-삿포로초코파르페-97216e9a5a.png",
       "imageHash": "97216e9a5a559c0e32a2172e5e3671e97a2644084c83192638673c0e01722445",
       "firstSeenAt": "2026-10-18T22:39:18.949Z",
-      "updatedAt": "2026-10-18T22:39:18.949Z"
+      "updatedAt": "2026-12-12T10:47:56.383Z"
     },
     "7499596": {
       "fingerprint": "5c693553cfabb18e6a7e1ce1dd22d404449e0c37c8c2fc0efb09167583a5f802",
@@ -2198,14 +2166,14 @@
       "updatedAt": "2026-10-31T00:12:39.869Z"
     },
     "17753479": {
-      "fingerprint": "8e51f24df08970094e333c033f60be2b9b3ccda1c5fc66df5e1b65f19ecd6c4a",
+      "fingerprint": "f98c960aa64cbd7ea75fe8dba1fa2a34460d47b9476be0dc62647b29ab8a4b77",
       "title": "밤 몽블랑",
       "description": "달콤하고 고소한 밤 크림이\n입안에서 사르르 녹아드는 몽블랑.\n",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-03/1c4cf3a6-a0b7-4bb1-864d-ec1c8a55f6a6",
       "imageLocalPath": "data/tossplace-menu/238090/images/17753479-밤-몽블랑-1800cf14aa.png",
       "imageHash": "1800cf14aabc96a8b21250ec859870bc84d7ffa81c532b3f29e8b167349ad719",
       "firstSeenAt": "2026-11-22T00:44:53.392Z",
-      "updatedAt": "2026-11-22T00:44:53.392Z"
+      "updatedAt": "2026-12-12T10:47:56.383Z"
     },
     "18186297": {
       "fingerprint": "f3f441535d69086b87ca34a7175390002e117e65386299dd39be4fc4c4a1dd97",
@@ -2318,61 +2286,27 @@
       "updatedAt": "2026-11-28T02:59:14.393Z"
     },
     "19670767": {
-      "fingerprint": "6e51afed70a791cd8da0ccd979e2e9dd887c0377141fa8a6abedf2fb5c955295",
+      "fingerprint": "27468bedb5e7d597e2866d1129cdac3e53bcda404832b388cd4fbd80d702aa12",
       "title": "[윈터시즌] 딸기눈사람케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/ecd84f73-e590-47fe-8a7a-1bee72745f93",
-      "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
-      "imageHash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55",
+      "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
+      "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "firstSeenAt": "2026-12-07T02:08:26.356Z",
-      "updatedAt": "2026-12-07T02:08:26.356Z"
+      "updatedAt": "2026-12-12T10:47:56.383Z"
     },
     "19671216": {
-      "fingerprint": "7345d59f926af093d522fa97ca4e3530b1ebddd0e2df3aa6b696934a460a48c5",
+      "fingerprint": "e121dbeb769fed47fc17434183293e7b6a90cb9d9625b51876e9e25f2c4ae126",
       "title": "[윈터시즌]딸기눈사람케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-06/2ad57657-3970-4019-8c29-967bdd627ced",
-      "imageLocalPath": "data/tossplace-menu/238090/images/19671216-윈터시즌-딸기눈사람케이크-d2ebaae146.jpg",
-      "imageHash": "d2ebaae1462924f2a0141dd37ee74e0cf2a3224d68d56dd19ad52c9f63648aa5",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9",
+      "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
+      "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "firstSeenAt": "2026-12-07T02:08:26.356Z",
-      "updatedAt": "2026-12-07T02:08:26.356Z"
-    },
-    "19791046": {
-      "fingerprint": "a312629905af68e2334fb976dc75818b7892559f738c5bfa861763610b89517c",
-      "title": "딸왕와 & 커피2",
-      "description": "클루미 인기 와플  딸기왕창와플과 아메리카노 2잔으로 구성된 알차고 맛있는 세트",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/b0c4fe22-9b9f-4aef-ae65-6e9a0cb4f781",
-      "imageLocalPath": "data/tossplace-menu/238090/images/19791046-딸왕와-커피2-48c5379592.jpg",
-      "imageHash": "48c5379592e03a2c904e6159caaf5f550964dd0c737afeaddac844a50d70f872",
-      "firstSeenAt": "2026-12-10T09:05:32.407Z",
-      "updatedAt": "2026-12-10T09:05:32.407Z"
-    },
-    "19791531": {
-      "fingerprint": "8f5c0ad32b46130e0a44210b3c7727fb7125ad3b21c70a07806df79d1cd0fa33",
-      "title": "베리베리와플 & 커피2",
-      "description": "클루미 인기 와플  베리베리와플과 아메리카노 2잔으로 구성된 알차고 맛있는 세트",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-10/3af4a249-1d51-4ce6-a09c-af02521da69d",
-      "imageLocalPath": "data/tossplace-menu/238090/images/19791531-베리베리와플-커피2-00b6b444bf.jpg",
-      "imageHash": "00b6b444bf32c197f417e412dc4315500f09eb89cbaf0853848af7f0df2d4bc4",
-      "firstSeenAt": "2026-12-10T09:05:32.407Z",
-      "updatedAt": "2026-12-10T09:05:32.407Z"
+      "updatedAt": "2026-12-12T10:47:56.383Z"
     }
   },
   "runs": [
-    {
-      "at": "2026-11-18T02:38:35.503Z",
-      "summary": {
-        "total": 86,
-        "added": 0,
-        "changed": 8,
-        "unchanged": 78,
-        "removed": 0
-      },
-      "imageSummary": {
-        "skipped-existing-url": 85,
-        "missing": 1
-      }
-    },
     {
       "at": "2026-11-19T02:05:36.724Z",
       "summary": {
@@ -2634,7 +2568,22 @@
         "skipped-existing-url": 90,
         "downloaded": 2
       }
+    },
+    {
+      "at": "2026-12-12T10:47:56.383Z",
+      "summary": {
+        "total": 90,
+        "added": 0,
+        "changed": 5,
+        "unchanged": 85,
+        "removed": 2
+      },
+      "imageSummary": {
+        "skipped-existing-url": 88,
+        "skipped-existing-hash": 1,
+        "downloaded": 1
+      }
     }
   ],
-  "lastRunAt": "2026-12-11T10:40:18.002Z"
+  "lastRunAt": "2026-12-12T10:47:56.383Z"
 }
