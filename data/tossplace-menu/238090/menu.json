@@ -2,18 +2,16 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-12T10:47:56.383Z",
+  "fetchedAt": "2026-12-13T08:55:28.921Z",
   "summary": {
     "total": 90,
     "added": 0,
-    "changed": 5,
-    "unchanged": 85,
-    "removed": 2
+    "changed": 3,
+    "unchanged": 87,
+    "removed": 0
   },
   "imageSummary": {
-    "skipped-existing-url": 88,
-    "skipped-existing-hash": 1,
-    "downloaded": 1
+    "skipped-existing-url": 90
   },
   "checks": {
     "missingImages": [],
@@ -170,7 +168,7 @@
           {
             "id": 19670767,
             "categoryTitle": "케이크",
-            "title": "[윈터시즌] 딸기눈사람케이크",
+            "title": "[윈터시즌] 딸기눈사람 케이크",
             "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
             "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg"
           }
@@ -2055,7 +2053,7 @@
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9",
@@ -2081,10 +2079,10 @@
           ]
         }
       ],
-      "fingerprint": "e121dbeb769fed47fc17434183293e7b6a90cb9d9625b51876e9e25f2c4ae126",
+      "fingerprint": "7df91932bb1a726a02de7855fb5f44064e7820a030156ff8b7e0dad544446bf7",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
-      "imageStatus": "skipped-existing-hash"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 6978203,
@@ -2927,7 +2925,7 @@
       "titleEn": "[Sinature] Orange Bianco",
       "description": "오렌지의 상큼함과 부드러운 크림이 어우러진 커피\n달콤쌉싸름한 매력의 시트러스 라떼",
       "descriptionEn": "A citrus coffee with fresh orange100% and smooth cream\nSweet, slightly bitter, and refreshing latte",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 7500,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-06-06/f4281e0f-51c0-42d6-9bec-82c7ecef3d45",
@@ -2984,7 +2982,7 @@
           ]
         }
       ],
-      "fingerprint": "b4ff931870c5560b56e8e73a8cec26cf967dc3a1fa8900b7c56e946651d9019c",
+      "fingerprint": "2d1d5cb54567ded8e348e6f65e412f6f28973d005eb7b23e93db9aac9170de62",
       "imageLocalPath": "data/tossplace-menu/238090/images/14267209-오렌지-비앙코-dda910de0e.jpg",
       "imageHash": "dda910de0ece7d52a0b6ddcfbbd3ef6e0dc9d34497a543c355f61fa2781093e1",
       "imageStatus": "skipped-existing-url"
@@ -5008,11 +5006,11 @@
       "categoryTitle": "케이크",
       "categoryTitleEn": "Cake",
       "position": 17,
-      "title": "[윈터시즌] 딸기눈사람케이크",
+      "title": "[윈터시즌] 딸기눈사람 케이크",
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55",
@@ -5038,10 +5036,10 @@
           ]
         }
       ],
-      "fingerprint": "27468bedb5e7d597e2866d1129cdac3e53bcda404832b388cd4fbd80d702aa12",
+      "fingerprint": "9d9aadf7e0b2d14e459fc00167068d4c1a122600bc4da803fa2877e10d9b1dc7",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 13579307,

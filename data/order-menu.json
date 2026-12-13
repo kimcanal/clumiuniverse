@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:47:56.383Z",
+  "generatedAt": "2026-12-13T08:55:28.921Z",
   "merchantId": 238090,
   "items": [
     {
@@ -1610,7 +1610,7 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "신규"
       ],
@@ -2434,7 +2434,7 @@
       "descriptionEn": "A citrus coffee with fresh orange100% and smooth cream\nSweet, slightly bitter, and refreshing latte",
       "priceValue": 7500,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "신규"
       ],
@@ -4315,13 +4315,13 @@
       "id": 19670767,
       "categoryTitle": "케이크",
       "categoryTitleEn": "Cake",
-      "title": "[윈터시즌] 딸기눈사람케이크",
+      "title": "[윈터시즌] 딸기눈사람 케이크",
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "신규"
       ],

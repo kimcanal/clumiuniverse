@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:47:56.383Z",
+  "generatedAt": "2026-12-13T08:55:28.921Z",
   "merchantId": 238090,
   "items": [
     {
@@ -206,7 +206,7 @@
       "categoryTitleEn": "Winter season menu",
       "title": "[윈터시즌]딸기눈사람케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [
         "신규"
       ],
@@ -292,7 +292,7 @@
       "categoryTitleEn": "Coffee",
       "title": "[시그니처] 오렌지 비앙코",
       "description": "오렌지의 상큼함과 부드러운 크림이 어우러진 커피\n달콤쌉싸름한 매력의 시트러스 라떼",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "신규"
       ],
@@ -656,9 +656,9 @@
       "id": 19670767,
       "categoryTitle": "케이크",
       "categoryTitleEn": "Cake",
-      "title": "[윈터시즌] 딸기눈사람케이크",
+      "title": "[윈터시즌] 딸기눈사람 케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [
         "신규"
       ],
