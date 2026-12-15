@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:12:51.371Z",
+  "generatedAt": "2026-12-15T15:09:05.195Z",
   "merchantId": 238090,
   "items": [
     {
@@ -935,7 +935,7 @@
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate ball, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "인기"
       ],
@@ -1610,9 +1610,9 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
-        "신규"
+        "인기"
       ],
       "optionSets": [
         {
@@ -2926,7 +2926,7 @@
       "descriptionEn": "A refreshing blue lemonade,\nblending bright lemon flavor with a hint of blue.",
       "priceValue": 6500,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [],
       "optionSets": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/6979343-드로피-블루레몬에이드-c1854203da.webp"
@@ -3597,7 +3597,7 @@
       "descriptionEn": "\"A perfect harmony of fresh antioxidants and rich creaminess.\"\nElevate your snack time with our premium Belgian waffle topped with fresh blueberries and velvety cream cheese. Experience a delightful burst of flavor that’s both healthy and indulgent.",
       "priceValue": 11000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "인기"
       ],
@@ -4321,9 +4321,9 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
-        "신규"
+        "인기"
       ],
       "optionSets": [
         {
@@ -4927,7 +4927,7 @@
       "descriptionEn": "",
       "priceValue": 6000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [],
       "optionSets": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/6979327-레몬에이드-33f8afbcdc.webp"
@@ -4957,7 +4957,7 @@
       "descriptionEn": "A refreshing blue lemonade,\nblending bright lemon flavor with a hint of blue.",
       "priceValue": 6500,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [],
       "optionSets": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/18570580-블루레몬에이드-0dc510dffd.webp"
@@ -5092,7 +5092,7 @@
       "descriptionEn": "Almond Butter Gluten-Free Premium Cookies",
       "priceValue": 2500,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "인기"
       ],
@@ -5109,7 +5109,7 @@
       "descriptionEn": "Almond Butter Gluten Less Premium Cookies",
       "priceValue": 5000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "신규"
       ],
