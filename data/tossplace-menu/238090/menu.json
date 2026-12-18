@@ -2,16 +2,16 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-17T23:58:34.027Z",
+  "fetchedAt": "2026-12-18T23:57:51.972Z",
   "summary": {
-    "total": 90,
+    "total": 89,
     "added": 0,
-    "changed": 2,
-    "unchanged": 88,
-    "removed": 0
+    "changed": 0,
+    "unchanged": 89,
+    "removed": 1
   },
   "imageSummary": {
-    "skipped-existing-url": 90
+    "skipped-existing-url": 89
   },
   "checks": {
     "missingImages": [],
@@ -4931,29 +4931,6 @@
       "fingerprint": "cd65ec7707ff0a4eed5f0e599d14e98080b709f368b6c48bab968e2da7e2dfd7",
       "imageLocalPath": "data/tossplace-menu/238090/images/10192464-초콜릿로쉐케익-52fe1dcc82.jpg",
       "imageHash": "52fe1dcc82b800fd1494dbfa9cf12ca59474a0af9d602087499a9d4e9a1ce6fe",
-      "imageStatus": "skipped-existing-url"
-    },
-    {
-      "id": 17753479,
-      "categoryId": 985967,
-      "categoryTitle": "케이크",
-      "categoryTitleEn": "Cake",
-      "position": 6,
-      "title": "밤 몽블랑",
-      "titleEn": "Mont Blanc Cake",
-      "description": "달콤하고 고소한 밤 크림이\n입안에서 사르르 녹아드는 몽블랑.\n",
-      "descriptionEn": "Sweet, nutty chestnut cream\nmelts softly in your mouth with every bite.",
-      "state": "SOLD_OUT",
-      "priceValue": 10900,
-      "priceTitle": "기본",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-03/1c4cf3a6-a0b7-4bb1-864d-ec1c8a55f6a6",
-      "labels": [
-        "신규"
-      ],
-      "optionSets": [],
-      "fingerprint": "f98c960aa64cbd7ea75fe8dba1fa2a34460d47b9476be0dc62647b29ab8a4b77",
-      "imageLocalPath": "data/tossplace-menu/238090/images/17753479-밤-몽블랑-1800cf14aa.png",
-      "imageHash": "1800cf14aabc96a8b21250ec859870bc84d7ffa81c532b3f29e8b167349ad719",
       "imageStatus": "skipped-existing-url"
     },
     {

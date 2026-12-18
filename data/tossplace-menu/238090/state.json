@@ -649,14 +649,6 @@
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-04-09/9165e0e1-a2fd-4131-a4c7-52ef45eaec7a",
       "updatedAt": "2026-11-22T00:44:52.831Z"
     },
-    "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-03/1c4cf3a6-a0b7-4bb1-864d-ec1c8a55f6a6": {
-      "localPath": "data/tossplace-menu/238090/images/17753479-밤-몽블랑-1800cf14aa.png",
-      "hash": "1800cf14aabc96a8b21250ec859870bc84d7ffa81c532b3f29e8b167349ad719",
-      "itemId": 17753479,
-      "title": "밤 몽블랑",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-03/1c4cf3a6-a0b7-4bb1-864d-ec1c8a55f6a6",
-      "updatedAt": "2026-11-22T00:44:53.391Z"
-    },
     "https://place-static.tossplace.com/public/live/PUBLIC/2026-11-27/1e6a0e82-7f54-470b-ae8b-9788b1408834": {
       "localPath": "data/tossplace-menu/238090/images/19397395-뱅쇼-메이플시나몬-set-430360a17f.jpg",
       "hash": "430360a17fcc3fc78f52e7d54c75f13e3248e494395bce1ccc9add30ed757e61",
@@ -1322,14 +1314,6 @@
       "title": "아이스크림 브라우니",
       "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-04-09/9165e0e1-a2fd-4131-a4c7-52ef45eaec7a",
       "updatedAt": "2026-11-22T00:44:52.831Z"
-    },
-    "1800cf14aabc96a8b21250ec859870bc84d7ffa81c532b3f29e8b167349ad719": {
-      "localPath": "data/tossplace-menu/238090/images/17753479-밤-몽블랑-1800cf14aa.png",
-      "hash": "1800cf14aabc96a8b21250ec859870bc84d7ffa81c532b3f29e8b167349ad719",
-      "itemId": 17753479,
-      "title": "밤 몽블랑",
-      "sourceUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-03/1c4cf3a6-a0b7-4bb1-864d-ec1c8a55f6a6",
-      "updatedAt": "2026-11-22T00:44:53.391Z"
     },
     "430360a17fcc3fc78f52e7d54c75f13e3248e494395bce1ccc9add30ed757e61": {
       "localPath": "data/tossplace-menu/238090/images/19397395-뱅쇼-메이플시나몬-set-430360a17f.jpg",
@@ -2165,16 +2149,6 @@
       "firstSeenAt": "2026-08-25T21:15:22.454Z",
       "updatedAt": "2026-10-31T00:12:39.869Z"
     },
-    "17753479": {
-      "fingerprint": "f98c960aa64cbd7ea75fe8dba1fa2a34460d47b9476be0dc62647b29ab8a4b77",
-      "title": "밤 몽블랑",
-      "description": "달콤하고 고소한 밤 크림이\n입안에서 사르르 녹아드는 몽블랑.\n",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-03/1c4cf3a6-a0b7-4bb1-864d-ec1c8a55f6a6",
-      "imageLocalPath": "data/tossplace-menu/238090/images/17753479-밤-몽블랑-1800cf14aa.png",
-      "imageHash": "1800cf14aabc96a8b21250ec859870bc84d7ffa81c532b3f29e8b167349ad719",
-      "firstSeenAt": "2026-11-22T00:44:53.392Z",
-      "updatedAt": "2026-12-12T10:47:56.383Z"
-    },
     "18186297": {
       "fingerprint": "f3f441535d69086b87ca34a7175390002e117e65386299dd39be4fc4c4a1dd97",
       "title": "잉글리쉬 블랙퍼스트",
@@ -2307,20 +2281,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-24T05:01:51.181Z",
-      "summary": {
-        "total": 88,
-        "added": 0,
-        "changed": 5,
-        "unchanged": 83,
-        "removed": 0
-      },
-      "imageSummary": {
-        "skipped-existing-url": 87,
-        "missing": 1
-      }
-    },
     {
       "at": "2026-11-25T03:50:25.520Z",
       "summary": {
@@ -2577,7 +2537,20 @@
       "imageSummary": {
         "skipped-existing-url": 90
       }
+    },
+    {
+      "at": "2026-12-18T23:57:51.972Z",
+      "summary": {
+        "total": 89,
+        "added": 0,
+        "changed": 0,
+        "unchanged": 89,
+        "removed": 1
+      },
+      "imageSummary": {
+        "skipped-existing-url": 89
+      }
     }
   ],
-  "lastRunAt": "2026-12-17T23:58:34.027Z"
+  "lastRunAt": "2026-12-18T23:57:51.972Z"
 }
