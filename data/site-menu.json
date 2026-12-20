@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:57:51.972Z",
+  "generatedAt": "2026-12-20T23:59:27.531Z",
   "merchantId": 238090,
   "items": [
     {
@@ -590,7 +590,7 @@
       "categoryTitleEn": "Cake",
       "title": "딸기포레누아",
       "description": "상큼한 딸기, 부드러운 우유 크림, 달콤한 화이트 초콜릿이 만나 포근하게 완성된 딸기 케이크 🍓",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "인기"
       ],

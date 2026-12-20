@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:57:51.972Z",
+  "generatedAt": "2026-12-20T23:59:27.531Z",
   "merchantId": 238090,
   "items": [
     {
@@ -4169,7 +4169,7 @@
       "descriptionEn": "A strawberry cake with a harmonious blend of fresh strawberries, smooth milk cream, and white chocolate.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "인기"
       ],
