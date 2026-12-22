@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:59:27.531Z",
+  "generatedAt": "2026-12-22T02:27:10.003Z",
   "merchantId": 238090,
   "items": [
     {
@@ -206,7 +206,7 @@
       "categoryTitleEn": "Winter season menu",
       "title": "[윈터시즌]딸기눈사람케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "인기"
       ],
@@ -326,7 +326,7 @@
       "categoryTitleEn": "Coffee",
       "title": "레몬 아메리카노",
       "description": "첫맛은 레몬의 시트러스함이 입안을 깨우고, 끝맛은 원두 특유의 고소하고 쌉싸름한 풍미가 깔끔하게 마무리해줍니다.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [
         "신규"
       ],
@@ -602,7 +602,7 @@
       "categoryTitleEn": "Cake",
       "title": "교토말차쇼콜라",
       "description": "꾸덕한 갸또 시트와 말차 가나슈에\n부드러운 우유 크림이 어우러진 케이크",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/10197088-교토말차쇼콜라-9d28d3d031.webp"
     },
@@ -646,7 +646,7 @@
       "categoryTitleEn": "Cake",
       "title": "[윈터시즌] 딸기눈사람 케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "인기"
       ],
@@ -712,7 +712,7 @@
       "categoryTitleEn": "Tea",
       "title": "봄물결",
       "description": "봄바람에 흩날리는 꽃내음을 가득 머금은 싱그러운 제주의 봄을 그린 어린 잎 녹차 블렌딩 한 잔",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/6979166-봄물결-d6b5a9a22e.webp"
     },

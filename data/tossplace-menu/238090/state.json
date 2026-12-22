@@ -1470,14 +1470,14 @@
       "updatedAt": "2026-11-24T05:01:51.181Z"
     },
     "6979166": {
-      "fingerprint": "f7a65a704e6fd279752052ad867ef102a4c9fa45ef3c404a09465247ab66a811",
+      "fingerprint": "2a59d01148262a20abb9ff462a1e1e80a30a8fad29d66236fe735bb5283d7499",
       "title": "봄물결",
       "description": "봄바람에 흩날리는 꽃내음을 가득 머금은 싱그러운 제주의 봄을 그린 어린 잎 녹차 블렌딩 한 잔",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-08-23/30af44d6-9bc5-42fb-862c-c62985c9ad13",
       "imageLocalPath": "data/tossplace-menu/238090/images/6979166-봄물결-d6b5a9a22e.jpg",
       "imageHash": "d6b5a9a22e1230a7b24c77635f7abe4932f3d0efbadfcca5c42231e844514c56",
       "firstSeenAt": "2026-07-21T04:15:20.254Z",
-      "updatedAt": "2026-12-05T02:42:53.512Z"
+      "updatedAt": "2026-12-22T02:27:10.003Z"
     },
     "6979179": {
       "fingerprint": "ef724d23178ff0f748be3370404aeb6b7e59c2781f52eae6b1093a3f6dd3a3a6",
@@ -1910,14 +1910,14 @@
       "updatedAt": "2026-12-11T10:40:18.002Z"
     },
     "10197088": {
-      "fingerprint": "3ed79a10a964e239817f27a83c39ea3a1466a6dea63b4b3631f67fe9f1917300",
+      "fingerprint": "90e2d2b6e94a31310c34749fa3ed6dca345f1596534faa1129e76503fa6ae945",
       "title": "교토말차쇼콜라",
       "description": "꾸덕한 갸또 시트와 말차 가나슈에\n부드러운 우유 크림이 어우러진 케이크",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/5058ffa0-185b-446a-a2b0-8f8701d1ca87",
       "imageLocalPath": "data/tossplace-menu/238090/images/10197088-교토말차쇼콜라-9d28d3d031.jpg",
       "imageHash": "9d28d3d031d728cd946817c735c6dd9ba1693b50a7c16e5636b47a33b131f455",
       "firstSeenAt": "2026-12-11T10:40:18.002Z",
-      "updatedAt": "2026-12-11T10:40:18.002Z"
+      "updatedAt": "2026-12-22T02:27:10.003Z"
     },
     "10639334": {
       "fingerprint": "25f47458487b1042b624e6b1bec49ffccc35e65e79ebc828aff95bc224c1ab39",
@@ -2020,14 +2020,14 @@
       "updatedAt": "2026-12-04T10:27:28.886Z"
     },
     "11912174": {
-      "fingerprint": "1f977774d47ddd3915f20f277d01012b960b9bba0b2dceda2d004e2377b13faa",
+      "fingerprint": "ca5a0a3612d28295561bf1cf0e13f403f6c3468827628fdac4964ea4939881df",
       "title": "레몬 아메리카노",
       "description": "첫맛은 레몬의 시트러스함이 입안을 깨우고, 끝맛은 원두 특유의 고소하고 쌉싸름한 풍미가 깔끔하게 마무리해줍니다.",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-04/3d5dde56-e8bc-42f3-8d05-02ba3fe3d817",
       "imageLocalPath": "data/tossplace-menu/238090/images/11912174-레몬-아메리카노-a66b07d481.jpg",
       "imageHash": "a66b07d481ac0818167c513615f116e7f03da94f2358e3c195f5a2a7c00fee8f",
       "firstSeenAt": "2026-07-21T04:15:20.254Z",
-      "updatedAt": "2026-12-14T09:12:51.371Z"
+      "updatedAt": "2026-12-22T02:27:10.003Z"
     },
     "11912204": {
       "fingerprint": "e667ea06e47c21354cd51e906ed6b9bd13cd2b1f606480826a6eeec87153d995",
@@ -2260,41 +2260,27 @@
       "updatedAt": "2026-11-28T02:59:14.393Z"
     },
     "19670767": {
-      "fingerprint": "bffc7bfdd40ec34a3dfacb766570c96db91d5e3a2bca371fac4dd01c16e742e2",
+      "fingerprint": "d7c4a65294e5f69a5d0f95e32d768a48c1ef61601e7eebe1e24b2715bb974d1e",
       "title": "[윈터시즌] 딸기눈사람 케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "firstSeenAt": "2026-12-07T02:08:26.356Z",
-      "updatedAt": "2026-12-15T15:09:05.195Z"
+      "updatedAt": "2026-12-22T02:27:10.003Z"
     },
     "19671216": {
-      "fingerprint": "05f2227bb467409e780709e5282b90da584ee134341c9d9d2d968bfd753dc282",
+      "fingerprint": "bc81814ec4cc63f8f3c76883f9f20b776e8ada9be2f980f39ad11aa06f641f20",
       "title": "[윈터시즌]딸기눈사람케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "firstSeenAt": "2026-12-07T02:08:26.356Z",
-      "updatedAt": "2026-12-15T15:09:05.195Z"
+      "updatedAt": "2026-12-22T02:27:10.003Z"
     }
   },
   "runs": [
-    {
-      "at": "2026-11-27T03:19:37.839Z",
-      "summary": {
-        "total": 87,
-        "added": 0,
-        "changed": 3,
-        "unchanged": 84,
-        "removed": 1
-      },
-      "imageSummary": {
-        "skipped-existing-url": 86,
-        "missing": 1
-      }
-    },
     {
       "at": "2026-11-28T02:59:14.393Z",
       "summary": {
@@ -2549,7 +2535,20 @@
       "imageSummary": {
         "skipped-existing-url": 89
       }
+    },
+    {
+      "at": "2026-12-22T02:27:10.003Z",
+      "summary": {
+        "total": 89,
+        "added": 0,
+        "changed": 5,
+        "unchanged": 84,
+        "removed": 0
+      },
+      "imageSummary": {
+        "skipped-existing-url": 89
+      }
     }
   ],
-  "lastRunAt": "2026-12-20T23:59:27.531Z"
+  "lastRunAt": "2026-12-22T02:27:10.003Z"
 }
