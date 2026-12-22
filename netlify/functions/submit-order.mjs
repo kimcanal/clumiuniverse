@@ -19,6 +19,7 @@
 
 import { getStore } from '@netlify/blobs';
 import webpush from 'web-push';
+import deployedMenu from '../../data/order-menu.json' with { type: 'json' };
 
 const KAKAO_TOKEN_URL = 'https://kauth.kakao.com/oauth/token';
 const KAKAO_SEND_URL = 'https://kapi.kakao.com/v2/api/talk/memo/default/send';
@@ -68,13 +69,90 @@ function buildMessageText(order) {
   return lines.join('\n');
 }
 
-function validateOrder(body) {
-  if (!body || typeof body !== 'object') return 'Invalid request body.';
-  if (body.website) return 'Rejected.'; // honeypot field was filled in — likely a bot
-  if (!body.name || !String(body.name).trim()) return 'Name is required.';
-  if (!body.contact || !String(body.contact).trim()) return 'Contact is required.';
-  if (!Array.isArray(body.items) || body.items.length === 0) return 'Order has no items.';
-  return null;
+const LATEST_MENU_URL = 'https://raw.githubusercontent.com/kimcanal/clumiuniverse/main/data/order-menu.json';
+
+// Menu-only commits are not deployed, so prefer GitHub's copy over the bundled one.
+async function loadMenu() {
+  try {
+    const res = await fetch(LATEST_MENU_URL, { signal: AbortSignal.timeout(3000) });
+    const latest = res.ok ? await res.json() : null;
+    if (latest?.items?.length && latest.generatedAt > deployedMenu.generatedAt) return latest;
+  } catch (error) {
+    console.error('[submit-order] could not load latest menu:', error?.message || error);
+  }
+  return deployedMenu;
+}
+
+const MAX_LINES = 30;
+const MAX_QTY = 20;
+
+class OrderError extends Error {}
+
+function cleanText(value, maxLength) {
+  return typeof value === 'string' ? value.trim().slice(0, maxLength) : '';
+}
+
+// Names and prices come from the menu file, never from the request.
+function buildItem(menu, line) {
+  const item = menu.items.find(entry => entry.id === line?.itemId);
+  if (!item || !item.available) throw new OrderError('An item in your cart is no longer available.');
+  if (!Number.isInteger(line.qty) || line.qty < 1 || line.qty > MAX_QTY) {
+    throw new OrderError('Invalid quantity.');
+  }
+
+  const requested = Array.isArray(line.selections) ? line.selections : [];
+  const selections = [];
+  for (const optionSet of item.optionSets ?? []) {
+    const picked = requested.filter(s => s?.optionSetId === optionSet.id);
+    const ids = new Set(picked.map(s => s.choiceId));
+    if (ids.size !== picked.length
+      || picked.length < (optionSet.minChoices ?? 0)
+      || picked.length > (optionSet.maxChoices ?? 1)) {
+      throw new OrderError('Invalid options.');
+    }
+    for (const id of ids) {
+      const choice = optionSet.choices.find(entry => entry.id === id);
+      if (!choice || !choice.available) throw new OrderError('An option in your cart is no longer available.');
+      selections.push({
+        optionSetTitle: optionSet.titleEn || optionSet.title,
+        optionSetTitleKr: optionSet.title,
+        choiceTitle: choice.titleEn || choice.title,
+        choiceTitleKr: choice.title,
+        price: Number(choice.priceValue || 0),
+      });
+    }
+  }
+  if (selections.length !== requested.length) throw new OrderError('Invalid options.');
+
+  return {
+    title: item.title,
+    titleEn: item.titleEn || item.title,
+    qty: line.qty,
+    unitPrice: selections.reduce((sum, s) => sum + s.price, Number(item.priceValue || 0)),
+    selections,
+  };
+}
+
+function buildOrder(menu, body) {
+  if (!body || typeof body !== 'object') throw new OrderError('Invalid request body.');
+  if (body.website) throw new OrderError('Rejected.'); // honeypot field was filled in — likely a bot
+  const name = cleanText(body.name, 60);
+  const contact = cleanText(body.contact, 40);
+  if (!name) throw new OrderError('Name is required.');
+  if (!contact) throw new OrderError('Contact is required.');
+  if (!Array.isArray(body.items) || body.items.length === 0) throw new OrderError('Order has no items.');
+  if (body.items.length > MAX_LINES) throw new OrderError('Too many items.');
+
+  const items = body.items.map(line => buildItem(menu, line));
+  return {
+    orderCode: /^\d{4}$/.test(body.orderCode) ? body.orderCode : '',
+    name,
+    contact,
+    pickupTime: cleanText(body.pickupTime, 20) || 'Not specified',
+    notes: cleanText(body.notes, 300),
+    items,
+    estimatedTotal: items.reduce((sum, item) => sum + item.unitPrice * item.qty, 0),
+  };
 }
 
 async function saveOrderRecord(order, extra) {
@@ -146,16 +224,20 @@ export default async (request) => {
     return jsonResponse(405, { ok: false, error: 'Method not allowed.' });
   }
 
-  let order;
+  let body;
   try {
-    order = await request.json();
+    body = await request.json();
   } catch {
     return jsonResponse(400, { ok: false, error: 'Invalid JSON body.' });
   }
 
-  const validationError = validateOrder(order);
-  if (validationError) {
-    return jsonResponse(400, { ok: false, error: validationError });
+  const menu = await loadMenu();
+  let order;
+  try {
+    order = buildOrder(menu, body);
+  } catch (error) {
+    if (!(error instanceof OrderError)) throw error;
+    return jsonResponse(400, { ok: false, error: error.message });
   }
 
   const messageText = buildMessageText(order);

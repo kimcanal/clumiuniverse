@@ -1,2 +1,7 @@
 [functions]
   directory = "netlify/functions"
+
+# 메뉴 데이터만 바뀐 커밋은 배포하지 않습니다(종료 코드 0 = 배포 생략).
+# 사이트가 GitHub에서 최신 메뉴를 직접 읽습니다. 이미지가 바뀌면 배포합니다.
+[build]
+  ignore = """[ "$CACHED_COMMIT_REF" != "$COMMIT_REF" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)data/site-menu.json' ':(exclude)data/order-menu.json' ':(exclude)data/tossplace-menu/238090/menu.json' ':(exclude)data/tossplace-menu/238090/menu.csv' ':(exclude)data/tossplace-menu/238090/state.json'"""

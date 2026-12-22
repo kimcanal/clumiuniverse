@@ -617,6 +617,17 @@
         .catch(() => fallback);
     }
 
+    // 메뉴 자동 커밋은 Netlify에 배포하지 않으므로, 배포본과 GitHub 최신본 중 새 것을 씁니다.
+    const RAW_BASE = 'https://raw.githubusercontent.com/kimcanal/clumiuniverse/main/';
+
+    async function fetchMenuJson(path) {
+      const load = url => fetch(url, { signal: AbortSignal.timeout?.(4000) })
+        .then(response => response.ok ? response.json() : null)
+        .catch(() => null);
+      const [deployed, latest] = await Promise.all([load(`./${path}`), load(RAW_BASE + path)]);
+      return String(latest?.generatedAt) > String(deployed?.generatedAt || '') && latest?.items ? latest : deployed;
+    }
+
     function getLabelName(label) {
       return String(typeof label === 'string' ? label : label?.name || label?.title || '');
     }
@@ -850,7 +861,7 @@
     // 병렬 로드
     Promise.all([
       fetchJson('./data/featured.json', []),
-      fetchJson(MENU_JSON_PATH, { items: [] }),
+      fetchMenuJson('data/site-menu.json').then(menu => menu || { items: [] }),
       fetchJson('./data/reviews.json', []),
       fetchJson('./data/store-info.json', {}),
       fetchJson('./data/instagram.json', { posts: [] })

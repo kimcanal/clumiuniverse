@@ -277,7 +277,7 @@
         update();
       });
       panel.querySelector('.order-qty-plus').addEventListener('click', () => {
-        qty += 1;
+        qty = Math.min(20, qty + 1);
         qtyValueEl.textContent = qty;
         update();
       });
@@ -285,6 +285,8 @@
       addBtn.addEventListener('click', () => {
         const selections = currentSelections().flatMap(({ optionSet, checked }) =>
           checked.map(input => ({
+            optionSetId: optionSet.id,
+            choiceId: Number(input.value),
             optionSetTitle: optionSet.titleEn || optionSet.title,
             optionSetTitleKr: optionSet.title,
             choiceTitle: input.dataset.title,
@@ -312,7 +314,7 @@
       const unitPrice = Number(item.priceValue || 0) + selections.reduce((sum, sel) => sum + sel.price, 0);
       const existing = cart.find(line => line.key === key);
       if (existing) {
-        existing.qty += qty;
+        existing.qty = Math.min(20, existing.qty + qty);
       } else {
         cart.push({
           key,
@@ -320,7 +322,7 @@
           title: item.title,
           titleEn: item.titleEn || item.title,
           unitPrice,
-          qty,
+          qty: Math.min(20, qty),
           selections,
         });
       }
@@ -413,11 +415,11 @@
         <form id="checkoutForm">
           <div class="order-form-field">
             <label for="fieldName">Name *</label>
-            <input type="text" id="fieldName" name="name" required>
+            <input type="text" id="fieldName" name="name" maxlength="60" required>
           </div>
           <div class="order-form-field">
             <label for="fieldContact">Phone / WhatsApp *</label>
-            <input type="tel" id="fieldContact" name="contact" required placeholder="e.g. +1 555 123 4567">
+            <input type="tel" id="fieldContact" name="contact" maxlength="40" required placeholder="e.g. +1 555 123 4567">
           </div>
           <div class="order-form-field">
             <label>Pickup time</label>
@@ -430,7 +432,7 @@
           </div>
           <div class="order-form-field">
             <label for="fieldNotes">Notes (optional)</label>
-            <textarea id="fieldNotes" name="notes" placeholder="Allergies, substitutions, etc."></textarea>
+            <textarea id="fieldNotes" name="notes" maxlength="300" placeholder="Allergies, substitutions, etc."></textarea>
           </div>
           <div class="order-honeypot" aria-hidden="true">
             <label for="fieldWebsite">Leave this field empty</label>
@@ -490,6 +492,7 @@
         notes: form.notes.value.trim(),
         website,
         items: cart.map(line => ({
+          itemId: line.itemId,
           title: line.title,
           titleEn: line.titleEn,
           qty: line.qty,
@@ -559,6 +562,7 @@
     }
 
     function showConfirmation(orderCode, data, order) {
+      drawerState = 'confirmation'; // keep updateCartUI() from redrawing over the receipt
       const body = document.getElementById('drawerBody');
       const debugSection = data.wouldSend
         ? `<details class="order-debug">
@@ -602,12 +606,23 @@
 
     // ---- Init ----
 
+    // 메뉴 자동 커밋은 Netlify에 배포하지 않으므로, 배포본과 GitHub 최신본 중 새 것을 씁니다.
+    const RAW_BASE = 'https://raw.githubusercontent.com/kimcanal/clumiuniverse/main/';
+
+    async function fetchMenuJson(path) {
+      const load = url => fetch(url, { signal: AbortSignal.timeout?.(4000) })
+        .then(response => response.ok ? response.json() : null)
+        .catch(() => null);
+      const [deployed, latest] = await Promise.all([load(`../${path}`), load(RAW_BASE + path)]);
+      return String(latest?.generatedAt) > String(deployed?.generatedAt || '') && latest?.items ? latest : deployed;
+    }
+
+
     updateLastOrderLink();
 
-    fetch('../data/order-menu.json')
-      .then(res => res.json())
+    fetchMenuJson('data/order-menu.json')
       .then(data => {
-        MENU = Array.isArray(data.items) ? data.items : [];
+        MENU = Array.isArray(data?.items) ? data.items : [];
         renderMenu();
       })
       .catch(() => {
