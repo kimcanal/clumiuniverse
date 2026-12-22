@@ -549,6 +549,13 @@
           submitBtn.textContent = 'Place order';
           return;
         }
+        if (data.code === 'pickup_time') {
+          errorEl.textContent = data.error;
+          errorEl.hidden = false;
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Place order';
+          return;
+        }
         if (!res.ok || !data.ok) {
           throw new Error(data.error || 'Could not submit order.');
         }

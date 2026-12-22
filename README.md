@@ -109,6 +109,7 @@ netlify/functions/submit-order.mjs
 - 옵션이 있는 메뉴(예: "내맘대로 브런치")는 카드에서 옵션을 고른 뒤 담을 수 있습니다. 화면에 표시되는 합계는 **예상 금액**이며, 실제 결제 금액은 매장에서 확정합니다.
 - **현재는 dry-run 상태**입니다. `netlify/functions/submit-order.mjs`는 주문을 검증해 저장하고(알림을 설정했다면 푸시 전송) 카카오로는 보내지 않습니다.
 - 도배 방지를 위해 같은 IP의 주문은 1분에 5건까지만 받습니다(`/api/submit-order`, Netlify rate limit).
+- 픽업 시간은 영업시간(`data/store-info.json`의 `businessHours`, 한국 시간) 안이어야 접수됩니다. 지난 시각도 거절합니다.
 - 실제 연동 절차: 가게 전용 카카오 계정 생성 → 카운터에 상시 거치할 공기계에 로그인 → `developers.kakao.com`에 앱 등록, "카카오 로그인" 활성화 + `talk_message` 스코프 추가, 그 계정을 테스트 사용자로 등록 → `node scripts/kakao-get-refresh-token.mjs --client-id <REST API 키> --redirect-uri <등록한 Redirect URI>`로 로그인 URL 생성 → 브라우저에서 승인 후 리다이렉트된 URL의 `code`를 복사해 같은 명령에 `--code <code>`로 재실행 → 출력된 `refresh_token`을 Netlify 환경변수(`KAKAO_REST_API_KEY`, `KAKAO_CLIENT_SECRET`, `KAKAO_REFRESH_TOKEN`)로 등록. 세 값이 모두 설정되면 같은 함수가 자동으로 실제 전송 모드로 전환됩니다.
 - 카카오 refresh token은 영구적이지 않을 수 있어, 연동 이후에도 주기적인 재인증이 필요할 수 있습니다.
 

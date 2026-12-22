@@ -19,6 +19,7 @@
 
 import { getStore } from '@netlify/blobs';
 import webpush from 'web-push';
+import storeInfo from '../../data/store-info.json' with { type: 'json' };
 import deployedMenu from '../../data/order-menu.json' with { type: 'json' };
 
 const KAKAO_TOKEN_URL = 'https://kauth.kakao.com/oauth/token';
@@ -155,6 +156,32 @@ function buildOrder(menu, body) {
   };
 }
 
+const PICKUP_DELAYS = { ASAP: 0, 'In 15 min': 15, 'In 30 min': 30, 'In 1 hour': 60 };
+
+// 영업시간(한국 시간) 밖의 픽업은 받지 않습니다. 문제가 있으면 손님에게 보여줄 문구를 돌려줍니다.
+export function pickupProblem(pickupTime, now = new Date()) {
+  const kst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+  const isWeekend = [0, 6].includes(kst.getUTCDay());
+  const { open, close } = storeInfo.businessHours[isWeekend ? 'weekend' : 'weekday'];
+  const toMinutes = value => Number(value.slice(0, 2)) * 60 + Number(value.slice(3, 5));
+  const current = kst.getUTCHours() * 60 + kst.getUTCMinutes();
+
+  let pickup;
+  if (Object.hasOwn(PICKUP_DELAYS, pickupTime)) {
+    pickup = current + PICKUP_DELAYS[pickupTime];
+  } else if (/^([01]\d|2[0-3]):[0-5]\d$/.test(pickupTime)) {
+    pickup = toMinutes(pickupTime);
+    if (pickup < current - 5) return 'That pickup time has already passed. Please choose a later time.';
+  } else {
+    return 'Please choose a pickup time.';
+  }
+
+  if (pickup < toMinutes(open) || pickup > toMinutes(close)) {
+    return `We can only take pickups between ${open} and ${close} (Korea time) today.`;
+  }
+  return null;
+}
+
 async function saveOrderRecord(order, extra) {
   try {
     const store = getStore('orders');
@@ -239,6 +266,9 @@ export default async (request) => {
     if (!(error instanceof OrderError)) throw error;
     return jsonResponse(400, { ok: false, error: error.message });
   }
+
+  const problem = pickupProblem(order.pickupTime);
+  if (problem) return jsonResponse(400, { ok: false, code: 'pickup_time', error: problem });
 
   const messageText = buildMessageText(order);
 
