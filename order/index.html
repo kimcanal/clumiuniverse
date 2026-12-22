@@ -427,7 +427,7 @@
         `;
         if (receipt) {
           document.getElementById('viewLastOrderFromCartBtn').addEventListener('click', () => {
-            showConfirmation(receipt.orderCode, {}, receipt.order);
+            showConfirmation(receipt.orderCode, receipt.order);
           });
         }
         return;
@@ -467,6 +467,7 @@
             <input type="text" id="fieldWebsite" name="website" tabindex="-1" autocomplete="off">
           </div>
           <div class="order-error" id="formError" hidden></div>
+          <p class="order-disclaimer">We use your name and number only to handle this order.</p>
           <button type="submit" class="order-btn" id="submitOrderBtn">Place order</button>
         </form>
       `;
@@ -535,18 +536,25 @@
       submitBtn.textContent = 'Sending…';
 
       try {
-        const res = await fetch('/.netlify/functions/submit-order', {
+        const res = await fetch('/api/submit-order', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
         });
         const data = await res.json().catch(() => ({}));
+        if (res.status === 429) {
+          errorEl.textContent = 'Too many orders in a short time. Please wait a minute, or order at the counter.';
+          errorEl.hidden = false;
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Place order';
+          return;
+        }
         if (!res.ok || !data.ok) {
           throw new Error(data.error || 'Could not submit order.');
         }
         saveLastReceipt(orderCode, payload);
         updateLastOrderLink();
-        showConfirmation(orderCode, data, payload);
+        showConfirmation(orderCode, payload);
         cart = [];
         updateCartUI();
       } catch (err) {
@@ -589,15 +597,9 @@
       }
     }
 
-    function showConfirmation(orderCode, data, order) {
+    function showConfirmation(orderCode, order) {
       drawerState = 'confirmation'; // keep updateCartUI() from redrawing over the receipt
       const body = document.getElementById('drawerBody');
-      const debugSection = data.wouldSend
-        ? `<details class="order-debug">
-            <summary>Debug: what this order would send to Kakao (dry run)</summary>
-            <pre>${escapeHtml(JSON.stringify(data.wouldSend, null, 2))}</pre>
-          </details>`
-        : '';
       body.innerHTML = `
         <div class="order-confirmation">
           <p>Order received!</p>
@@ -612,7 +614,6 @@
             <div class="order-summary-row"><span>Estimated total</span><span>${formatWon(order.estimatedTotal)}</span></div>
           </div>
           <button type="button" class="order-btn order-btn-outline" id="closeConfirmBtn">Done</button>
-          ${debugSection}
         </div>
       `;
       document.getElementById('closeConfirmBtn').addEventListener('click', closeDrawer);
@@ -628,7 +629,7 @@
       linkWrap.hidden = false;
       document.getElementById('viewLastOrderBtn').onclick = () => {
         openDrawer('confirmation');
-        showConfirmation(receipt.orderCode, {}, receipt.order);
+        showConfirmation(receipt.orderCode, receipt.order);
       };
     }
 

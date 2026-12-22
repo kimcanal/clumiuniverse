@@ -242,48 +242,14 @@ export default async (request) => {
 
   const messageText = buildMessageText(order);
 
-  const tokenRequest = {
-    url: KAKAO_TOKEN_URL,
-    method: 'POST',
-    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: {
-      grant_type: 'refresh_token',
-      client_id: '${KAKAO_REST_API_KEY}',
-      client_secret: '${KAKAO_CLIENT_SECRET}',
-      refresh_token: '${KAKAO_REFRESH_TOKEN}',
-    },
-  };
-
-  const messageRequest = {
-    url: KAKAO_SEND_URL,
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/x-www-form-urlencoded',
-      Authorization: 'Bearer ${access_token from tokenRequest response}',
-    },
-    body: {
-      template_object: JSON.stringify({
-        object_type: 'text',
-        text: messageText,
-        link: { web_url: 'https://clumiuniverse.netlify.app/order', mobile_web_url: 'https://clumiuniverse.netlify.app/order' },
-      }),
-    },
-  };
-
   const kakaoConfigured = process.env.KAKAO_REST_API_KEY
     && process.env.KAKAO_CLIENT_SECRET
     && process.env.KAKAO_REFRESH_TOKEN;
 
   if (!kakaoConfigured) {
-    console.log('[submit-order] dry run — order:', JSON.stringify(order));
-    console.log('[submit-order] would send to Kakao:', JSON.stringify({ tokenRequest, messageRequest }, null, 2));
+    console.log('[submit-order] Kakao not configured — order saved:', order.orderCode);
     await finalizeOrder(order, { delivered: null });
-    return jsonResponse(200, {
-      ok: true,
-      dryRun: true,
-      message: 'Kakao is not configured yet — this order was validated but not delivered anywhere. See wouldSend for what will be sent once Kakao is wired up.',
-      wouldSend: { tokenRequest, messageRequest },
-    });
+    return jsonResponse(200, { ok: true, dryRun: true });
   }
 
   // Stage 2: real Kakao delivery (runs once the env vars above are set).
@@ -329,4 +295,10 @@ export default async (request) => {
     await finalizeOrder(order, { delivered: false, deliveryError: String(error?.message || error) });
     return jsonResponse(502, { ok: false, error: 'Could not deliver the order notification. Please order at the counter instead.' });
   }
+};
+
+// 같은 IP의 연속 주문(도배)을 Netlify가 함수 실행 전에 막습니다.
+export const config = {
+  path: '/api/submit-order',
+  rateLimit: { windowLimit: 5, windowSize: 60, aggregateBy: ['ip', 'domain'] },
 };

@@ -550,8 +550,8 @@ ul {
 
 .about-badge {
   position: absolute;
-  bottom: -20px;
-  right: -20px;
+  bottom: 1rem;
+  right: 1rem;
   width: 140px;
   height: 140px;
   background-color: var(--color-primary);
@@ -850,6 +850,10 @@ ul {
 .visit .section-title,
 .visit h3 {
   color: var(--color-bg-white);
+}
+
+.visit .eyebrow {
+  color: var(--color-primary);
 }
 
 .visit .section-desc {
