@@ -104,7 +104,10 @@
         groups.get(key).push(item);
       });
 
-      root.innerHTML = order.map(category => `
+      const tabs = `<nav class="order-tabs" aria-label="Menu categories">${order.map((category, i) =>
+        `<button type="button" class="order-chip" data-index="${i}">${escapeHtml(category)}</button>`).join('')}</nav>`;
+
+      root.innerHTML = tabs + order.map(category => `
         <section class="order-category">
           <h2>${escapeHtml(category)}</h2>
           <div class="order-grid">
@@ -114,6 +117,31 @@
       `).join('');
 
       activateCardEvents();
+      activateTabs();
+    }
+
+    function activateTabs() {
+      const nav = document.querySelector('.order-tabs');
+      const chips = [...nav.children];
+      const sections = [...document.querySelectorAll('.order-category')];
+      const header = document.querySelector('.order-header');
+      let current = -1;
+
+      function place() {
+        nav.style.top = `${header.offsetHeight}px`;
+        const offset = header.offsetHeight + nav.offsetHeight;
+        sections.forEach(section => { section.style.scrollMarginTop = `${offset}px`; });
+        const next = Math.max(0, sections.findLastIndex(s => s.getBoundingClientRect().top <= offset + 40));
+        if (next === current) return;
+        current = next;
+        chips.forEach((chip, i) => chip.classList.toggle('is-selected', i === next));
+        nav.scrollTo({ left: chips[next].offsetLeft - nav.clientWidth / 2 + chips[next].offsetWidth / 2 });
+      }
+
+      chips.forEach((chip, i) => chip.addEventListener('click', () => sections[i].scrollIntoView()));
+      window.addEventListener('scroll', place, { passive: true });
+      window.addEventListener('resize', place);
+      place();
     }
 
     function renderCard(item) {

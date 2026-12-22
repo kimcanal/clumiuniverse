@@ -49,6 +49,8 @@ body {
   background-color: var(--color-bg-light);
   line-height: 1.6;
   overflow-x: hidden;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

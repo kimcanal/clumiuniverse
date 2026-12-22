@@ -919,7 +919,7 @@
               </div>
               <div class="menu-info">
                 <span class="eyebrow">${escapeHtml(category)}</span>
-                <h3>${escapeHtml(name)}${isClumiPick ? '<span class="clumi-badge">🐰 Clumi\'s Pick</span>' : ''}</h3>
+                <h3>${escapeHtml(name).replace(/\)(?!\s|$)/g, ')<wbr>')}${isClumiPick ? '<span class="clumi-badge">🐰 Clumi\'s Pick</span>' : ''}</h3>
                 ${desc ? `<p>${formatText(desc)}</p>` : ''}
               </div>
             </article>`;
