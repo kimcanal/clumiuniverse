@@ -17,8 +17,8 @@
 - 토스오더 메뉴·가격·판매 상태·이미지·`인기`/`신규` 라벨 동기화
 - 추천, 인기, 신규, 와플, 브런치, 커피, 디저트, 음료별 메뉴 탐색
 - 네이버 지도 기반 매장 소개, 주소, 영업시간, 전화 연결
-- 네이버 리뷰 하이라이트와 토스 픽업 주문 연결
-- 게시일 기준 최신 Instagram 4개로 구성한 ‘클루미의 순간들’ 갤러리
+- 토스 픽업 주문 연결
+- Instagram 프로필 임베드로 최신 게시물을 보여주는 ‘클루미의 순간들’
 - 메뉴 카드 가격 표시와 메뉴별 주문 버튼
 - 키보드 메뉴 탭, 모바일 탐색 메뉴, 접근 가능한 이미지 확대 보기
 - 데스크톱과 모바일에 대응하는 반응형 단일 페이지
@@ -33,10 +33,8 @@
 | 숨김 메뉴 | `data/hidden-menu-items.json` | 노출하지 않을 메뉴 ID 관리 | 필요할 때 |
 | 웹 표시용 메뉴 | `data/site-menu.json` | 원본 메뉴에서 자동 생성 | 메뉴 변경 시 |
 | 매장 소개·영업시간 | [네이버 지도](https://naver.me/F9hNJomf) | `data/store-info.json` 수동 관리 | 정보 변경 시 |
-| 리뷰 하이라이트 | 네이버 방문자 리뷰 | `data/reviews.json` 수동 관리 | 필요할 때 |
-| Instagram | [@clumi.universe](https://www.instagram.com/clumi.universe/) | 게시일·링크·승인된 이미지를 한 명령으로 추가 | 새 게시물 반영 시 |
 
-Instagram 계정 소유자의 API 권한이 없으므로 공개 페이지를 우회 스크래핑하지 않습니다. 대신 공개 게시물 URL과 승인된 이미지를 한 명령으로 추가하며, 사이트는 `data/instagram.json`을 게시일 기준으로 정렬해 최신 4개를 ‘클루미의 순간들’에 표시합니다. 프로필 상단 고정 게시물은 피드 노출 위치와 실제 게시일이 다를 수 있으므로 `publishedAt`을 최신 판단 기준으로 사용합니다.
+Instagram은 프로필 임베드(`/clumi.universe/embed`)를 그대로 불러오므로 따로 갱신할 데이터가 없습니다. 공식 문서에 없는 방식이라 Instagram이 바꾸면 안 보일 수 있고, 그때도 ‘더보기’ 링크는 동작합니다.
 
 ## 토스 메뉴 동기화
 
@@ -51,8 +49,10 @@ menu.json · menu.csv · 메뉴 이미지
         ↓
 main 브랜치 커밋
         ↓
-Netlify 자동 배포
+Netlify 배포 (이미지가 바뀐 경우만)
 ```
+
+메뉴 데이터만 바뀐 커밋은 Netlify 크레딧을 아끼기 위해 배포하지 않습니다(`netlify.toml`의 `ignore`). 대신 사이트와 주문 함수가 GitHub의 `main` 브랜치에서 최신 메뉴를 직접 읽습니다. 메뉴 이미지가 추가·삭제되면 평소처럼 배포합니다.
 
 동기화 스크립트는 메뉴의 실제 내용이 바뀐 경우에만 파일을 갱신합니다. 실행 시각이나 매장 영업 상태만 달라졌다면 커밋과 불필요한 Netlify 재배포를 만들지 않습니다.
 
@@ -107,7 +107,9 @@ netlify/functions/submit-order.mjs
 
 - 메뉴 데이터는 `data/order-menu.json`으로, `scripts/generate-site-data.mjs`의 `buildOrderMenu()`가 `data/site-menu.json`과 같은 소스에서 만들지만 가격·옵션(`optionSets`)·영문 텍스트를 그대로 보존합니다. 두 파일 모두 `node scripts/generate-site-data.mjs` 한 번으로 함께 생성/검증됩니다.
 - 옵션이 있는 메뉴(예: "내맘대로 브런치")는 카드에서 옵션을 고른 뒤 담을 수 있습니다. 화면에 표시되는 합계는 **예상 금액**이며, 실제 결제 금액은 매장에서 확정합니다.
-- **현재는 dry-run 상태**입니다. `netlify/functions/submit-order.mjs`는 주문을 검증만 하고, 실제로는 어디에도 전송하지 않습니다. 대신 카카오 "나에게 보내기" API에 실제로 보낼 요청 파라미터(`wouldSend.tokenRequest`, `wouldSend.messageRequest`)를 그대로 응답에 담아 반환합니다. 주문 완료 화면의 "Debug" 아코디언에서 확인할 수 있습니다.
+- **현재는 dry-run 상태**입니다. `netlify/functions/submit-order.mjs`는 주문을 검증해 저장하고(알림을 설정했다면 푸시 전송) 카카오로는 보내지 않습니다.
+- 도배 방지를 위해 같은 IP의 주문은 1분에 5건까지만 받습니다(`/api/submit-order`, Netlify rate limit).
+- 픽업 시간은 영업시간(`data/store-info.json`의 `businessHours`, 한국 시간) 안이어야 접수됩니다. 지난 시각도 거절합니다.
 - 실제 연동 절차: 가게 전용 카카오 계정 생성 → 카운터에 상시 거치할 공기계에 로그인 → `developers.kakao.com`에 앱 등록, "카카오 로그인" 활성화 + `talk_message` 스코프 추가, 그 계정을 테스트 사용자로 등록 → `node scripts/kakao-get-refresh-token.mjs --client-id <REST API 키> --redirect-uri <등록한 Redirect URI>`로 로그인 URL 생성 → 브라우저에서 승인 후 리다이렉트된 URL의 `code`를 복사해 같은 명령에 `--code <code>`로 재실행 → 출력된 `refresh_token`을 Netlify 환경변수(`KAKAO_REST_API_KEY`, `KAKAO_CLIENT_SECRET`, `KAKAO_REFRESH_TOKEN`)로 등록. 세 값이 모두 설정되면 같은 함수가 자동으로 실제 전송 모드로 전환됩니다.
 - 카카오 refresh token은 영구적이지 않을 수 있어, 연동 이후에도 주기적인 재인증이 필요할 수 있습니다.
 
@@ -141,7 +143,7 @@ netlify/functions/submit-order.mjs
 
 웨일은 Chromium 기반이지만 구글 정식 라이선스 없이 자체 개발되어, 푸시 배송에 필요한 "푸시 서비스"(크롬은 구글 FCM 사용)가 제대로 구현되어 있지 않은 것으로 보입니다. 저희 코드로 고칠 수 있는 부분이 아니므로, **주문 알림을 받을 기기(카운터 공기계 등)는 웨일이 아닌 Chrome/Edge/Safari/Samsung Internet 중 하나를 사용하세요.**
 
-## 매장 정보와 Instagram 수정
+## 매장 정보 수정
 
 매장 소개, 주소, 영업시간, 전화번호와 네이버 지도 링크는 `data/store-info.json`에서 관리합니다.
 
@@ -152,22 +154,9 @@ netlify/functions/submit-order.mjs
 
 `businessHours`는 `HH:MM` 형식으로 입력합니다.
 
-계정 소유자의 토큰 없이 Instagram 피드를 안정적으로 자동 수집하는 공식 방법은 없습니다. 공개 HTML 스크래핑은 로그인·차단·마크업 변경에 취약하므로 운영 자동화로 사용하지 않습니다. 새 게시물 이미지 한 장을 내려받은 뒤 다음 명령으로 추가할 수 있습니다.
-
-```bash
-node scripts/update-instagram.mjs \
-  --url "https://www.instagram.com/p/게시물코드/" \
-  --image "/내려받은/사진.jpg" \
-  --caption "카드에 표시할 짧은 문장" \
-  --date "2026-07-17" \
-  --alt "사진의 내용을 설명하는 대체 텍스트"
-```
-
-명령은 게시물 또는 릴스 URL을 정규화하고 이미지를 WebP로 최적화해 `assets/instagram/`에 저장합니다. 이후 `publishedAt` 최신순으로 정렬해 최근 4개만 유지합니다. `--alt`를 생략하면 카드 캡션을 대체 텍스트로 사용합니다. 사이트는 이 파일을 읽고, 로드에 실패할 경우 HTML에 포함된 동일한 최신 4개를 그대로 보여줍니다.
-
 ## 화면 구성과 참고 방향
 
-현재 정보 순서는 **Hero(카페 전경) → Menu(대표 음식) → About(캐릭터) → Moments(최신 Instagram) → Reviews → Visit**입니다. 방문자가 먼저 장소와 대표 메뉴를 확인한 뒤, 최신 게시물로 요즘의 메뉴·캐릭터·공간을 둘러보도록 구성했습니다. 별도 Instagram 섹션을 중복 운영하지 않고 ‘클루미의 순간들’이 `data/instagram.json`을 직접 사용합니다.
+현재 정보 순서는 **Hero(카페 전경) → Menu(대표 음식) → Moments(최신 Instagram) → About(캐릭터) → Visit**입니다. 방문자가 먼저 장소와 대표 메뉴를 확인한 뒤, 최신 게시물로 요즘의 메뉴·캐릭터·공간을 둘러보도록 구성했습니다.
 
 비교할 만한 카페 사이트는 다음과 같습니다.
 
@@ -198,7 +187,7 @@ node scripts/validate-site.mjs
 
 프로덕션 주소는 <https://clumiuniverse.netlify.app/>입니다. `main` 브랜치가 갱신되면 Netlify가 저장소 루트를 정적 자산으로 자동 배포합니다.
 
-`_headers`는 브라우저와 Netlify CDN 캐시를 따로 제어합니다. 일반 이미지는 브라우저에서 하루, Netlify 엣지에서 1년간 캐시하고, 콘텐츠 해시가 포함된 토스 메뉴 이미지는 양쪽에서 1년간 캐시합니다. 메뉴·Instagram JSON은 브라우저가 항상 재검증하되 Netlify 엣지에서는 5분간 보관해 원본 요청을 줄입니다. HTML은 엣지에서 1분만 보관합니다. 첫 화면의 Hero 이미지만 우선 다운로드하고 나머지 이미지는 화면에 가까워질 때 내려받습니다.
+`_headers`는 브라우저와 Netlify CDN 캐시를 따로 제어합니다. 일반 이미지는 브라우저에서 하루, Netlify 엣지에서 1년간 캐시하고, 콘텐츠 해시가 포함된 토스 메뉴 이미지는 양쪽에서 1년간 캐시합니다. 메뉴 JSON은 브라우저가 항상 재검증하되 Netlify 엣지에서는 5분간 보관해 원본 요청을 줄입니다. HTML은 엣지에서 1분만 보관합니다. 첫 화면의 Hero 이미지만 우선 다운로드하고 나머지 이미지는 화면에 가까워질 때 내려받습니다.
 
 `Cache-Control`은 방문자 브라우저용이고 `Netlify-CDN-Cache-Control`은 Netlify의 전 세계 엣지 캐시 전용입니다. 따라서 이 설정은 클라이언트 캐시만 사용하는 구성이 아닙니다. 같은 경로로 교체될 수 있는 일반 이미지는 브라우저에 `immutable`로 고정하지 않아 다음 배포 내용을 정상적으로 받을 수 있게 했습니다.
 
@@ -236,13 +225,10 @@ clumiuniverse/
 │   ├── clumi-logo.svg
 │   ├── bg/
 │   ├── characters/
-│   └── instagram/
 ├── data/
 │   ├── featured.json
 │   ├── hidden-menu-items.json
-│   ├── instagram.json
 │   ├── order-menu.json
-│   ├── reviews.json
 │   ├── site-menu.json
 │   ├── store-info.json
 │   └── tossplace-menu/238090/
@@ -256,7 +242,6 @@ clumiuniverse/
     ├── generate-site-data.mjs
     ├── generate-vapid-keys.mjs
     ├── kakao-get-refresh-token.mjs
-    ├── update-instagram.mjs
     ├── update-menu.mjs
     └── validate-site.mjs
 ```

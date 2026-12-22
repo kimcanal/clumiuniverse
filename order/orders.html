@@ -83,7 +83,7 @@
             ${items.map(item => `
               <div class="order-cart-line">
                 <div>
-                  <div>${item.qty} × ${escapeHtml(bilingualName(item.title, item.titleEn))}</div>
+                  <div>${Number(item.qty) || 0} × ${escapeHtml(bilingualName(item.title, item.titleEn))}</div>
                   ${Array.isArray(item.selections) && item.selections.length
                     ? `<div class="order-cart-line-selections">${item.selections.map(s => escapeHtml(bilingualName(s.choiceTitleKr, s.choiceTitle))).join(', ')}</div>`
                     : ''}

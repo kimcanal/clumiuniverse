@@ -71,6 +71,22 @@ body.order-body {
   padding: 1.5rem;
 }
 
+.order-tabs {
+  position: sticky;
+  z-index: 15;
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 0.75rem 0;
+  background: var(--color-bg-light);
+  scrollbar-width: none;
+}
+
+.order-tabs .order-chip {
+  flex: 0 0 auto;
+  font-family: inherit;
+}
+
 .order-category {
   margin-top: 2.5rem;
 }
@@ -520,27 +536,6 @@ body.order-body {
   display: flex;
   align-items: center;
   gap: 0.4rem;
-}
-
-.order-debug {
-  margin-top: 1.5rem;
-  text-align: left;
-  background: var(--color-bg-light);
-  border-radius: var(--radius-sm);
-  padding: 0.75rem;
-}
-
-.order-debug summary {
-  cursor: pointer;
-  font-size: 0.8rem;
-  color: var(--color-text-muted);
-}
-
-.order-debug pre {
-  font-size: 0.72rem;
-  white-space: pre-wrap;
-  word-break: break-word;
-  margin-top: 0.5rem;
 }
 
 .order-empty-state {

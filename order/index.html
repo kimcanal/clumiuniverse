@@ -104,7 +104,10 @@
         groups.get(key).push(item);
       });
 
-      root.innerHTML = order.map(category => `
+      const tabs = `<nav class="order-tabs" aria-label="Menu categories">${order.map((category, i) =>
+        `<button type="button" class="order-chip" data-index="${i}">${escapeHtml(category)}</button>`).join('')}</nav>`;
+
+      root.innerHTML = tabs + order.map(category => `
         <section class="order-category">
           <h2>${escapeHtml(category)}</h2>
           <div class="order-grid">
@@ -114,6 +117,31 @@
       `).join('');
 
       activateCardEvents();
+      activateTabs();
+    }
+
+    function activateTabs() {
+      const nav = document.querySelector('.order-tabs');
+      const chips = [...nav.children];
+      const sections = [...document.querySelectorAll('.order-category')];
+      const header = document.querySelector('.order-header');
+      let current = -1;
+
+      function place() {
+        nav.style.top = `${header.offsetHeight}px`;
+        const offset = header.offsetHeight + nav.offsetHeight;
+        sections.forEach(section => { section.style.scrollMarginTop = `${offset}px`; });
+        const next = Math.max(0, sections.findLastIndex(s => s.getBoundingClientRect().top <= offset + 40));
+        if (next === current) return;
+        current = next;
+        chips.forEach((chip, i) => chip.classList.toggle('is-selected', i === next));
+        nav.scrollTo({ left: chips[next].offsetLeft - nav.clientWidth / 2 + chips[next].offsetWidth / 2 });
+      }
+
+      chips.forEach((chip, i) => chip.addEventListener('click', () => sections[i].scrollIntoView()));
+      window.addEventListener('scroll', place, { passive: true });
+      window.addEventListener('resize', place);
+      place();
     }
 
     function renderCard(item) {
@@ -277,7 +305,7 @@
         update();
       });
       panel.querySelector('.order-qty-plus').addEventListener('click', () => {
-        qty += 1;
+        qty = Math.min(20, qty + 1);
         qtyValueEl.textContent = qty;
         update();
       });
@@ -285,6 +313,8 @@
       addBtn.addEventListener('click', () => {
         const selections = currentSelections().flatMap(({ optionSet, checked }) =>
           checked.map(input => ({
+            optionSetId: optionSet.id,
+            choiceId: Number(input.value),
             optionSetTitle: optionSet.titleEn || optionSet.title,
             optionSetTitleKr: optionSet.title,
             choiceTitle: input.dataset.title,
@@ -312,7 +342,7 @@
       const unitPrice = Number(item.priceValue || 0) + selections.reduce((sum, sel) => sum + sel.price, 0);
       const existing = cart.find(line => line.key === key);
       if (existing) {
-        existing.qty += qty;
+        existing.qty = Math.min(20, existing.qty + qty);
       } else {
         cart.push({
           key,
@@ -320,7 +350,7 @@
           title: item.title,
           titleEn: item.titleEn || item.title,
           unitPrice,
-          qty,
+          qty: Math.min(20, qty),
           selections,
         });
       }
@@ -397,7 +427,7 @@
         `;
         if (receipt) {
           document.getElementById('viewLastOrderFromCartBtn').addEventListener('click', () => {
-            showConfirmation(receipt.orderCode, {}, receipt.order);
+            showConfirmation(receipt.orderCode, receipt.order);
           });
         }
         return;
@@ -413,11 +443,11 @@
         <form id="checkoutForm">
           <div class="order-form-field">
             <label for="fieldName">Name *</label>
-            <input type="text" id="fieldName" name="name" required>
+            <input type="text" id="fieldName" name="name" maxlength="60" required>
           </div>
           <div class="order-form-field">
             <label for="fieldContact">Phone / WhatsApp *</label>
-            <input type="tel" id="fieldContact" name="contact" required placeholder="e.g. +1 555 123 4567">
+            <input type="tel" id="fieldContact" name="contact" maxlength="40" required placeholder="e.g. +1 555 123 4567">
           </div>
           <div class="order-form-field">
             <label>Pickup time</label>
@@ -430,13 +460,14 @@
           </div>
           <div class="order-form-field">
             <label for="fieldNotes">Notes (optional)</label>
-            <textarea id="fieldNotes" name="notes" placeholder="Allergies, substitutions, etc."></textarea>
+            <textarea id="fieldNotes" name="notes" maxlength="300" placeholder="Allergies, substitutions, etc."></textarea>
           </div>
           <div class="order-honeypot" aria-hidden="true">
             <label for="fieldWebsite">Leave this field empty</label>
             <input type="text" id="fieldWebsite" name="website" tabindex="-1" autocomplete="off">
           </div>
           <div class="order-error" id="formError" hidden></div>
+          <p class="order-disclaimer">We use your name and number only to handle this order.</p>
           <button type="submit" class="order-btn" id="submitOrderBtn">Place order</button>
         </form>
       `;
@@ -490,6 +521,7 @@
         notes: form.notes.value.trim(),
         website,
         items: cart.map(line => ({
+          itemId: line.itemId,
           title: line.title,
           titleEn: line.titleEn,
           qty: line.qty,
@@ -504,18 +536,32 @@
       submitBtn.textContent = 'Sending…';
 
       try {
-        const res = await fetch('/.netlify/functions/submit-order', {
+        const res = await fetch('/api/submit-order', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
         });
         const data = await res.json().catch(() => ({}));
+        if (res.status === 429) {
+          errorEl.textContent = 'Too many orders in a short time. Please wait a minute, or order at the counter.';
+          errorEl.hidden = false;
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Place order';
+          return;
+        }
+        if (data.code === 'pickup_time') {
+          errorEl.textContent = data.error;
+          errorEl.hidden = false;
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Place order';
+          return;
+        }
         if (!res.ok || !data.ok) {
           throw new Error(data.error || 'Could not submit order.');
         }
         saveLastReceipt(orderCode, payload);
         updateLastOrderLink();
-        showConfirmation(orderCode, data, payload);
+        showConfirmation(orderCode, payload);
         cart = [];
         updateCartUI();
       } catch (err) {
@@ -558,14 +604,9 @@
       }
     }
 
-    function showConfirmation(orderCode, data, order) {
+    function showConfirmation(orderCode, order) {
+      drawerState = 'confirmation'; // keep updateCartUI() from redrawing over the receipt
       const body = document.getElementById('drawerBody');
-      const debugSection = data.wouldSend
-        ? `<details class="order-debug">
-            <summary>Debug: what this order would send to Kakao (dry run)</summary>
-            <pre>${escapeHtml(JSON.stringify(data.wouldSend, null, 2))}</pre>
-          </details>`
-        : '';
       body.innerHTML = `
         <div class="order-confirmation">
           <p>Order received!</p>
@@ -580,7 +621,6 @@
             <div class="order-summary-row"><span>Estimated total</span><span>${formatWon(order.estimatedTotal)}</span></div>
           </div>
           <button type="button" class="order-btn order-btn-outline" id="closeConfirmBtn">Done</button>
-          ${debugSection}
         </div>
       `;
       document.getElementById('closeConfirmBtn').addEventListener('click', closeDrawer);
@@ -596,18 +636,29 @@
       linkWrap.hidden = false;
       document.getElementById('viewLastOrderBtn').onclick = () => {
         openDrawer('confirmation');
-        showConfirmation(receipt.orderCode, {}, receipt.order);
+        showConfirmation(receipt.orderCode, receipt.order);
       };
     }
 
     // ---- Init ----
 
+    // 메뉴 자동 커밋은 Netlify에 배포하지 않으므로, 배포본과 GitHub 최신본 중 새 것을 씁니다.
+    const RAW_BASE = 'https://raw.githubusercontent.com/kimcanal/clumiuniverse/main/';
+
+    async function fetchMenuJson(path) {
+      const load = url => fetch(url, { signal: AbortSignal.timeout?.(4000) })
+        .then(response => response.ok ? response.json() : null)
+        .catch(() => null);
+      const [deployed, latest] = await Promise.all([load(`../${path}`), load(RAW_BASE + path)]);
+      return String(latest?.generatedAt) > String(deployed?.generatedAt || '') && latest?.items ? latest : deployed;
+    }
+
+
     updateLastOrderLink();
 
-    fetch('../data/order-menu.json')
-      .then(res => res.json())
+    fetchMenuJson('data/order-menu.json')
       .then(data => {
-        MENU = Array.isArray(data.items) ? data.items : [];
+        MENU = Array.isArray(data?.items) ? data.items : [];
         renderMenu();
       })
       .catch(() => {

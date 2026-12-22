@@ -96,8 +96,8 @@
     </a>
     <nav class="nav-links" id="primaryNav" aria-label="주요 메뉴">
       <a href="#menu">Menu</a>
-      <a href="#about">About</a>
       <a href="#gallery">Moments</a>
+      <a href="#about">About</a>
       <a href="#visit">Visit Us</a>
     </nav>
     <div class="header-actions">
@@ -138,8 +138,7 @@
       <div class="hero-buttons">
         <a href="https://store.tossplace.com/order/238090" target="_blank" rel="noopener noreferrer" data-track="pickup_hero"
           class="btn btn-primary">픽업 주문하기</a>
-        <a href="https://naver.me/F9hNJomf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-track="naver_reviews_hero">네이버 리뷰
-          보기</a>
+        <a href="#visit" class="btn btn-outline">오시는 길</a>
       </div>
       <a href="./order/" class="hero-foreign-link en-text" data-track="foreign_order_hero">🌍 Foreign visitor? Order in English (experimental) →</a>
     </div>
@@ -191,6 +190,30 @@
   </section>
 
   <!-- ============================================================
+       CLUMI MOMENTS — Instagram 프로필 임베드(최신 게시물 실시간 표시)
+       ============================================================ -->
+  <section class="section gallery" id="gallery">
+    <div class="section-inner">
+      <div class="gallery-header reveal">
+        <div>
+          <span class="eyebrow">Latest from Instagram</span>
+          <h2 class="section-title">클루미의 순간들</h2>
+          <p class="section-desc gallery-description">요즘 클루미에서 만날 수 있는 맛과 이야기를 가장 최근 소식부터 전합니다.</p>
+        </div>
+        <a href="https://www.instagram.com/clumi.universe/" target="_blank" rel="noopener noreferrer" data-track="instagram_gallery"
+          class="btn btn-outline" style="color: var(--color-text-main); border-color: var(--color-text-main);">
+          @clumi.universe에서 더보기
+        </a>
+      </div>
+
+      <div class="instagram-frame reveal">
+        <iframe src="https://www.instagram.com/clumi.universe/embed" title="클루미유니버스 Instagram 최신 게시물"
+          loading="lazy" scrolling="no"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
        ABOUT
        ============================================================ -->
   <section class="section about" id="about">
@@ -223,125 +246,6 @@
         </div>
         <p class="about-closing" id="aboutClosing">데이트와 소개팅, 친구와의 대화는 물론 혼자 조용히 디저트를 즐기거나 작업하기에도 편안한 공간입니다. 늦은 저녁, 달콤한 위로가 필요한 날에도 클루미를 만나러 오세요.</p>
         <a href="#visit" class="btn btn-dark" style="margin-top: 1rem;">오시는 길</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       CLUMI MOMENTS — data/instagram.json의 최신 게시물로 렌더링
-       ============================================================ -->
-  <section class="section gallery" id="gallery">
-    <div class="section-inner">
-      <div class="gallery-header reveal">
-        <div>
-          <span class="eyebrow">Latest from Instagram</span>
-          <h2 class="section-title">클루미의 순간들</h2>
-          <p class="section-desc gallery-description">요즘 클루미에서 만날 수 있는 맛과 이야기를 가장 최근 소식부터 전합니다.</p>
-        </div>
-        <a href="https://www.instagram.com/clumi.universe/" target="_blank" rel="noopener noreferrer" data-track="instagram_gallery"
-          class="btn btn-outline" style="color: var(--color-text-main); border-color: var(--color-text-main);">
-          @clumi.universe에서 더보기
-        </a>
-      </div>
-
-      <div class="gallery-grid" id="instagramGallery" data-gallery-source="./data/instagram.json">
-        <a class="moment-card moment-card-featured reveal" href="https://www.instagram.com/p/Da7Aeu-oPt_/"
-          target="_blank" rel="noopener noreferrer" data-instagram-post-id="Da7Aeu-oPt_"
-          data-track="instagram_post_1" aria-label="좋은 음악과 함께 잠시 쉬어가는 클루미 Instagram 게시물 보기">
-          <img src="./assets/instagram/instagram-Da7Aeu-oPt_.webp"
-            alt="햇살이 드는 창가 소파에서 쉬고 있는 노란 클루미 캐릭터" width="640" height="853"
-            loading="lazy" decoding="async">
-          <span class="moment-card-content">
-            <span class="moment-card-meta"><span>Instagram</span><time datetime="2026-07-17">2026. 7. 17.</time></span>
-            <strong>좋은 음악과 함께 잠시 쉬어가는 클루미</strong>
-            <span class="moment-card-link">게시물 보기 <span aria-hidden="true">↗</span></span>
-          </span>
-        </a>
-        <a class="moment-card reveal" href="https://www.instagram.com/p/Da19sZwoCYb/"
-          target="_blank" rel="noopener noreferrer" data-instagram-post-id="Da19sZwoCYb"
-          data-track="instagram_post_2" aria-label="고소하고 부드러운 땅콩크림라떼 Instagram 게시물 보기">
-          <img src="./assets/instagram/instagram-Da19sZwoCYb.webp"
-            alt="두툼한 땅콩 크림과 견과 토핑을 올린 클루미 땅콩크림라떼" width="640" height="853"
-            loading="lazy" decoding="async">
-          <span class="moment-card-content">
-            <span class="moment-card-meta"><span>Instagram</span><time datetime="2026-07-15">2026. 7. 15.</time></span>
-            <strong>고소하고 부드러운 땅콩크림라떼</strong>
-            <span class="moment-card-link">게시물 보기 <span aria-hidden="true">↗</span></span>
-          </span>
-        </a>
-        <a class="moment-card reveal" href="https://www.instagram.com/reel/DaXurHvPAHv/"
-          target="_blank" rel="noopener noreferrer" data-instagram-post-id="DaXurHvPAHv"
-          data-track="instagram_post_3" aria-label="여름의 한 잔, 레몬아메리카노 Instagram 릴스 보기">
-          <img src="./assets/instagram/instagram-DaXurHvPAHv.webp"
-            alt="레몬 조각과 얼음을 띄운 클루미 레몬아메리카노" width="640" height="640"
-            loading="lazy" decoding="async">
-          <span class="moment-card-content">
-            <span class="moment-card-meta"><span>Reel</span><time datetime="2026-07-04">2026. 7. 4.</time></span>
-            <strong>여름의 한 잔, 레몬아메리카노</strong>
-            <span class="moment-card-link">릴스 보기 <span aria-hidden="true">↗</span></span>
-          </span>
-        </a>
-        <a class="moment-card moment-card-wide reveal" href="https://www.instagram.com/p/DZ6mQl8D9vM/"
-          target="_blank" rel="noopener noreferrer" data-instagram-post-id="DZ6mQl8D9vM"
-          data-track="instagram_post_4" aria-label="매일 직접 굽는 겉바속쫀 리에주 와플 Instagram 게시물 보기">
-          <img src="./assets/instagram/instagram-DZ6mQl8D9vM.webp"
-            alt="오븐에서 갓 구워 노릇한 클루미 리에주 와플 여러 장" width="640" height="853"
-            loading="lazy" decoding="async">
-          <span class="moment-card-content">
-            <span class="moment-card-meta"><span>Instagram</span><time datetime="2026-06-22">2026. 6. 22.</time></span>
-            <strong>매일 직접 굽는 겉바속쫀 리에주 와플</strong>
-            <span class="moment-card-link">게시물 보기 <span aria-hidden="true">↗</span></span>
-          </span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       REVIEWS — data/reviews.json 으로 렌더링
-       ★ 리뷰를 추가/삭제하려면 data/reviews.json 만 수정하세요.
-       ============================================================ -->
-  <section class="section reviews" id="reviews">
-    <div class="section-inner reviews-showcase">
-      <div class="reviews-visual">
-        <img src="./assets/clumi-waffle.webp" alt="클루미유니버스 클래식 리에주 와플"
-          class="reviews-visual-main lightbox-trigger" loading="lazy" decoding="async" data-menu-image-id="7735791">
-        <img src="./assets/clumi-waffle-menu.webp" alt="클루미유니버스 블루베리 크림치즈 와플"
-          class="reviews-visual-thumb lightbox-trigger" loading="lazy" decoding="async" data-menu-image-id="7735937">
-        <div class="waffle-note">
-          <span>Fresh Liege Waffles</span>
-          <strong>클래식 · 블루베리 크림치즈</strong>
-        </div>
-      </div>
-
-      <div class="reviews-content">
-        <h2 class="section-title">디저트 먹으러 들렀다가<br>오래 머무는 곳</h2>
-        <p class="section-desc">네이버 방문자 리뷰에서 자주 보이는 분위기, 디저트, 친절함에 대한 이야기를 모았습니다.</p>
-
-        <div class="review-highlights" aria-label="리뷰 하이라이트">
-          <div>
-            <strong>Signature</strong>
-            <span>와플·파르페</span>
-          </div>
-          <div>
-            <strong>Coffee</strong>
-            <span>취향대로 고르는 원두</span>
-          </div>
-          <div>
-            <strong>Stay</strong>
-            <span>혼자·데이트·작업</span>
-          </div>
-        </div>
-
-        <!-- JS가 여기에 리뷰 카드를 동적으로 삽입합니다 -->
-        <div class="reviews-grid" id="reviewsGrid"></div>
-
-        <div class="reviews-actions">
-          <a href="https://naver.me/F9hNJomf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-track="naver_reviews">네이버
-            리뷰 전체 보기</a>
-          <a href="https://store.tossplace.com/order/238090" target="_blank" rel="noopener noreferrer" data-track="pickup_reviews"
-            class="btn btn-primary">와플 픽업 주문</a>
-        </div>
       </div>
     </div>
   </section>
@@ -573,11 +477,6 @@
       { key: 'drink', label: '음료' }
     ];
 
-    function maskReviewAuthor(author) {
-      const chars = Array.from(String(author || '').trim());
-      return chars.length ? `${chars[0]}***` : '방문자';
-    }
-
     function escapeHtml(value) {
       return String(value ?? '').replace(/[&<>"']/g, char => ({
         '&': '&amp;',
@@ -615,6 +514,17 @@
       return fetch(path)
         .then(response => response.ok ? response.json() : fallback)
         .catch(() => fallback);
+    }
+
+    // 메뉴 자동 커밋은 Netlify에 배포하지 않으므로, 배포본과 GitHub 최신본 중 새 것을 씁니다.
+    const RAW_BASE = 'https://raw.githubusercontent.com/kimcanal/clumiuniverse/main/';
+
+    async function fetchMenuJson(path) {
+      const load = url => fetch(url, { signal: AbortSignal.timeout?.(4000) })
+        .then(response => response.ok ? response.json() : null)
+        .catch(() => null);
+      const [deployed, latest] = await Promise.all([load(`./${path}`), load(RAW_BASE + path)]);
+      return String(latest?.generatedAt) > String(deployed?.generatedAt || '') && latest?.items ? latest : deployed;
     }
 
     function getLabelName(label) {
@@ -775,89 +685,12 @@
       });
     }
 
-    function normalizeInstagramPost(post) {
-      const id = String(post?.id || '').trim();
-      const image = safeLocalAssetPath(post?.image);
-      const publishedAt = String(post?.publishedAt || '').trim();
-      const caption = String(post?.caption || '').trim();
-      const alt = String(post?.alt || caption).trim();
-      const imagePosition = /^\d{1,3}%\s+\d{1,3}%$/.test(post?.imagePosition || '')
-        ? post.imagePosition
-        : '50% 50%';
-
-      let permalink = '';
-      let type = '';
-      try {
-        const url = new URL(post?.permalink || '');
-        const pathParts = url.pathname.split('/').filter(Boolean);
-        const typePartIndex = pathParts[0] === 'clumi.universe' ? 1 : 0;
-        type = pathParts[typePartIndex] === 'reel' ? 'reel' : pathParts[typePartIndex] === 'p' ? 'post' : '';
-        const permalinkId = pathParts[typePartIndex + 1] || '';
-        if (['instagram.com', 'www.instagram.com'].includes(url.hostname) && type && permalinkId === id) {
-          permalink = `https://www.instagram.com/${type === 'reel' ? 'reel' : 'p'}/${id}/`;
-        }
-      } catch {
-        permalink = '';
-      }
-
-      if (!/^[\w-]+$/.test(id) || !image || !/^\d{4}-\d{2}-\d{2}$/.test(publishedAt)
-        || !caption || !alt || !permalink) return null;
-      return { id, image, publishedAt, caption, alt, imagePosition, permalink, type };
-    }
-
-    function formatInstagramDate(value) {
-      const [year, month, day] = String(value).split('-').map(Number);
-      return `${year}. ${month}. ${day}.`;
-    }
-
-    function renderInstagramGallery(instagram) {
-      const gallery = document.getElementById('instagramGallery');
-      if (!gallery) return;
-
-      const posts = (Array.isArray(instagram?.posts) ? instagram.posts : [])
-        .map(normalizeInstagramPost)
-        .filter(Boolean)
-        .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-        .slice(0, 4);
-      if (!posts.length) return;
-
-      gallery.innerHTML = posts.map((post, index) => {
-        const isReel = post.type === 'reel';
-        const cardClass = index === 0 ? ' moment-card-featured' : index === 3 ? ' moment-card-wide' : '';
-        return `
-          <a class="moment-card${cardClass} reveal" href="${escapeHtml(post.permalink)}" target="_blank"
-            rel="noopener noreferrer" data-instagram-post-id="${escapeHtml(post.id)}"
-            data-track="instagram_post_${index + 1}" aria-label="${escapeHtml(post.caption)} Instagram ${isReel ? '릴스' : '게시물'} 보기">
-            <img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.alt)}" loading="lazy" decoding="async"
-              style="--moment-image-position: ${escapeHtml(post.imagePosition)};">
-            <span class="moment-card-content">
-              <span class="moment-card-meta"><span>${isReel ? 'Reel' : 'Instagram'}</span><time datetime="${escapeHtml(post.publishedAt)}">${formatInstagramDate(post.publishedAt)}</time></span>
-              <strong>${escapeHtml(post.caption)}</strong>
-              <span class="moment-card-link">${isReel ? '릴스' : '게시물'} 보기 <span aria-hidden="true">↗</span></span>
-            </span>
-          </a>`;
-      }).join('');
-
-      gallery.querySelectorAll('.reveal').forEach(card => {
-        revealObserver.observe(card);
-        const rect = card.getBoundingClientRect();
-        if (rect.top < window.innerHeight && rect.bottom > 0) {
-          requestAnimationFrame(() => card.classList.add('active'));
-        }
-      });
-    }
-
     // 병렬 로드
     Promise.all([
       fetchJson('./data/featured.json', []),
-      fetchJson(MENU_JSON_PATH, { items: [] }),
-      fetchJson('./data/reviews.json', []),
-      fetchJson('./data/store-info.json', {}),
-      fetchJson('./data/instagram.json', { posts: [] })
-    ]).then(([featured, menuData, reviews, storeInfo, instagram]) => {
-
-      // ── Instagram: 게시일 기준 최신 4개를 갤러리에 렌더링 ─────
-      renderInstagramGallery(instagram);
+      fetchMenuJson('data/site-menu.json').then(menu => menu || { items: [] }),
+      fetchJson('./data/store-info.json', {})
+    ]).then(([featured, menuData, storeInfo]) => {
 
       // ── 5-A. 메뉴 섹션 렌더링 ──────────────────────────────────
       // generate-site-data.mjs 포맷: 화면에 필요한 메뉴 필드만 포함합니다.
@@ -908,7 +741,7 @@
               </div>
               <div class="menu-info">
                 <span class="eyebrow">${escapeHtml(category)}</span>
-                <h3>${escapeHtml(name)}${isClumiPick ? '<span class="clumi-badge">🐰 Clumi\'s Pick</span>' : ''}</h3>
+                <h3>${escapeHtml(name).replace(/\)(?!\s|$)/g, ')<wbr>')}${isClumiPick ? '<span class="clumi-badge">🐰 Clumi\'s Pick</span>' : ''}</h3>
                 ${desc ? `<p>${formatText(desc)}</p>` : ''}
               </div>
             </article>`;
@@ -960,16 +793,6 @@
       });
 
       renderMenuCards('popular');
-
-      // ── 5-B. 리뷰 섹션 렌더링 ─────────────────────────────────
-      const reviewsGrid = document.getElementById('reviewsGrid');
-      const reviewItems = Array.isArray(reviews) ? reviews : [];
-      reviewsGrid.innerHTML = reviewItems.map(r => `
-        <blockquote class="review-card">
-          <span class="review-source">Naver Review</span>
-          <p>${formatText(r.text)}</p>
-          <footer><strong>${escapeHtml(maskReviewAuthor(r.author))}</strong><cite>${escapeHtml(r.date)}</cite></footer>
-        </blockquote>`).join('');
 
       // ── 5-C. 매장 정보 렌더링 ─────────────────────────────────
       const infoList = document.getElementById('storeInfoList');
