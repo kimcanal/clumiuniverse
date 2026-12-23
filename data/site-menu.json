@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:27:10.003Z",
+  "generatedAt": "2026-12-23T00:50:28.770Z",
   "merchantId": 238090,
   "items": [
     {
@@ -206,7 +206,7 @@
       "categoryTitleEn": "Winter season menu",
       "title": "[윈터시즌]딸기눈사람케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [
         "인기"
       ],
@@ -556,7 +556,7 @@
       "id": 7736391,
       "categoryTitle": "벨기에와플",
       "categoryTitleEn": "Belgium Waffle",
-      "title": "[수제]애플잼  와플",
+      "title": "애플잼  와플",
       "description": "\"사과 알맹이가 톡톡! 자연이 준 기분 좋은 달콤함\"\n엄선한 국산 사과로 만든 수제 느낌의 애플잼을 듬뿍 올렸습니다. 아삭하게 씹히는 사과 과육과 앵커 버터 향 가득한 따뜻한 와플의 조화를 만나보세요. 인위적이지 않은 깔끔한 달콤함이 매력적이에요.",
       "state": "ON_SALE",
       "labels": [
@@ -612,7 +612,7 @@
       "categoryTitleEn": "Cake",
       "title": "초콜릿로쉐케익",
       "description": "부드러운 스페인산 고급 초콜릿 위에 고소하게 구운 헤이즐넛을 올려\n한 입 베어 물면 진한 초콜릿 풍미가 가득 퍼지는 케이크",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "인기"
       ],
@@ -646,7 +646,7 @@
       "categoryTitleEn": "Cake",
       "title": "[윈터시즌] 딸기눈사람 케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [
         "인기"
       ],

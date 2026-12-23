@@ -2,12 +2,12 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-22T02:27:10.003Z",
+  "fetchedAt": "2026-12-23T00:50:28.770Z",
   "summary": {
     "total": 89,
     "added": 0,
-    "changed": 5,
-    "unchanged": 84,
+    "changed": 4,
+    "unchanged": 85,
     "removed": 0
   },
   "imageSummary": {
@@ -2053,7 +2053,7 @@
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9",
@@ -2079,7 +2079,7 @@
           ]
         }
       ],
-      "fingerprint": "bc81814ec4cc63f8f3c76883f9f20b776e8ada9be2f980f39ad11aa06f641f20",
+      "fingerprint": "05f2227bb467409e780709e5282b90da584ee134341c9d9d2d968bfd753dc282",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "imageStatus": "skipped-existing-url"
@@ -4451,7 +4451,7 @@
       "categoryTitle": "벨기에와플",
       "categoryTitleEn": "Belgium Waffle",
       "position": 7,
-      "title": "[수제]애플잼  와플",
+      "title": "애플잼  와플",
       "titleEn": "Apple jam waffle",
       "description": "\"사과 알맹이가 톡톡! 자연이 준 기분 좋은 달콤함\"\n엄선한 국산 사과로 만든 수제 느낌의 애플잼을 듬뿍 올렸습니다. 아삭하게 씹히는 사과 과육과 앵커 버터 향 가득한 따뜻한 와플의 조화를 만나보세요. 인위적이지 않은 깔끔한 달콤함이 매력적이에요.",
       "descriptionEn": "\"Taste the natural sweetness of real apple chunks!\"\nTopped with premium jam made from locally grown Korean apples, this waffle offers a delightful crunch in every bite. Enjoy the perfect refreshing pairing of sweet, tangy apple bits and our warm, buttery Belgian waffle.",
@@ -4550,7 +4550,7 @@
           ]
         }
       ],
-      "fingerprint": "fead8c09de984cda191ca6c6256919f55d635e73108e09f070a117d504861fd0",
+      "fingerprint": "c6a6be01f15f24298b465bdd8be41779ab955fcf377a0bd69fe6aff52df42bf0",
       "imageLocalPath": "data/tossplace-menu/238090/images/7736391-애플잼-와플-8d65b9a46f.jpg",
       "imageHash": "8d65b9a46f1c183f11ecff2102e5a0df694e601a435f30fb3d4a04819259a8d0",
       "imageStatus": "skipped-existing-url"
@@ -4902,7 +4902,7 @@
       "titleEn": "Chocolate Roche Cake",
       "description": "부드러운 스페인산 고급 초콜릿 위에 고소하게 구운 헤이즐넛을 올려\n한 입 베어 물면 진한 초콜릿 풍미가 가득 퍼지는 케이크",
       "descriptionEn": "Chocolate-coated cake with roasted hazelnuts and rich chocolate flavor.",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 10900,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/643d509d-6f8f-4186-a5ba-28c4839cc761",
@@ -4928,7 +4928,7 @@
           ]
         }
       ],
-      "fingerprint": "cd65ec7707ff0a4eed5f0e599d14e98080b709f368b6c48bab968e2da7e2dfd7",
+      "fingerprint": "cd8e9b4f2157263db12aa960f37d4561990a1f1d6254b1fe381051b34d8d50d6",
       "imageLocalPath": "data/tossplace-menu/238090/images/10192464-초콜릿로쉐케익-52fe1dcc82.jpg",
       "imageHash": "52fe1dcc82b800fd1494dbfa9cf12ca59474a0af9d602087499a9d4e9a1ce6fe",
       "imageStatus": "skipped-existing-url"
@@ -4987,7 +4987,7 @@
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55",
@@ -5013,7 +5013,7 @@
           ]
         }
       ],
-      "fingerprint": "d7c4a65294e5f69a5d0f95e32d768a48c1ef61601e7eebe1e24b2715bb974d1e",
+      "fingerprint": "bffc7bfdd40ec34a3dfacb766570c96db91d5e3a2bca371fac4dd01c16e742e2",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "imageStatus": "skipped-existing-url"
