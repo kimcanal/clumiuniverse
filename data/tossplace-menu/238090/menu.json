@@ -2,16 +2,17 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-23T00:50:28.770Z",
+  "fetchedAt": "2026-12-25T00:55:49.076Z",
   "summary": {
     "total": 89,
-    "added": 0,
+    "added": 2,
     "changed": 4,
-    "unchanged": 85,
-    "removed": 0
+    "unchanged": 83,
+    "removed": 2
   },
   "imageSummary": {
-    "skipped-existing-url": 89
+    "skipped-existing-url": 87,
+    "downloaded": 2
   },
   "checks": {
     "missingImages": [],
@@ -4813,47 +4814,6 @@
       "imageStatus": "skipped-existing-url"
     },
     {
-      "id": 10641666,
-      "categoryId": 985967,
-      "categoryTitle": "케이크",
-      "categoryTitleEn": "Cake",
-      "position": 1,
-      "title": "딸기포레누아",
-      "titleEn": "Strawberry Forêt noire",
-      "description": "상큼한 딸기, 부드러운 우유 크림, 달콤한 화이트 초콜릿이 만나 포근하게 완성된 딸기 케이크 🍓",
-      "descriptionEn": "A strawberry cake with a harmonious blend of fresh strawberries, smooth milk cream, and white chocolate.",
-      "state": "SOLD_OUT",
-      "priceValue": 12000,
-      "priceTitle": "기본",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-13/8a453da7-a2f8-4d0d-bf0d-73ce0bbcbf3e",
-      "labels": [
-        "인기"
-      ],
-      "optionSets": [
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "state": "ON_SALE"
-            }
-          ]
-        }
-      ],
-      "fingerprint": "88a7a17cc2df27d7ccf31efd3e2d55bbe6430095e69f340b384e1e60f091b314",
-      "imageLocalPath": "data/tossplace-menu/238090/images/10641666-딸기포레누아-a0bf52ee2f.jpg",
-      "imageHash": "a0bf52ee2f95df60f753e56e5e51ae7a1102b4c42bf9b44125b02dcca8568213",
-      "imageStatus": "skipped-existing-url"
-    },
-    {
       "id": 10197088,
       "categoryId": 985967,
       "categoryTitle": "케이크",
@@ -4863,7 +4823,7 @@
       "titleEn": "Kyoto Matcha Chocolat",
       "description": "꾸덕한 갸또 시트와 말차 가나슈에\n부드러운 우유 크림이 어우러진 케이크",
       "descriptionEn": "White chocolate matcha cake with creamy matcha ganache — a melt-in-your-mouth delight.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 10900,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/5058ffa0-185b-446a-a2b0-8f8701d1ca87",
@@ -4887,51 +4847,56 @@
           ]
         }
       ],
-      "fingerprint": "90e2d2b6e94a31310c34749fa3ed6dca345f1596534faa1129e76503fa6ae945",
+      "fingerprint": "3ed79a10a964e239817f27a83c39ea3a1466a6dea63b4b3631f67fe9f1917300",
       "imageLocalPath": "data/tossplace-menu/238090/images/10197088-교토말차쇼콜라-9d28d3d031.jpg",
       "imageHash": "9d28d3d031d728cd946817c735c6dd9ba1693b50a7c16e5636b47a33b131f455",
       "imageStatus": "skipped-existing-url"
     },
     {
-      "id": 10192464,
+      "id": 11352437,
       "categoryId": 985967,
       "categoryTitle": "케이크",
       "categoryTitleEn": "Cake",
-      "position": 4,
-      "title": "초콜릿로쉐케익",
-      "titleEn": "Chocolate Roche Cake",
-      "description": "부드러운 스페인산 고급 초콜릿 위에 고소하게 구운 헤이즐넛을 올려\n한 입 베어 물면 진한 초콜릿 풍미가 가득 퍼지는 케이크",
-      "descriptionEn": "Chocolate-coated cake with roasted hazelnuts and rich chocolate flavor.",
-      "state": "SOLD_OUT",
+      "position": 5,
+      "title": "레몬구름 토르테",
+      "titleEn": "Lemon Cloud Torte",
+      "description": "상큼하게 퍼지는 부드러운 레몬 커드와 레몬 제스트,\n입안 가득 싱그러운 풍미를 채워주며 지친 하루에 생기를 더해주는 레몬 케이크.",
+      "descriptionEn": "Infused with silky lemon curd and fresh zest. A vibrant, zesty slice designed to refresh your senses.",
+      "state": "ON_SALE",
       "priceValue": 10900,
       "priceTitle": "기본",
-      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/643d509d-6f8f-4186-a5ba-28c4839cc761",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-12/bdaaa36b-6c45-44f2-b3b5-b20a15bdec04",
       "labels": [
-        "인기"
+        "신규"
       ],
-      "optionSets": [
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "state": "ON_SALE"
-            }
-          ]
-        }
+      "optionSets": [],
+      "fingerprint": "94f5537c4ddfbaa511784ad5b615cc61ca6582ae7792b7e8f6791cb70758c386",
+      "imageLocalPath": "data/tossplace-menu/238090/images/11352437-레몬구름-토르테-b87b32ee1f.jpg",
+      "imageHash": "b87b32ee1fe8cd16e8ead9a25282d6d33a836b0f686257341f9fbc057a6bd2a9",
+      "imageStatus": "downloaded"
+    },
+    {
+      "id": 17753479,
+      "categoryId": 985967,
+      "categoryTitle": "케이크",
+      "categoryTitleEn": "Cake",
+      "position": 6,
+      "title": "밤 몽블랑",
+      "titleEn": "Mont Blanc Cake",
+      "description": "달콤하고 고소한 밤 크림이\n입안에서 사르르 녹아드는 몽블랑.\n",
+      "descriptionEn": "Sweet, nutty chestnut cream\nmelts softly in your mouth with every bite.",
+      "state": "ON_SALE",
+      "priceValue": 10900,
+      "priceTitle": "기본",
+      "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-03/1c4cf3a6-a0b7-4bb1-864d-ec1c8a55f6a6",
+      "labels": [
+        "신규"
       ],
-      "fingerprint": "cd8e9b4f2157263db12aa960f37d4561990a1f1d6254b1fe381051b34d8d50d6",
-      "imageLocalPath": "data/tossplace-menu/238090/images/10192464-초콜릿로쉐케익-52fe1dcc82.jpg",
-      "imageHash": "52fe1dcc82b800fd1494dbfa9cf12ca59474a0af9d602087499a9d4e9a1ce6fe",
-      "imageStatus": "skipped-existing-url"
+      "optionSets": [],
+      "fingerprint": "8e51f24df08970094e333c033f60be2b9b3ccda1c5fc66df5e1b65f19ecd6c4a",
+      "imageLocalPath": "data/tossplace-menu/238090/images/17753479-밤-몽블랑-1800cf14aa.png",
+      "imageHash": "1800cf14aabc96a8b21250ec859870bc84d7ffa81c532b3f29e8b167349ad719",
+      "imageStatus": "downloaded"
     },
     {
       "id": 10114893,
@@ -4943,7 +4908,7 @@
       "titleEn": "Ice cream Brownie",
       "description": "진한 초콜릿 브라우니 위에\n부드러운 바닐라 아이스크림을 올렸어요.\n따뜻함과 차가움이 만나 한 입만으로도 충분히 행복해지는 디저트.",
       "descriptionEn": "A rich chocolate brownie topped with smooth vanilla ice cream.\nWarm and cold in perfect balance one bite is all it takes to fall in love.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 10900,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-04-09/9165e0e1-a2fd-4131-a4c7-52ef45eaec7a",
@@ -4951,7 +4916,7 @@
         "인기"
       ],
       "optionSets": [],
-      "fingerprint": "2febf0d9a6d9022eae20250b063c015e9bc2900185ef580eda179d3f33318288",
+      "fingerprint": "80fd5eba1155aa3fafd80e22e40792c0c05243ca7572b03fafc6c452a7887c67",
       "imageLocalPath": "data/tossplace-menu/238090/images/10114893-아이스크림-브라우니-1ca4423910.jpg",
       "imageHash": "1ca44239101ed59b00b661edae8ae559877d2fd56061b9d0dfac41f712a4eedb",
       "imageStatus": "skipped-existing-url"
@@ -5169,7 +5134,7 @@
       "titleEn": "Spring Breeze",
       "description": "봄바람에 흩날리는 꽃내음을 가득 머금은 싱그러운 제주의 봄을 그린 어린 잎 녹차 블렌딩 한 잔",
       "descriptionEn": "A cup of green tea blending depicting the fresh spring of Jeju filled with the scent of flowers scattered in the spring breeze",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 6500,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-08-23/30af44d6-9bc5-42fb-862c-c62985c9ad13",
@@ -5200,7 +5165,7 @@
           ]
         }
       ],
-      "fingerprint": "2a59d01148262a20abb9ff462a1e1e80a30a8fad29d66236fe735bb5283d7499",
+      "fingerprint": "f7a65a704e6fd279752052ad867ef102a4c9fa45ef3c404a09465247ab66a811",
       "imageLocalPath": "data/tossplace-menu/238090/images/6979166-봄물결-d6b5a9a22e.jpg",
       "imageHash": "d6b5a9a22e1230a7b24c77635f7abe4932f3d0efbadfcca5c42231e844514c56",
       "imageStatus": "skipped-existing-url"
@@ -5331,7 +5296,7 @@
       "titleEn": "Black Moon Hoji",
       "description": "덖은 녹차와 호지차의 구수함과 진득한 달콤함을 가진 흑당의 콜라보레이션 한 잔",
       "descriptionEn": "A collaboration cup of black sugar with the savory and rich sweetness of green tea and Hoji tea",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 6500,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-08-23/3355a36e-2a57-4af5-8588-7dff824fc7e1",
@@ -5364,7 +5329,7 @@
           ]
         }
       ],
-      "fingerprint": "0729da6b1de2c4fdf36f93591575ac1b9a6fa9cbbe01d5f0fceda652f048786a",
+      "fingerprint": "16c4497f84804240017d8d6eda45e64d2bdae2ca1a40b73009a701f4e9743766",
       "imageLocalPath": "data/tossplace-menu/238090/images/6979241-현월호지-0c8e00ea34.jpg",
       "imageHash": "0c8e00ea34349dd9cef13bc8f9addd29e554e1797ec71c2d93ca4e7fa5b71292",
       "imageStatus": "skipped-existing-url"

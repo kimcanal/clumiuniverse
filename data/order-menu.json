@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:50:28.770Z",
+  "generatedAt": "2026-12-25T00:55:49.076Z",
   "merchantId": 238090,
   "items": [
     {
@@ -4160,41 +4160,6 @@
       "imageLocalPath": "data/tossplace-menu/238090/images/8433327-아이스크림-와플-8d991c06d1.webp"
     },
     {
-      "id": 10641666,
-      "categoryTitle": "케이크",
-      "categoryTitleEn": "Cake",
-      "title": "딸기포레누아",
-      "titleEn": "Strawberry Forêt noire",
-      "description": "상큼한 딸기, 부드러운 우유 크림, 달콤한 화이트 초콜릿이 만나 포근하게 완성된 딸기 케이크 🍓",
-      "descriptionEn": "A strawberry cake with a harmonious blend of fresh strawberries, smooth milk cream, and white chocolate.",
-      "priceValue": 12000,
-      "priceTitle": "기본",
-      "available": false,
-      "labels": [
-        "인기"
-      ],
-      "optionSets": [
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "available": true
-            }
-          ]
-        }
-      ],
-      "imageLocalPath": "data/tossplace-menu/238090/images/10641666-딸기포레누아-a0bf52ee2f.webp"
-    },
-    {
       "id": 10197088,
       "categoryTitle": "케이크",
       "categoryTitleEn": "Cake",
@@ -4204,7 +4169,7 @@
       "descriptionEn": "White chocolate matcha cake with creamy matcha ganache — a melt-in-your-mouth delight.",
       "priceValue": 10900,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [],
       "optionSets": [
         {
@@ -4228,39 +4193,38 @@
       "imageLocalPath": "data/tossplace-menu/238090/images/10197088-교토말차쇼콜라-9d28d3d031.webp"
     },
     {
-      "id": 10192464,
+      "id": 11352437,
       "categoryTitle": "케이크",
       "categoryTitleEn": "Cake",
-      "title": "초콜릿로쉐케익",
-      "titleEn": "Chocolate Roche Cake",
-      "description": "부드러운 스페인산 고급 초콜릿 위에 고소하게 구운 헤이즐넛을 올려\n한 입 베어 물면 진한 초콜릿 풍미가 가득 퍼지는 케이크",
-      "descriptionEn": "Chocolate-coated cake with roasted hazelnuts and rich chocolate flavor.",
+      "title": "레몬구름 토르테",
+      "titleEn": "Lemon Cloud Torte",
+      "description": "상큼하게 퍼지는 부드러운 레몬 커드와 레몬 제스트,\n입안 가득 싱그러운 풍미를 채워주며 지친 하루에 생기를 더해주는 레몬 케이크.",
+      "descriptionEn": "Infused with silky lemon curd and fresh zest. A vibrant, zesty slice designed to refresh your senses.",
       "priceValue": 10900,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
-        "인기"
+        "신규"
       ],
-      "optionSets": [
-        {
-          "id": 377185,
-          "title": "하트 초",
-          "titleEn": "Heart Candle ",
-          "required": false,
-          "minChoices": 0,
-          "maxChoices": 1,
-          "choices": [
-            {
-              "id": 1168613,
-              "title": "하트 초",
-              "titleEn": "Heart Candle ",
-              "priceValue": 1500,
-              "available": true
-            }
-          ]
-        }
+      "optionSets": [],
+      "imageLocalPath": "data/tossplace-menu/238090/images/11352437-레몬구름-토르테-b87b32ee1f.webp"
+    },
+    {
+      "id": 17753479,
+      "categoryTitle": "케이크",
+      "categoryTitleEn": "Cake",
+      "title": "밤 몽블랑",
+      "titleEn": "Mont Blanc Cake",
+      "description": "달콤하고 고소한 밤 크림이\n입안에서 사르르 녹아드는 몽블랑.\n",
+      "descriptionEn": "Sweet, nutty chestnut cream\nmelts softly in your mouth with every bite.",
+      "priceValue": 10900,
+      "priceTitle": "기본",
+      "available": true,
+      "labels": [
+        "신규"
       ],
-      "imageLocalPath": "data/tossplace-menu/238090/images/10192464-초콜릿로쉐케익-52fe1dcc82.webp"
+      "optionSets": [],
+      "imageLocalPath": "data/tossplace-menu/238090/images/17753479-밤-몽블랑-1800cf14aa.webp"
     },
     {
       "id": 10114893,
@@ -4272,7 +4236,7 @@
       "descriptionEn": "A rich chocolate brownie topped with smooth vanilla ice cream.\nWarm and cold in perfect balance one bite is all it takes to fall in love.",
       "priceValue": 10900,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "인기"
       ],
@@ -4450,7 +4414,7 @@
       "descriptionEn": "A cup of green tea blending depicting the fresh spring of Jeju filled with the scent of flowers scattered in the spring breeze",
       "priceValue": 6500,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [],
       "optionSets": [
         {
@@ -4594,7 +4558,7 @@
       "descriptionEn": "A collaboration cup of black sugar with the savory and rich sweetness of green tea and Hoji tea",
       "priceValue": 6500,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "인기"
       ],
