@@ -2,17 +2,16 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-25T00:55:49.076Z",
+  "fetchedAt": "2026-12-26T00:42:29.259Z",
   "summary": {
     "total": 89,
-    "added": 2,
-    "changed": 4,
-    "unchanged": 83,
-    "removed": 2
+    "added": 0,
+    "changed": 5,
+    "unchanged": 84,
+    "removed": 0
   },
   "imageSummary": {
-    "skipped-existing-url": 87,
-    "downloaded": 2
+    "skipped-existing-url": 89
   },
   "checks": {
     "missingImages": [],
@@ -376,7 +375,7 @@
               "title": "소시지(2)",
               "titleEn": "sausage(2)",
               "priceValue": 3000,
-              "state": "ON_SALE"
+              "state": "SOLD_OUT"
             },
             {
               "id": 1275944,
@@ -430,7 +429,7 @@
           ]
         }
       ],
-      "fingerprint": "9e6c96ad319d18b09c1354faf6b0ba8bd2a944ea3ee589c863fcd5b6b7e2e88e",
+      "fingerprint": "e052fdab50aaaedd8d86fb31889707951516afbbe250ad90bd38823b12d65e8f",
       "imageLocalPath": "data/tossplace-menu/238090/images/10991140-내맘대로-브런치-Basic-waffle-2bf91a2b67.jpg",
       "imageHash": "2bf91a2b6763b0b5dc4eca2c2bc5134c704cdb27bcb9704fc4e44860f374f879",
       "imageStatus": "skipped-existing-url"
@@ -588,7 +587,7 @@
               "title": "소시지(2)",
               "titleEn": "sausage(2)",
               "priceValue": 3000,
-              "state": "ON_SALE"
+              "state": "SOLD_OUT"
             },
             {
               "id": 1284759,
@@ -642,7 +641,7 @@
           ]
         }
       ],
-      "fingerprint": "27a7d941d3ecefb11acc191e465a04e51e7697a7b492ceb107eccb9886153fc9",
+      "fingerprint": "66516ca609ea34598ee0d41cf75080fe9ae0eff663cbd8ce42a55d8d9f5bfa2e",
       "imageLocalPath": "data/tossplace-menu/238090/images/11075478-여왕의접시3-Coffee-Set-2db77c6fb1.jpg",
       "imageHash": "2db77c6fb1dcdc106bda33b0f0be84a83040ced39dc1e49b1952dc48f24c583a",
       "imageStatus": "skipped-existing-url"
@@ -802,7 +801,7 @@
               "title": "소시지(2)",
               "titleEn": "sausage(2)",
               "priceValue": 3000,
-              "state": "ON_SALE"
+              "state": "SOLD_OUT"
             },
             {
               "id": 1284759,
@@ -856,7 +855,7 @@
           ]
         }
       ],
-      "fingerprint": "b431d09119ab8b87bc65088e0d7497e0f4bbb07dd6210ff5cd1ff6fe91b8df1d",
+      "fingerprint": "f14771572b8b9d479f0576709747957554b075c04a2bad453edbf2557d787e34",
       "imageLocalPath": "data/tossplace-menu/238090/images/11075904-여왕의접시4-아보카도-Coffee-Set-76b7edcaa3.jpg",
       "imageHash": "76b7edcaa34530e5781599b022854d03a94b2a5d3d9fa65917e2ef864acdc41a",
       "imageStatus": "skipped-existing-url"
@@ -1016,7 +1015,7 @@
               "title": "소시지(2)",
               "titleEn": "sausage(2)",
               "priceValue": 3000,
-              "state": "ON_SALE"
+              "state": "SOLD_OUT"
             },
             {
               "id": 1284759,
@@ -1070,7 +1069,7 @@
           ]
         }
       ],
-      "fingerprint": "2d83b9e573f17e020f6514728cf5317a1bc44e3a2bee2af12818c45879a4342c",
+      "fingerprint": "96fbf91d2b59c1f32996839aed4355527265a2bd14a273f581f1caea25772dcb",
       "imageLocalPath": "data/tossplace-menu/238090/images/11191767-여왕의-만찬-Coffee-Set-c242a770ab.jpg",
       "imageHash": "c242a770ab325470a0761933873c7810ca820e01b595a3888003b66e097064fc",
       "imageStatus": "skipped-existing-url"
@@ -4873,7 +4872,7 @@
       "fingerprint": "94f5537c4ddfbaa511784ad5b615cc61ca6582ae7792b7e8f6791cb70758c386",
       "imageLocalPath": "data/tossplace-menu/238090/images/11352437-레몬구름-토르테-b87b32ee1f.jpg",
       "imageHash": "b87b32ee1fe8cd16e8ead9a25282d6d33a836b0f686257341f9fbc057a6bd2a9",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 17753479,
@@ -4896,7 +4895,7 @@
       "fingerprint": "8e51f24df08970094e333c033f60be2b9b3ccda1c5fc66df5e1b65f19ecd6c4a",
       "imageLocalPath": "data/tossplace-menu/238090/images/17753479-밤-몽블랑-1800cf14aa.png",
       "imageHash": "1800cf14aabc96a8b21250ec859870bc84d7ffa81c532b3f29e8b167349ad719",
-      "imageStatus": "downloaded"
+      "imageStatus": "skipped-existing-url"
     },
     {
       "id": 10114893,
@@ -5633,13 +5632,13 @@
       "titleEn": "Grapefruit Ade",
       "description": "",
       "descriptionEn": "",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 6000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-10-24/9739df27-1f25-44a4-b2bb-b7ec7abcba17",
       "labels": [],
       "optionSets": [],
-      "fingerprint": "cf96e0c385b0f3d91ab0974a3466f8a66ec16afe8002edac4331c95d7c79f2a0",
+      "fingerprint": "9371d37a9c5bde80e4bc9352adfbc39eb86d32c0765cf836d6e64e666e221005",
       "imageLocalPath": "data/tossplace-menu/238090/images/6979384-망고에이드-a12a663ceb.jpg",
       "imageHash": "a12a663ceb2b800ad2944ed961d1523a556fd7a5f984d37300142f5dbfff1069",
       "imageStatus": "skipped-existing-url"

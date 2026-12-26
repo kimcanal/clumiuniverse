@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:55:49.076Z",
+  "generatedAt": "2026-12-26T00:42:29.259Z",
   "merchantId": 238090,
   "items": [
     {
@@ -808,7 +808,7 @@
       "categoryTitleEn": "Ade",
       "title": "망고에이드",
       "description": "",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [],
       "imageLocalPath": "data/tossplace-menu/238090/images/6979384-망고에이드-a12a663ceb.webp"
     },
