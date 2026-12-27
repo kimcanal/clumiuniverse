@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:42:29.259Z",
+  "generatedAt": "2026-12-27T00:12:00.625Z",
   "merchantId": 238090,
   "items": [
     {
@@ -37,7 +37,7 @@
               "title": "소시지(2)",
               "titleEn": "sausage(2)",
               "priceValue": 3000,
-              "available": false
+              "available": true
             },
             {
               "id": 1275944,
@@ -243,7 +243,7 @@
               "title": "소시지(2)",
               "titleEn": "sausage(2)",
               "priceValue": 3000,
-              "available": false
+              "available": true
             },
             {
               "id": 1284759,
@@ -451,7 +451,7 @@
               "title": "소시지(2)",
               "titleEn": "sausage(2)",
               "priceValue": 3000,
-              "available": false
+              "available": true
             },
             {
               "id": 1284759,
@@ -659,7 +659,7 @@
               "title": "소시지(2)",
               "titleEn": "sausage(2)",
               "priceValue": 3000,
-              "available": false
+              "available": true
             },
             {
               "id": 1284759,
