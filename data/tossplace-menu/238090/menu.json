@@ -2,7 +2,7 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-27T00:12:00.625Z",
+  "fetchedAt": "2026-12-28T00:21:43.035Z",
   "summary": {
     "total": 89,
     "added": 0,
@@ -1318,7 +1318,7 @@
       "titleEn": "[Pistachio] Choco Banana Waffle",
       "description": "앵커 버터로 반죽한 겉바속쫀 리에주 와플에 바나나,생크림,초코볼,피스타치오를 올린 시그니처 와플. 한 입에 반해버릴지도 몰라요.",
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate ball, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-09/59d70125-6af4-4c19-a4c7-31c8f4d0eb00",
@@ -1351,7 +1351,7 @@
           ]
         }
       ],
-      "fingerprint": "5dfed452954e8728e0db888e15019f75b117d3486ec30183ab46c845aa7de494",
+      "fingerprint": "7f285253b268eb022f2b11a693f7bdb8129a171905c6ba5d3f4c4d5f1d41c103",
       "imageLocalPath": "data/tossplace-menu/238090/images/10683603-피스타치오-초코-반하나-와플-87f8a2942f.jpg",
       "imageHash": "87f8a2942f2b5a6231dcf3474d72da5a0a7ddb0f9fcc603bdca0a39d9a4f5a0d",
       "imageStatus": "skipped-existing-url"
@@ -2053,7 +2053,7 @@
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9",
@@ -2079,7 +2079,7 @@
           ]
         }
       ],
-      "fingerprint": "05f2227bb467409e780709e5282b90da584ee134341c9d9d2d968bfd753dc282",
+      "fingerprint": "bc81814ec4cc63f8f3c76883f9f20b776e8ada9be2f980f39ad11aa06f641f20",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "imageStatus": "skipped-existing-url"
@@ -4172,7 +4172,7 @@
       "titleEn": "[Pistachio] Banana Waffle",
       "description": "\"한 입 먹으면 정말 반할지도 몰라요!\"\n앵커 버터로 만든 겉바속쫀 리에주 와플에 바나나, 생크림, 초코소스, 피스타치오를 올린 클루미 시그니처 와플.",
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate sauce, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-09/ae7594c4-fb11-480f-a5c1-aeab9a2032d9",
@@ -4205,7 +4205,7 @@
           ]
         }
       ],
-      "fingerprint": "6bedd29988889aad66c089bfdddf4add394d6b3bb5b802d10d0896dbac7576d1",
+      "fingerprint": "cbc0329bdfcf71f50dcedff278dc7acc41b6f7e87dfa2c9c2c444d893f029a32",
       "imageLocalPath": "data/tossplace-menu/238090/images/10683603-피스타치오-초코-반하나-와플-87f8a2942f.jpg",
       "imageHash": "87f8a2942f2b5a6231dcf3474d72da5a0a7ddb0f9fcc603bdca0a39d9a4f5a0d",
       "imageStatus": "skipped-existing-url"
@@ -4951,7 +4951,7 @@
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55",
@@ -4977,7 +4977,7 @@
           ]
         }
       ],
-      "fingerprint": "bffc7bfdd40ec34a3dfacb766570c96db91d5e3a2bca371fac4dd01c16e742e2",
+      "fingerprint": "d7c4a65294e5f69a5d0f95e32d768a48c1ef61601e7eebe1e24b2715bb974d1e",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "imageStatus": "skipped-existing-url"

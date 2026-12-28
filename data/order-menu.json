@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:12:00.625Z",
+  "generatedAt": "2026-12-28T00:21:43.035Z",
   "merchantId": 238090,
   "items": [
     {
@@ -935,7 +935,7 @@
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate ball, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "인기"
       ],
@@ -1610,7 +1610,7 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "인기"
       ],
@@ -3555,7 +3555,7 @@
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate sauce, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "인기"
       ],
@@ -4268,7 +4268,7 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "인기"
       ],
