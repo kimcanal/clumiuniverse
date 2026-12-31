@@ -2,12 +2,12 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-28T00:21:43.035Z",
+  "fetchedAt": "2026-12-31T01:24:05.454Z",
   "summary": {
     "total": 89,
     "added": 0,
-    "changed": 4,
-    "unchanged": 85,
+    "changed": 3,
+    "unchanged": 86,
     "removed": 0
   },
   "imageSummary": {
@@ -2053,7 +2053,7 @@
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9",
@@ -2079,7 +2079,7 @@
           ]
         }
       ],
-      "fingerprint": "bc81814ec4cc63f8f3c76883f9f20b776e8ada9be2f980f39ad11aa06f641f20",
+      "fingerprint": "05f2227bb467409e780709e5282b90da584ee134341c9d9d2d968bfd753dc282",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "imageStatus": "skipped-existing-url"
@@ -5866,7 +5866,7 @@
       "titleEn": "Clumi Butter cookie [1]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리 고급 쿠키",
       "descriptionEn": "Almond Butter Gluten-Free Premium Cookies",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 2500,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-11-21/453e8605-b6ae-421c-ab12-a362cf7e49ad",
@@ -5874,7 +5874,7 @@
         "인기"
       ],
       "optionSets": [],
-      "fingerprint": "e7f6c3191cc5f60e76a4543a22887c504505e9b13c921bd65c1ffea9deddf848",
+      "fingerprint": "36c1eaae2889bd5143e3f11535e94f2d72e1793166463ce8c545ac5c1d436e66",
       "imageLocalPath": "data/tossplace-menu/238090/images/8572545-클루미-버터쿠키-1개-9db76e8662.jpg",
       "imageHash": "9db76e8662206de11921600fb1749ca06685c98bb166d3746805f9edf373a0d4",
       "imageStatus": "skipped-existing-url"
@@ -5889,7 +5889,7 @@
       "titleEn": "Clumi Butter cookie [2]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리에 가까운 쿠키",
       "descriptionEn": "Almond Butter Gluten Less Premium Cookies",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "priceValue": 5000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-03-05/fbe000d6-5fe4-4022-881e-eb1cca36fb8e",
@@ -5897,7 +5897,7 @@
         "신규"
       ],
       "optionSets": [],
-      "fingerprint": "0f7df797592aeaab8b2496f60c4aade4ddbf25189c299338fa0924e598d46c00",
+      "fingerprint": "60227eab3fb653b33154f240638be8a22a3ffdfa5863f38d2f34d1a5a8593065",
       "imageLocalPath": "data/tossplace-menu/238090/images/9117943-클루미-버터쿠키-2개-10f895be27.jpg",
       "imageHash": "10f895be27e0d8a428655fd45b1ebe850f94c9936f6411cac0cd5329bb14a1c7",
       "imageStatus": "skipped-existing-url"

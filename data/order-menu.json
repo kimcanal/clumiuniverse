@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:21:43.035Z",
+  "generatedAt": "2026-12-31T01:24:05.454Z",
   "merchantId": 238090,
   "items": [
     {
@@ -1610,7 +1610,7 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "인기"
       ],
@@ -5039,7 +5039,7 @@
       "descriptionEn": "Almond Butter Gluten-Free Premium Cookies",
       "priceValue": 2500,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "인기"
       ],
@@ -5056,7 +5056,7 @@
       "descriptionEn": "Almond Butter Gluten Less Premium Cookies",
       "priceValue": 5000,
       "priceTitle": "기본",
-      "available": true,
+      "available": false,
       "labels": [
         "신규"
       ],

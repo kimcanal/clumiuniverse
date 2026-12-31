@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:21:43.035Z",
+  "generatedAt": "2026-12-31T01:24:05.454Z",
   "merchantId": 238090,
   "items": [
     {
@@ -206,7 +206,7 @@
       "categoryTitleEn": "Winter season menu",
       "title": "[윈터시즌]딸기눈사람케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [
         "인기"
       ],
@@ -904,7 +904,7 @@
       "categoryTitleEn": "CLUMI Goods",
       "title": "클루미 버터쿠키[1개]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리 고급 쿠키",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "인기"
       ],
@@ -916,7 +916,7 @@
       "categoryTitleEn": "CLUMI Goods",
       "title": "클루미 버터쿠키[2개]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리에 가까운 쿠키",
-      "state": "ON_SALE",
+      "state": "SOLD_OUT",
       "labels": [
         "신규"
       ],

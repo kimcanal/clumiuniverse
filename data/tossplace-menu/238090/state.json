@@ -1760,14 +1760,14 @@
       "updatedAt": "2026-11-15T00:27:34.939Z"
     },
     "8572545": {
-      "fingerprint": "e7f6c3191cc5f60e76a4543a22887c504505e9b13c921bd65c1ffea9deddf848",
+      "fingerprint": "36c1eaae2889bd5143e3f11535e94f2d72e1793166463ce8c545ac5c1d436e66",
       "title": "클루미 버터쿠키[1개]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리 고급 쿠키",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2025-11-21/453e8605-b6ae-421c-ab12-a362cf7e49ad",
       "imageLocalPath": "data/tossplace-menu/238090/images/8572545-클루미-버터쿠키-1개-9db76e8662.jpg",
       "imageHash": "9db76e8662206de11921600fb1749ca06685c98bb166d3746805f9edf373a0d4",
       "firstSeenAt": "2026-07-21T04:15:20.254Z",
-      "updatedAt": "2026-12-15T15:09:05.195Z"
+      "updatedAt": "2026-12-31T01:24:05.454Z"
     },
     "9018438": {
       "fingerprint": "5190d612cdace396b3d7b82a135aab462717034334e2e0fbb5430bb3172a47e0",
@@ -1790,14 +1790,14 @@
       "updatedAt": "2026-07-21T04:15:20.254Z"
     },
     "9117943": {
-      "fingerprint": "0f7df797592aeaab8b2496f60c4aade4ddbf25189c299338fa0924e598d46c00",
+      "fingerprint": "60227eab3fb653b33154f240638be8a22a3ffdfa5863f38d2f34d1a5a8593065",
       "title": "클루미 버터쿠키[2개]",
       "description": "버터와 아몬드가루로 만든 글루텐-프리에 가까운 쿠키",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-03-05/fbe000d6-5fe4-4022-881e-eb1cca36fb8e",
       "imageLocalPath": "data/tossplace-menu/238090/images/9117943-클루미-버터쿠키-2개-10f895be27.jpg",
       "imageHash": "10f895be27e0d8a428655fd45b1ebe850f94c9936f6411cac0cd5329bb14a1c7",
       "firstSeenAt": "2026-07-21T04:15:20.254Z",
-      "updatedAt": "2026-12-15T15:09:05.195Z"
+      "updatedAt": "2026-12-31T01:24:05.454Z"
     },
     "9142726": {
       "fingerprint": "9ae82abf58cbe9be76bf74b6dae058a6c6ad4204890dfd8be292ec6207e6bd4c",
@@ -2270,30 +2270,17 @@
       "updatedAt": "2026-12-28T00:21:43.035Z"
     },
     "19671216": {
-      "fingerprint": "bc81814ec4cc63f8f3c76883f9f20b776e8ada9be2f980f39ad11aa06f641f20",
+      "fingerprint": "05f2227bb467409e780709e5282b90da584ee134341c9d9d2d968bfd753dc282",
       "title": "[윈터시즌]딸기눈사람케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/ed591086-3a8e-4707-b75f-240aacecd9b9",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "firstSeenAt": "2026-12-07T02:08:26.356Z",
-      "updatedAt": "2026-12-28T00:21:43.035Z"
+      "updatedAt": "2026-12-31T01:24:05.454Z"
     }
   },
   "runs": [
-    {
-      "at": "2026-12-04T10:27:28.886Z",
-      "summary": {
-        "total": 89,
-        "added": 0,
-        "changed": 5,
-        "unchanged": 84,
-        "removed": 0
-      },
-      "imageSummary": {
-        "skipped-existing-url": 89
-      }
-    },
     {
       "at": "2026-12-05T02:42:53.512Z",
       "summary": {
@@ -2547,7 +2534,20 @@
       "imageSummary": {
         "skipped-existing-url": 89
       }
+    },
+    {
+      "at": "2026-12-31T01:24:05.454Z",
+      "summary": {
+        "total": 89,
+        "added": 0,
+        "changed": 3,
+        "unchanged": 86,
+        "removed": 0
+      },
+      "imageSummary": {
+        "skipped-existing-url": 89
+      }
     }
   ],
-  "lastRunAt": "2026-12-28T00:21:43.035Z"
+  "lastRunAt": "2026-12-31T01:24:05.454Z"
 }
