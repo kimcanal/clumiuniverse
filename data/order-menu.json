@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:24:05.454Z",
+  "generatedAt": "2027-01-01T01:43:20.203Z",
   "merchantId": 238090,
   "items": [
     {
@@ -4268,7 +4268,7 @@
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "인기"
       ],

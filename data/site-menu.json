@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:24:05.454Z",
+  "generatedAt": "2027-01-01T01:43:20.203Z",
   "merchantId": 238090,
   "items": [
     {
@@ -646,7 +646,7 @@
       "categoryTitleEn": "Cake",
       "title": "[윈터시즌] 딸기눈사람 케이크",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [
         "인기"
       ],

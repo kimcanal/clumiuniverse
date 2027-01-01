@@ -2,12 +2,12 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2026-12-31T01:24:05.454Z",
+  "fetchedAt": "2027-01-01T01:43:20.203Z",
   "summary": {
     "total": 89,
     "added": 0,
-    "changed": 3,
-    "unchanged": 86,
+    "changed": 1,
+    "unchanged": 88,
     "removed": 0
   },
   "imageSummary": {
@@ -4951,7 +4951,7 @@
       "titleEn": "[Seasonal]Strawberry Snowman Cake",
       "description": "부드러운 크림과 신선한 딸기 위에 귀여운 딸기 눈사람 하나를 얹은 겨울 시즌 케이크",
       "descriptionEn": "A cute strawberry snowman topped over smooth cream and fresh sliced strawberries.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-12-12/0cdfd1b4-bf10-4f45-bb31-28a1f6d17d55",
@@ -4977,7 +4977,7 @@
           ]
         }
       ],
-      "fingerprint": "d7c4a65294e5f69a5d0f95e32d768a48c1ef61601e7eebe1e24b2715bb974d1e",
+      "fingerprint": "bffc7bfdd40ec34a3dfacb766570c96db91d5e3a2bca371fac4dd01c16e742e2",
       "imageLocalPath": "data/tossplace-menu/238090/images/19670767-윈터시즌-딸기눈사람케이크-017172c5c6.jpg",
       "imageHash": "017172c5c6285572fbbccdfdcc29f3c0a40167dbfb05cb0819e7fdda6995c510",
       "imageStatus": "skipped-existing-url"
