@@ -2060,14 +2060,14 @@
       "updatedAt": "2026-08-29T22:52:03.755Z"
     },
     "13137641": {
-      "fingerprint": "cbc0329bdfcf71f50dcedff278dc7acc41b6f7e87dfa2c9c2c444d893f029a32",
+      "fingerprint": "6bedd29988889aad66c089bfdddf4add394d6b3bb5b802d10d0896dbac7576d1",
       "title": "[피스타치오]초코 반하나와플",
       "description": "\"한 입 먹으면 정말 반할지도 몰라요!\"\n앵커 버터로 만든 겉바속쫀 리에주 와플에 바나나, 생크림, 초코소스, 피스타치오를 올린 클루미 시그니처 와플.",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-09/ae7594c4-fb11-480f-a5c1-aeab9a2032d9",
       "imageLocalPath": "data/tossplace-menu/238090/images/10683603-피스타치오-초코-반하나-와플-87f8a2942f.jpg",
       "imageHash": "87f8a2942f2b5a6231dcf3474d72da5a0a7ddb0f9fcc603bdca0a39d9a4f5a0d",
       "firstSeenAt": "2026-09-27T23:27:08.429Z",
-      "updatedAt": "2026-12-28T00:21:43.035Z"
+      "updatedAt": "2027-01-02T01:44:25.738Z"
     },
     "13541356": {
       "fingerprint": "8702b735f43357e199847ff6c3abc0c8989c51e1730aea87d9e3ac2cc8ebd285",
@@ -2281,19 +2281,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-12-06T01:57:10.527Z",
-      "summary": {
-        "total": 89,
-        "added": 0,
-        "changed": 1,
-        "unchanged": 88,
-        "removed": 0
-      },
-      "imageSummary": {
-        "skipped-existing-url": 89
-      }
-    },
     {
       "at": "2026-12-07T02:08:26.356Z",
       "summary": {
@@ -2547,7 +2534,20 @@
       "imageSummary": {
         "skipped-existing-url": 89
       }
+    },
+    {
+      "at": "2027-01-02T01:44:25.738Z",
+      "summary": {
+        "total": 89,
+        "added": 0,
+        "changed": 1,
+        "unchanged": 88,
+        "removed": 0
+      },
+      "imageSummary": {
+        "skipped-existing-url": 89
+      }
     }
   ],
-  "lastRunAt": "2027-01-01T01:43:20.203Z"
+  "lastRunAt": "2027-01-02T01:44:25.738Z"
 }

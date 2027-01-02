@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:43:20.203Z",
+  "generatedAt": "2027-01-02T01:44:25.738Z",
   "merchantId": 238090,
   "items": [
     {
@@ -524,7 +524,7 @@
       "categoryTitleEn": "Belgium Waffle",
       "title": "[피스타치오]초코 반하나와플",
       "description": "\"한 입 먹으면 정말 반할지도 몰라요!\"\n앵커 버터로 만든 겉바속쫀 리에주 와플에 바나나, 생크림, 초코소스, 피스타치오를 올린 클루미 시그니처 와플.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "labels": [
         "인기"
       ],

@@ -2,7 +2,7 @@
   "merchantId": 238090,
   "merchantName": "클루미 유니버스",
   "merchantStatus": "OPEN",
-  "fetchedAt": "2027-01-01T01:43:20.203Z",
+  "fetchedAt": "2027-01-02T01:44:25.738Z",
   "summary": {
     "total": 89,
     "added": 0,
@@ -4172,7 +4172,7 @@
       "titleEn": "[Pistachio] Banana Waffle",
       "description": "\"한 입 먹으면 정말 반할지도 몰라요!\"\n앵커 버터로 만든 겉바속쫀 리에주 와플에 바나나, 생크림, 초코소스, 피스타치오를 올린 클루미 시그니처 와플.",
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate sauce, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
-      "state": "SOLD_OUT",
+      "state": "ON_SALE",
       "priceValue": 12000,
       "priceTitle": "기본",
       "imageUrl": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-09/ae7594c4-fb11-480f-a5c1-aeab9a2032d9",
@@ -4205,7 +4205,7 @@
           ]
         }
       ],
-      "fingerprint": "cbc0329bdfcf71f50dcedff278dc7acc41b6f7e87dfa2c9c2c444d893f029a32",
+      "fingerprint": "6bedd29988889aad66c089bfdddf4add394d6b3bb5b802d10d0896dbac7576d1",
       "imageLocalPath": "data/tossplace-menu/238090/images/10683603-피스타치오-초코-반하나-와플-87f8a2942f.jpg",
       "imageHash": "87f8a2942f2b5a6231dcf3474d72da5a0a7ddb0f9fcc603bdca0a39d9a4f5a0d",
       "imageStatus": "skipped-existing-url"

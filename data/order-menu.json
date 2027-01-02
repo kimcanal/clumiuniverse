@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:43:20.203Z",
+  "generatedAt": "2027-01-02T01:44:25.738Z",
   "merchantId": 238090,
   "items": [
     {
@@ -3555,7 +3555,7 @@
       "descriptionEn": "A Liège waffle made with Anchor butter, topped with banana, whipped cream, chocolate sauce, and pistachio. Crispy, chewy, and dangerously easy to fall for.",
       "priceValue": 12000,
       "priceTitle": "기본",
-      "available": false,
+      "available": true,
       "labels": [
         "인기"
       ],
